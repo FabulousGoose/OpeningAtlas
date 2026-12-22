@@ -338,30 +338,191 @@ header #stars{display:none!important}
 #sOpening .similar4 button{max-width:100%;white-space:normal;height:auto;min-height:36px}
 #bookbar #path4{order:-1}
 @media(max-width:700px){#bookbar #path4{max-width:42vw}#trail4 button{min-height:40px}}
-#trailBody4 strong{font:600 16px/1.35 system-ui;color:inherit;white-space:normal;overflow-wrap:anywhere}#trailBody4 button span{min-width:0}#trailBody4 button span small{white-space:normal}#trailBody4 .board{position:static}#items .aka4{margin:4px 0 10px}#items .chead h2{margin-bottom:5px}#items .engine{overflow-wrap:anywhere}#items .story4 a{display:inline-block;padding:6px 0}#items .tools4{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}#items .tools4 button{flex:1;margin:0;padding:7px;min-height:40px;height:auto;white-space:normal;font-size:13px;line-height:1.25}#bookbar #path4{max-width:min(235px,32vw)}@media(max-width:700px){#bookbar #path4{max-width:43vw}}</style>
+#trailBody4 strong{font:600 16px/1.35 system-ui;color:inherit;white-space:normal;overflow-wrap:anywhere}#trailBody4 button span{min-width:0}#trailBody4 button span small{white-space:normal}#trailBody4 .board{position:static}#items .aka4{margin:4px 0 10px}#items .chead h2{margin-bottom:5px}#items .engine{overflow-wrap:anywhere}#items .story4 a{display:inline-block;padding:6px 0}#items .tools4{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}#items .tools4 button{flex:1;margin:0;padding:7px;min-height:40px;height:auto;white-space:normal;font-size:13px;line-height:1.25}#bookbar #path4{max-width:min(235px,32vw)}@media(max-width:700px){#bookbar #path4{max-width:43vw}}
+#tabs button[data-area="7"]{color:#d8baff}
+#tabs button[data-area="7"][aria-pressed=true]{background:#473658}
+.modal5{background:#162431;border:1px solid #425563;color:#f0f7f8;width:min(410px,94vw);max-height:90vh;max-height:90dvh;padding:19px;border-radius:20px;box-shadow:0 20px 70px #0006;overflow:auto}
+.modal5::backdrop{background:#07121bd4}
+.top5,.preview5,.make5,.save5,.opts5{display:flex;align-items:center;gap:7px}
+.top5{justify-content:space-between}
+.top5 h2{font:600 20px system-ui;margin:0}
+.modal5 button,.make5 button{min-height:40px;height:auto;padding:8px 13px;justify-content:center}
+.modal5 button:hover,.make5 button:hover{border-color:#90e3c2}
+.modal5 .primary5{background:#bca2ed;color:#201532;border:0;margin-left:auto}
+.modal5 label{display:block;font:600 14px system-ui;margin-top:12px}
+.modal5 label small{color:#9baebb}
+.modal5 input,.modal5 select,.modal5 textarea{display:block;font:16px system-ui;padding:9px 10px;width:100%;margin-top:5px;border:1px solid #435668;border-radius:9px;background:#0e1922;color:white}
+.modal5 p{color:#bdcada;font-size:13px;line-height:1.55}
+#remove5{color:#ffa89e}
+.preview5{margin:14px 0;gap:15px;overflow-wrap:anywhere}
+.preview5 span{max-height:104px;overflow:auto;line-height:1.6;font-size:14px;color:#c7d9e3}
+.preview5 svg.board{flex:none;width:100px;height:100px}
+#picked5>button{margin-top:7px;width:100%;white-space:normal;overflow-wrap:anywhere}
+#picked5 [data-name5],#picked5 [data-own5],#sandbox #add5,#sandbox #addSetup5,.make5 button{color:#e2c6ff;background:#392c4e;border:1px solid #745890}
+#opts5 label{display:flex;justify-content:space-between;align-items:center;min-height:46px;border-bottom:1px solid #2d404f;margin:3px 0;cursor:pointer}
+#opts5 input{width:21px;height:21px;accent-color:#94e4c4}
+#toast5{position:fixed;z-index:25;max-width:90vw;bottom:calc(65px + var(--safeB));left:50%;transform:translateX(-50%);background:#d6faeb;color:#153429;font:600 14px system-ui;border-radius:15px;box-shadow:0 6px 20px #0005;padding:11px 16px;pointer-events:none;overflow-wrap:anywhere}
+.quick5{position:absolute;height:34px;width:34px;display:grid;place-items:center;padding:0;background:#243542;color:#d9e7ed;border:2px solid #101921;font-size:21px;border-radius:50%;z-index:2;box-shadow:0 3px 10px #0004}
+.quick5:hover,.quick5.marked5{color:#271c06;background:#ffd574}
+.quick5.marked5{font-size:16px;font-weight:700}
+#world .node.chain5{border-color:#ecc671;box-shadow:0 0 0 2px #f4c66455}
+#world .node.active.chain5{outline:2px solid #8cebc9}
+#world .node.personal5,#atlasGrid .personal5{background:#402e55;border:2px solid #b996ed;color:#f6eeff}
+#world .node.personal5.active,#world .node.personal5.target{outline:3px solid #97e3c8}
+#world .node.personal5 small,#atlasGrid .personal5 small,.customTag5{color:#ebcfff;font-weight:650}
+#world .node.personal5 small{max-width:213px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#atlasGrid .favTile5,#atlasGrid .atlasTile.starred5{border:2px solid #f1c669;background:#352f25}
+#atlasGrid .favTile5 small,#atlasGrid .atlasTile.starred5 small{color:#ffdc91}
+#atlasGrid .favTile5.lineTile5{background:#193934;border-color:#94dfc5}
+#atlasGrid .lineTile5 small{color:#b4f9da}
+#atlasGrid .favTile5.personal5{background:#422f53}
+#items .note5{white-space:pre-wrap;overflow-wrap:anywhere}
+#items h2,#atlasGrid .atlasTile b{overflow-wrap:anywhere}
+#sandbox{overflow-anchor:none;scrollbar-gutter:stable;background:#101921}
+#sandbox .labWrap{gap:clamp(14px,2.4vw,36px);padding-top:14px}
+#sandbox .labPlay{top:12px;max-width:min(100%,max(300px,calc(var(--usable) - var(--head) - 276px - var(--safeB))))}
+#sandbox .labTop{min-height:38px;margin-bottom:3px}
+#sandbox .labTabs{background:#0b141d;border:1px solid #2e424f;border-radius:11px;gap:3px;padding:3px}
+#sandbox .labTabs button{background:transparent;border:0;min-height:31px;height:31px;border-radius:8px;font-size:13px}
+#sandbox .labTabs button[aria-pressed=true]{background:#2c4c45;color:#acf2d6}
+#sandbox #sTurn{font-weight:550;font-size:13px}
+#sandbox #sTurn i{box-shadow:0 0 0 3px #ffffff12}
+#sandbox .labTitle{margin:0 0 10px}
+#sandbox .labTitle h2{font:600 22px/1.3 system-ui;letter-spacing:-.7px}
+#sandbox .labTitle button{font-size:13px}
+#sandbox .labCard{background:#182632;border:1px solid #30404d;padding:13px 15px;border-radius:16px;margin-bottom:11px}
+#sandbox .labCard h3{font-size:15px}
+#sandbox .labCard button{font-size:13px}
+#sandbox .labPlay .labTools{margin:4px 0 0}
+#sandbox #sHint{margin:6px 0 0;font-size:13px;min-height:2.9em}
+.boardUnit5{min-width:0;width:100%;position:relative}
+.grid5{display:grid;grid-template-columns:21px minmax(0,1fr);gap:8px;align-items:stretch}
+.noBar5 .grid5{grid-template-columns:1fr}
+.noBar5 #meter5,.noTakes5 .taken5{display:none}
+#meter5{position:relative;overflow:hidden;border-radius:7px;box-shadow:0 0 0 1px #ffffff28;background:#263743;min-height:0}
+#meter5 i{position:absolute;inset:auto 0 0;height:var(--pct,50%);background:#f7f8ee;transition:height .32s ease}
+#meter5.flip5 i{top:0;bottom:auto}
+#meter5:after{content:'';position:absolute;top:50%;left:0;right:0;border-top:1px solid #738a9c}
+#meter5.idle5{opacity:.42}
+#meter5 span{position:absolute;z-index:1;bottom:6px;left:50%;transform:translateX(-50%);color:#142533;font:bold 10px system-ui;writing-mode:vertical-rl;rotate:0deg}
+#meter5.black5 span{color:white;top:6px;bottom:auto}
+#meter5.flip5:not(.black5) span{top:6px;bottom:auto}
+#meter5.flip5.black5 span{top:auto;bottom:6px}
+.taken5{height:30px;display:flex;align-items:center;gap:7px;padding-left:29px;font-size:12px;color:#c5d6e0;overflow:hidden}
+.noBar5 .taken5{padding-left:0}
+.taken5 i{height:10px;width:10px;border:1px solid #879cad;border-radius:50%}
+.taken5 .black{background:#101820}.taken5 .white{background:white}
+.taken5 b{text-transform:capitalize;font-weight:550}
+.taken5 span{display:flex;align-items:center;padding-left:6px}
+.taken5 svg{height:22px;width:22px;margin-left:-6px;filter:drop-shadow(0 0 1px #d6e5ea)}
+.taken5 em{font:bold 12px system-ui;color:#b8f1da}
+#sBoard{box-shadow:0 5px 22px #0003;isolation:isolate;border-radius:9px}
+#sBoard .sCell svg{padding:1%;filter:drop-shadow(0 1.5px 1.2px #091c2630)}
+#sBoard button.sCell.sLast{background:linear-gradient(#ffda5588,#ffda5588),#eff0d9}
+#sBoard button.sDark.sLast{background:linear-gradient(#dfc34288,#dfc34288),#79a08c}
+#sBoard button.sCell.sChosen,#sBoard button.sCell.sHover{background:#54bcb0;box-shadow:inset 0 0 0 3px #104d58a8}
+#sBoard button.sCell.sCheck{background:radial-gradient(circle,#fff6d5 3%,#fa7762 43%,#c33a3c 94%)}
+#sBoard button.sCell.sMark{box-shadow:inset 0 0 0 4px #d75c32, inset 0 0 14px #fda02c92}
+#sBoard .moveTo:after{inset:33%;background:#114b4099;box-shadow:inset 0 0 0 1px #114b4038,0 0 0 1.5px #f8ffed65}
+#sBoard .takeTo:after{border:0;inset:2%;background:conic-gradient(transparent 6%,#ae321bf0 6% 19%,transparent 19% 31%,#ae321bf0 31% 44%,transparent 44% 56%,#ae321bf0 56% 69%,transparent 69% 81%,#ae321bf0 81% 94%,transparent 94%);mask:radial-gradient(circle,transparent 58%,black 60%);-webkit-mask:radial-gradient(circle,transparent 58%,black 60%)}
+#sandbox.noTargets5 .sCell:after{display:none}
+#arrowsLayer5{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+#sandbox .save5,#sandbox .opts5{display:flex;gap:6px}
+#sandbox .save5{margin:10px 0}
+#sandbox .save5 button,#sandbox .opts5 button{flex:auto;font-size:13px;padding:0 7px;height:35px;white-space:nowrap}
+#sandbox #sEngine,#sandbox #arrows5,#sandbox #lessons5{font-size:12px;height:30px;padding:0 8px;min-height:30px}
+#sandbox .opts5 button[aria-pressed=true],#sandbox #lessons5[aria-pressed=true]{background:#264b43;color:#abf0d7;border-color:#3a7965}
+#sandbox #sEval{margin-top:8px}
+.status5{height:26px;line-height:22px;color:#aabfcd;font-size:12px}
+#sandbox .status5 button{min-height:22px;height:22px;color:#ffcc97}
+.lines5{display:grid;grid-template-rows:40px 40px;gap:5px;height:85px}
+#sandbox .lines5 button.pv5{display:flex;align-items:center;justify-content:start;min-width:0;overflow:hidden;white-space:nowrap;border:1px solid #304351;gap:9px;padding:0 9px;margin:0;border-radius:9px;background:#101c26;height:40px;font-variant-numeric:tabular-nums}
+#sandbox .lines5 .pv5:hover{border-color:#80d2b2;background:#203a3b}
+.pv5 i{width:6px;height:17px;border-radius:9px;background:#58d4a0;flex:none}
+.pv5.pv1 i{background:#76a4ed}
+#sandbox .pv5 b{color:#c1f3df;min-width:48px}
+#sandbox .pv5 strong{color:#f3f6f7;font:600 14px system-ui;letter-spacing:0}
+.pv5 span{color:#afc2d0;overflow:hidden;text-overflow:ellipsis;font-size:13px}
+.pv5 em{margin-left:auto;font:20px system-ui;color:#8daeb9}
+.waiting5{background:linear-gradient(95deg,#11202b,#20323f,#11202b);border-radius:8px}
+.empty5{color:#a6bbc9;grid-row:span 2;display:grid;place-items:center}
+#sandbox .sFact{background:#14212d;border:1px solid #344655;padding:10px;line-height:1.45}
+#sandbox .sFact span{font-size:14px;margin-top:6px}
+#sandbox .sFact button{height:auto;min-height:32px;padding:6px 9px}
+#sandbox .sFact button[data-lesson3]{background:transparent;border:0;color:#a7e8d0}
+#sandbox #sMoves button{border:0;background:#223542;color:#dbe7ef;border-radius:7px;font:500 13px system-ui}
+#sandbox #sMoves button[aria-pressed=true]{background:#9eeace;color:#0f3026}
+@media(min-width:700px) and (min-height:581px){
+#sandbox .labWrap{height:100%;min-height:0;padding-bottom:0}
+#sandbox .labInfo{overflow:auto;scrollbar-width:thin;scrollbar-color:#496273 transparent;padding:0 6px 45px 0;min-height:0;overscroll-behavior:contain}
+#sandbox .labPlay{position:relative;top:0;margin-top:0}
+}
+@media(max-width:699px) and (orientation:portrait),(max-width:550px){
+#sandbox .labWrap{padding:6px 10px;gap:4px}
+#sandbox .labPlay{max-width:100%;top:0}
+#sandbox .labTop{margin-bottom:0}
+#sandbox .labCard{padding:11px}
+#sandbox .labTitle{margin-bottom:8px}
+.taken5{height:26px;gap:5px;padding-left:22px}
+.taken5 svg{height:18px;width:18px}
+.grid5{grid-template-columns:17px minmax(0,1fr);gap:6px}
+#sandbox #sHint{min-height:0}
+#sandbox .labPlay .labTools button{min-height:35px}
+#sandbox .labPlay .labTools{gap:3px}
+}
+@media(orientation:landscape) and (max-height:580px) and (min-width:551px){
+#sandbox .labPlay{max-width:100%;grid-template-columns:minmax(0,1fr) 64px;gap:2px 6px;max-width:min(100%,calc(var(--usable) - var(--head) - var(--safeB) - 52px));top:0}
+#sandbox .labWrap{gap:8px;padding:4px 8px}
+#sandbox .labInfo .labTitle h2{display:none}
+#sandbox .labInfo .labTitle{justify-content:flex-end}
+#sandbox .labCard{padding:9px}
+#sandbox .labPlay .labTools button{min-height:25px;padding:0 2px}
+#sandbox .labTop{min-height:26px;margin:0}
+#sandbox .labTabs button{min-height:24px;height:24px}
+#sandbox .labTabs{padding:1px}
+#sandbox .labPlay #sTurn{font-size:11px}
+#sandbox .labPlay #sHint{display:none}
+.taken5{height:19px;font-size:10px;gap:3px;padding-left:20px}
+.taken5 svg{width:15px;height:15px;margin-left:-6px}
+.grid5{grid-template-columns:14px minmax(0,1fr);gap:4px}
+#meter5 span{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){#meter5 i{transition:none}}
+
+#world .node.personal5 small{margin-top:3px;line-height:18px;flex-shrink:0}
+#world .node.flowNode small{margin-top:3px;line-height:17px;flex-shrink:0}
+.taken5 svg{filter:drop-shadow(0 0 1px #fff9)}
+#sandbox .labWrap{max-width:1260px}
+@media(min-width:700px) and (min-height:581px){
+#sandbox .labWrap{display:grid;grid-template-columns:minmax(0,1fr) clamp(286px,36vw,410px);align-items:stretch}
+#sandbox .labPlay{max-width:min(100%,max(300px,calc(var(--usable) - var(--head) - 242px - var(--safeB))))}
+}
+@media(min-width:700px) and (max-width:960px) and (orientation:portrait){
+#sandbox .labWrap{padding:10px;gap:14px;grid-template-columns:minmax(0,1fr) min(39%,354px)}
+}
+@media(max-width:699px) and (orientation:portrait),(max-width:550px){#sandbox .labWrap{max-width:540px}}
+#sandbox #sShelf button{white-space:normal;height:auto;overflow-wrap:anywhere}
+</style>
 <header><svg class=logo width=42 height=42 viewBox="0 0 40 40"><path fill="#13242b" d="M5 36v-4h30v4zm3-6q1-9 13-16l-8 4-6 7-5-5L14 7l-2-5 9 4 5-4v5q9 7 7 23Z"/><circle cx=14 cy=12 r=1.6 fill="#90e2c2"/></svg><strong>Opening Atlas</strong>
 <aside><svg width=20 height=20 fill=none stroke="#acbbc7" stroke-width=2><circle cx=8 cy=8 r=6/><path d="M13 13l6 6"/></svg><input id=q placeholder="Search the atlas" aria-label="Search openings and concepts" autocomplete=off><div id=results></div></aside>
 <button id="touchPref" aria-label="Touch controls">Touch</button><button id="analysis" title="Position analysis" aria-label="Analysis" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M12 3v14"/></svg><span>Analysis</span></button><button id="stars" title="Favourites" aria-label="Favourites" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 1l2.8 5.7 6.2.9-4.5 4.4 1 6.2L10 15.3l-5.5 2.9 1-6.2L1 7.6l6.2-.9Z"/></svg><span>Favourites</span></button><button id="rotate" title="Rotate timeline anticlockwise" aria-label="Rotate timeline anticlockwise"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3v6h6M2 9a8 8 0 1 1 2 7"/></svg><span>Rotate timeline</span></button>
 <button id=flip title="Flip boards"><svg width=20 height=20 viewBox="0 0 20 20" fill=none stroke=currentColor stroke-width=1.6><path d="M1 10h18M3 7l4-5h6l4 5ZM3 13l4 5h6l4-5Z"/></svg><span>Flip boards</span></button>
-<button id=home title="Back to start"><svg width=20 height=20 fill=none stroke=currentColor stroke-width=1.8><path d="M1 10L10 2L19 10M4 8V18H8V12H12V18H16V8"/></svg><span>Reset</span></button><button id="full" aria-label="Full screen" title="Full screen"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8V2h6m4 0h6v6M2 12v6h6m4 0h6v-6"/></svg></button></header><nav id="tabs"><button data-area="0" aria-pressed="true">Openings</button><button data-area="1" aria-pressed="false">Systems</button><button data-area="4" aria-pressed="false">Formations</button><button data-area="2" aria-pressed="false">Tactics</button><button data-area="5" aria-pressed="false">Strategy</button><button data-area="3" aria-pressed="false">Checkmates</button><button data-area="6" aria-pressed="false">Favourites</button><button id="playTab" aria-pressed="false">Sandbox</button></nav><section id="sandbox" hidden aria-label="Chess sandbox">
+<button id=home title="Back to start"><svg width=20 height=20 fill=none stroke=currentColor stroke-width=1.8><path d="M1 10L10 2L19 10M4 8V18H8V12H12V18H16V8"/></svg><span>Reset</span></button><button id="full" aria-label="Full screen" title="Full screen"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8V2h6m4 0h6v6M2 12v6h6m4 0h6v-6"/></svg></button></header><nav id="tabs"><button data-area="0" aria-pressed="true">Openings</button><button data-area="1" aria-pressed="false">Systems</button><button data-area="4" aria-pressed="false">Formations</button><button data-area="2" aria-pressed="false">Tactics</button><button data-area="5" aria-pressed="false">Strategy</button><button data-area="3" aria-pressed="false">Checkmates</button><button data-area="6" aria-pressed="false">Favourites</button><button data-area="7" aria-pressed="false">Custom</button><button id="playTab" aria-pressed="false">Sandbox</button></nav><section id="sandbox" hidden aria-label="Chess sandbox">
 <div class="labWrap">
 <div class="labPlay">
 <div class="labTop"><div class="labTabs"><button id="sPlay">Play</button><button id="sEdit">Set up</button></div><div id="sTurn"></div></div>
-<div id="sBoard" aria-label="Interactive board" role="group"></div>
+<div class="boardUnit5"><div class="taken5" id="takenTop5"></div><div class="grid5"><div id="meter5" role="img"><i></i><span></span></div><div id="sBoard" aria-label="Interactive board" role="group"></div></div><div class="taken5" id="takenBase5"></div></div>
 <div class="labTools"><button id="sStart" title="First position">⇤</button><button id="sUndo" title="Previous move (Left)">‹</button><button id="sRedo" title="Next move (Right)">›</button><button id="sEnd" title="Latest position">⇥</button><button id="sFlip">Flip</button><button id="sNew">New game</button></div>
 <div id="sHint" role="status"></div>
 </div>
 <div class="labInfo">
-<div class="labTitle"><h2>Sandbox</h2><button id="sBack">Back to atlas</button></div>
+<div class="labTitle"><h2>Sandbox</h2><button id="view5">Display</button><button id="sBack">Back to atlas</button></div>
 <div id="sEditor" hidden>
 <div class="labCard"><h3>Piece tray</h3><div id="sTray"></div><div class="labTools"><button id="sPick">Move</button><button id="sErase">Eraser</button><button id="sClear">Clear</button><button id="sFull">Full board</button></div>
 <h3>Side to move</h3><div class="labTools"><button id="sWhite">White</button><button id="sBlack">Black</button></div>
 <h3>Castling rights</h3><div id="sRights"></div><p id="sInvalid"></p>
-<div class="labTools"><button id="sApply" class="sAccent">Play position</button><button id="sCancel">Cancel</button><button id="sSaveSetup">☆ Save setup</button></div><div id="sPattern"></div></div></div>
-<div id="sLive"><div class="labCard"><div class="labKicker">Position</div><div id="sOpening"></div><div id="sIdeas"></div></div>
-<div class="labCard"><div class="labRow"><h3>Move history</h3><button id="sSave">☆ Save line</button></div><div id="sMoves"></div><div id="sBranches"></div></div>
-<div class="labCard"><div class="labRow"><h3>Stockfish 18 Lite</h3><button id="sEngine">Analysis</button></div><div id="sEval"></div></div></div>
-<details class="labCard" id="sFile"><summary>Position &amp; saved lines</summary><p>Paste a FEN position or copy the current board.</p><textarea id="sFen" aria-label="FEN position" rows="3" spellcheck="false"></textarea><div class="labTools"><button id="sImport">Load setup</button><button id="sCopy">Copy FEN</button></div><div id="sShelf"></div></details>
+<div class="labTools"><button id="sApply" class="sAccent">Play position</button><button id="sCancel">Cancel</button><button id="addSetup5">Save custom</button><button id="sSaveSetup">☆ Save setup</button></div><div id="sPattern"></div></div></div>
+<div id="sLive"><div class="labCard"><div class="labRow"><h3>Stockfish 18 Lite</h3><div class="opts5"><button id="arrows5">Arrows</button><button id="sEngine">Analysis</button></div></div><div id="sEval"></div></div><div class="save5"><button id="saveBoard5">☆ Board</button><button id="sSave">☆ Line</button><button id="add5">＋ Save custom</button></div><div class="labCard"><div class="labRow"><h3>Move history</h3></div><div id="sMoves"></div><div id="sBranches"></div></div><div class="labCard"><div class="labRow"><div class="labKicker">Position</div><button id="lessons5">Lessons</button></div><div id="sOpening"></div><div id="sIdeas"></div></div></div><details class="labCard" id="sFile"><summary>Position &amp; saved lines</summary><p>Paste a FEN position or copy the current board.</p><textarea id="sFen" aria-label="FEN position" rows="3" spellcheck="false"></textarea><div class="labTools"><button id="sImport">Load setup</button><button id="sCopy">Copy FEN</button></div><div id="sShelf"></div></details>
 </div></div><div id="sGhost" hidden></div></section>
 <section id="shelf" hidden><div class="shelfBar"><h2 id="shelfHeading"></h2><input id="filter26" type="search" placeholder="Filter these boards" aria-label="Filter these boards"><button data-size="-25" aria-label="Smaller boards">−</button><button data-size="25" aria-label="Larger boards">+</button></div><div id="shelfFilters"></div><div id="atlasGrid"></div></section>
 <div class="tools" id="flowControls" hidden><button id="restartLine">Start</button><button id="earlier">Previous</button><div id="counter"></div><button id="later">Next</button><button id="showAll">Fit tree</button><button id="bringList" hidden>List</button><button id="exitFlow">Exit discovery</button></div>
@@ -369,7 +530,20 @@ header #stars{display:none!important}
 <section id="side" hidden><div><div id="paneTitle"></div><button id="sheetSize" aria-label="Expand panel">⌃</button><button id="closeSide" aria-label="Close panel">×</button></div><div id="items"></div></section>
 <svg id="cursor" hidden width="24" height="24" viewBox="0 0 24 24"><path stroke="#11222d" stroke-width="5" d="M2 12h20M12 2v20"/><path stroke="white" fill="none" stroke-width="2" d="M2 12h20M12 2v20M5 9l-3 3 3 3M19 9l3 3-3 3M9 5l3-3 3 3M9 19l3 3 3-3"/></svg>
 <div id="preview" hidden></div><button id="compareExit" hidden>Close comparison</button><div id="bookbar" class="tools"><label style="--tone:#90e2c2"><input type="checkbox" checked data-cat="C">Classical</label><button title="Discover Classical" aria-label="Discover Classical" class="lens" style="--tone:#90e2c2" data-discover="C"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="6"/><path d="M13 13L19 19"/></svg></button><label style="--tone:#ffb460"><input type="checkbox" checked data-cat="S">Shock</label><button title="Discover Shock" aria-label="Discover Shock" class="lens" style="--tone:#ffb460" data-discover="S"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="6"/><path d="M13 13L19 19"/></svg></button><label style="--tone:#c8a4ff"><input type="checkbox" checked data-cat="B">Blitz / Troll</label><button title="Discover Blitz / Troll" aria-label="Discover Blitz / Troll" class="lens" style="--tone:#c8a4ff" data-discover="B"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="6"/><path d="M13 13L19 19"/></svg></button><button id="path4" title="Opening and line history"><span id="current4">Line history</span></button><button id="legal" aria-pressed="false" title="Show every legal move, including positions outside the book">All legal moves</button><button id="load" title="Load the extended Lichess opening book from GitHub">Load Lichess book</button></div><footer><div class=tools><button id=minus title="Zoom out">−</button><div id=pct></div><button id=plus title="Zoom in">+</button><button id=center title="Centre selection"><svg width=19 height=19 fill=none stroke=currentColor stroke-width=2><path d="M2 7V2h5m5 0h5v5m0 5v5h-5m-5 0H2v-5"/></svg></button></div><div class=box>Middle-drag to pan · Double-click to follow · Right-click to focus</div><div class=tools><button id="isolate" aria-pressed="false">Focus</button><button id=back>Step back</button></div></footer>
-<dialog id="trail4" aria-labelledby="trailHeading4"><div><h2 id="trailHeading4">Opening history</h2><button id="trailClose4">Done</button></div><div id="trailBody4"></div></dialog><dialog id="touchBox"><div class="touchRow"><h2>Touch controls</h2><button aria-label="Close touch controls">Done</button></div><p>Focus a board with</p><div class="touchRow"><button data-gesture="hold">Hold</button><button data-gesture="double">Double-tap</button></div><p id="touchHelp"></p><p>Drag to pan and pinch to zoom. Drag the panel title to resize it on a phone.</p><button id="touchFollow" class="touchAction">Focus and follow selected line</button><button id="touchLab" class="touchAction">Play selected board</button><button id="touchRotate" class="touchAction">Rotate timeline</button><button id="touchFlip" class="touchAction">Flip boards</button></dialog><dialog id="studyRoom"><div class="roomHead"><strong>OPENING ATLAS &nbsp; / &nbsp; COACH</strong><button id="roomLab">Try in sandbox ↗</button><button id="exitCoach">Back to timeline ×</button></div><div id="lessonPage"></div></dialog><script>const book=`
+<dialog id="trail4" aria-labelledby="trailHeading4"><div><h2 id="trailHeading4">Opening history</h2><button id="trailClose4">Done</button></div><div id="trailBody4"></div></dialog><dialog id="pick5" class="modal5"><div class="top5"><h2>Board actions</h2><button data-close5>Done</button></div><div id="picked5"></div></dialog>
+<dialog id="custom5" class="modal5">
+<form id="customForm5">
+<div class="top5"><h2 id="editorTitle5">Save custom line</h2><button type="button" data-close5>Cancel</button></div>
+<div class="preview5" id="customPreview5"></div>
+<label>Name<input required maxlength="100" id="customName5" autocomplete="off" placeholder="Name this position or line"></label>
+<label>Collection<select id="customArea5"></select></label>
+<label>Lesson or notes <small>Optional</small><textarea rows="3" maxlength="1600" id="customText5" placeholder="What should I look for here?"></textarea></label>
+<p>Saved in this browser under Custom. Personal entries are marked in purple and keep the original opening name intact.</p>
+<div class="top5"><button hidden type="button" id="remove5">Delete</button><button type="submit" class="primary5">Save to Custom</button></div>
+</form></dialog>
+<dialog id="prefs5" class="modal5">
+<div class="top5"><h2>Sandbox display</h2><button data-close5>Done</button></div><div id="opts5"></div>
+</dialog><div id="toast5" role="status" hidden></div><dialog id="touchBox"><div class="touchRow"><h2>Touch controls</h2><button aria-label="Close touch controls">Done</button></div><p>Focus a board with</p><div class="touchRow"><button data-gesture="hold">Hold</button><button data-gesture="double">Double-tap</button></div><p id="touchHelp"></p><p>Drag to pan and pinch to zoom. Drag the panel title to resize it on a phone.</p><button id="touchFollow" class="touchAction">Focus and follow selected line</button><button id="touchLab" class="touchAction">Play selected board</button><button id="touchRotate" class="touchAction">Rotate timeline</button><button id="touchFlip" class="touchAction">Flip boards</button></dialog><dialog id="studyRoom"><div class="roomHead"><strong>OPENING ATLAS &nbsp; / &nbsp; COACH</strong><button id="roomLab">Try in sandbox ↗</button><button id="exitCoach">Back to timeline ×</button></div><div id="lessonPage"></div></dialog><script>const book=`
 e2e4|King’s Pawn Opening
  c7c6|Caro-Kann Defence
   d2d4 d7d5
@@ -642,7 +816,7 @@ function parent(n){return n.p}
 function rawOptions(n){
  for(let [u,m] of n.group.replies){let c=insert(n,u,false);c.known=true}
  if(all)for(let u of legal(n))insert(n,u,false)
- return all||n.level<=1?n.kids:n.kids.filter(t=>t.known||t.played4)
+ return all||n.level<=1?n.kids:n.kids.filter(t=>t.known||t.played4||t.my5||t.end5)
 }
 function routes(n){
  return [n,...n.group.lines.filter(t=>t!==n&&t.level&&(t.known||t.played4)&&n.level)]
@@ -657,7 +831,7 @@ function decorate(n){
  n.caption=esc(title.length>26?title.slice(0,25)+'…':title)
  n.hint=esc(title+' · ')
  n.routes=routes(n);if(n.routes.length<2)n.routes=null
- n.count=enabled.size===3?(all?legal(n).length:n.level<=1?20:n.group.replies.size+n.kids.filter(t=>t.played4&&!n.group.replies.has(t.u)).length):options(n).length
+ n.count=enabled.size===3?(all?legal(n).length:n.level<=1?20:n.group.replies.size+n.kids.filter(t=>(t.played4||t.my5||t.end5)&&!n.group.replies.has(t.u)).length):options(n).length
 }
 function importText(text){
  let count=0
@@ -1051,19 +1225,10 @@ function openSample(){let id=location.hash.slice(7);if(location.hash.startsWith(
 window.addEventListener('hashchange',openSample)
 
 
-function saveKey(n,type){return type==='board'?key(n):seq(n)}
-function star(n,type){
- let k=saveKey(n,type),i=saved.findIndex(a=>a.k===k&&a.type===type)
- if(i>=0)saved.splice(i,1)
- else saved.unshift({k,type,line:seq(n),name:titleOf(n)||opening(n),text:pgn(n)})
- persist();renderPanel()
-}
-function persist(){try{localStorage.setItem('openingAtlasStars1',JSON.stringify(saved));storageOK=true}catch{storageOK=false}}
-function restore(s){
- let n=root
- for(let u of s.line.split(' ')){if(!legal(n).includes(u))return;n=insert(n,u,false)}
- setPanel('analysis');reveal(n)
-}
+function saveKey(n,type){return type==='board'?key(n):lineKey5(n)}
+function star(n,type){fav5(n,type)}
+function persist(){index5();try{localStorage.setItem('openingAtlasStars1',JSON.stringify(saved));storageOK=true}catch{storageOK=false}}
+function restore(s){restore5(s)}
 function setPanel(v){if(previousView){let last=discovery?.list[discovery.at];leaveView(false);if(last)reveal(last);else draw()}
  pane=v;$('side').hidden=!v;document.body.classList.toggle('open',!!v)
  for(let t of ['analysis','stars'])$(t).setAttribute('aria-pressed',String(t===v))
@@ -1075,19 +1240,19 @@ function renderPanel(){
  $('paneTitle').textContent=pane==='stars'?'Favourites':'Position analysis'
  let warn=storageOK?'':'<p>Browser storage unavailable. Saves last for this session only.</p>'
  if(pane==='stars'){
- items.innerHTML=warn+(saved.length?saved.map((s,i)=>'<div class="saved"><button data-open="'+i+'"><small>'+esc(s.type==='board'?'Position':'Line')+'</small><b>'+esc(s.name)+'</b>'+esc(s.text)+'</button><button aria-label="Remove favourite" data-remove="'+i+'">×</button></div>').join(''):'<p>Choose a board in Analysis, then save the position or the line that led to it.</p>')
+ items.innerHTML=warn+(saved.length?saved.map((s,i)=>'<div class="saved"><button data-open="'+i+'"><small>'+esc(s.type==='board'?'Position':'Line')+'</small><b>'+esc(s.name)+'</b>'+esc(s.text)+'</button><button aria-label="Remove favourite" data-remove="'+i+'">×</button></div>').join(''):'<p>Select the star on any board to save a position or line.</p>')
  return
  }
  if(!n||n===root){items.innerHTML='<p>Select a first move to see its plan, strengths and risks.</p>';return}
  let choices=options(n);analyse(n)
  let save=['board','line'].map(t=>{let yes=saved.some(a=>a.type===t&&a.k===saveKey(n,t));return '<button data-save="'+t+'" aria-pressed="'+yes+'">'+(yes?'★ Saved ':'☆ Save ')+t+'</button>'}).join('')
- items.innerHTML=warn+'<div id="coachInline">'+contentCoach(n,true)+'</div><div class="actions">'+save+'</div>'+'<h3>Continuations</h3>'+(choices.map(t=>'<button class="next" data-next="'+t.id+'"><b>'+esc(notation(t))+'</b>'+esc(titleOf(t))+'</button>').join('')||'<p>No further replies in this view.</p>')+linkBar(n)+'<p class="fine">Select an engine line to preview its moves. Scores compare the previous and current positions from White’s perspective. Teaching examples may differ from engine choices.</p>'+ancestry4(n)
+ items.innerHTML=warn+'<div id="coachInline">'+contentCoach(n,true)+'</div><div class="actions">'+save+'</div>'+(n.end5||[]).map(c=>'<button data-own5="'+c.id+'">Custom · '+esc(c.name)+'</button>').join('')+'<h3>Continuations</h3>'+(choices.map(t=>'<button class="next" data-next="'+t.id+'"><b>'+esc(notation(t))+'</b>'+esc(titleOf(t))+'</button>').join('')||'<p>No further replies in this view.</p>')+linkBar(n)+'<p class="fine">Select an engine line to preview its moves. Scores compare the previous and current positions from White’s perspective. Teaching examples may differ from engine choices.</p>'+ancestry4(n)
  items.scrollTop=0
 }
 
 
 const lessonRows=[[1,"London System",".","d4 d5 Nf3 Nf6 Bf4 e6 e3 c5 c3","Develop the dark-squared bishop before closing the diagonal with e3. The c3, d4 and e3 triangle gives White a stable base for Ne5.","Black can attack d4 with c5 and target b2 with Qb6 while the bishop is away.","Accelerated London,Jobava London,Outpost","","c3 d4 e3 f4","A queen’s pawn setup with the dark-squared bishop developed to f4 before e3 shuts it in.",null,"Queen’s pawn systems",["Accelerated London","Jobava London"]],[1,"Accelerated London",".","d4 d5 Bf4 Nf6 e3 c5 c3 Nc6 Nd2","Putting the bishop on f4 before Nf3 keeps the g1 knight flexible. White can prepare e4 or delay committing the kingside.","Check whether Black can exploit the early bishop move with Qb6. Protect b2 or arrange counterplay before continuing the setup.","London System,Jobava London","","d4 f4 d2","A London move order with Bf4 on move two, before the king’s knight develops.","Accelerated London System","Queen’s pawn systems",[]],[1,"Jobava London",".","d4 d5 Nc3 Nf6 Bf4 e6 Nb5 Na6","The c3 knight can jump to b5. Together with the bishop on f4 it threatens c7 and a fork of the king and rook.","Na6 covers c7 in this example. Black can also prevent Nb5 earlier with a6. The c3 knight blocks White’s c-pawn.","Knight fork,London System,Barry Attack,Richter–Veresov Attack","","b5 f4 c7","A London setup combining d4, Nc3 and Bf4, often with pressure on c7.","Jobava–Rapport System; Jobava London System","Queen’s pawn systems",[]],[1,"Colle System",".","d4 d5 Nf3 Nf6 e3 e6 Bd3 c5 c3 Nc6 Nbd2 Bd6 O-O O-O e4","The quiet triangle prepares a specific break. Once the king is safe, e4 challenges d5 and opens the c1 bishop’s diagonal.","Black can exchange on d4 or control e4 before the break. Leaving the centre closed can make the c1 bishop difficult to use.","Colle-Zukertort,Stonewall Attack","","e4 d5 d3","A d4 setup with Nf3, e3, Bd3 and usually c3, designed to prepare the e4 break.","Colle–Koltanowski System","Queen’s pawn systems",[]],[1,"Colle-Zukertort",".","d4 d5 Nf3 Nf6 e3 e6 Bd3 c5 b3 Nc6 Bb2","White sends the dark-squared bishop to b2. If the d-pawn advances or exchanges, the diagonal towards g7 can open.","Black can put pressure on d4 before White finishes developing. A closed d4 square limits the bishop.","Colle System,Fianchetto","","b2 d4 g7","A Colle setup where White develops the queen’s bishop to b2 behind a b3 pawn.","Zukertort System","Queen’s pawn systems",[]],[1,"Stonewall Attack",".","d4 d5 e3 Nf6 Bd3 e6 f4 c5 c3 Nc6 Nf3","White’s pawns hold e5 for a knight. The bishop on d3 points towards h7, a natural target if Black castles short.","The light squares e4 and c4 need attention. Black can exchange the d3 bishop or install a knight on e4.","Stonewall Dutch,Outpost,Greek gift,Stonewall formation,Leningrad Dutch,Classical Dutch,Bird’s Opening","","c3 d4 e3 f4 e5","A White setup with pawns on c3, d4, e3 and f4 that supports a knight on e5.",null,"Queen’s pawn systems",[]],[1,"Stonewall Dutch",".","d4 f5 g3 Nf6 Bg2 e6 Nf3 d5 O-O Bd6 c4 c6","The c6, d5, e6 and f5 pawns give Black a durable grip on e4. A knight there can support a kingside attack.","White can contest e4, trade the bishop on d6 or occupy e5. Black’s c8 bishop often needs a long route into play.","Stonewall Attack,Outpost,Stonewall formation,Leningrad Dutch,Classical Dutch","","c6 d5 e6 f5 e4","A Dutch Defence setup with Black’s pawns on c6, d5, e6 and f5, usually supporting a knight on e4.","Dutch Stonewall","Other setups",[]],[1,"King’s Indian Attack",".","Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 d3 O-O Nbd2 c5 e4","The fianchetto shelters White’s king. The d3 pawn and d2 knight support e4, and e5 may drive the f6 knight away.","Black gains queenside space with c5 and b5. White needs a timely central break to avoid being squeezed.","Fianchetto,King’s Indian Defence","","g2 d3 e4 d2","A flexible White setup combining a kingside fianchetto with d3, Nbd2 and e4.","KIA","Other setups",[]],[1,"King’s Indian Defence",".","d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5","Black gives White space first, then challenges d4 with e5. A closed centre after d5 can support a kingside pawn advance.","White can play on the queenside with b4 and c5. Opening the centre at the wrong time can expose Black’s lack of space.","Fianchetto,King’s Indian Attack","","g7 e5 d4","A defence against a broad white pawn centre using …Nf6, …g6, …Bg7 and …d6 before challenging it.","KID","Other setups",[]],[1,"Hippopotamus",".","e4 g6 d4 Bg7 Nc3 d6 Nf3 e6 Be2 b6 O-O Bb7 Re1 Nd7 Bf1 Ne7 a4 a6 h3 h6","Both bishops sit on long diagonals and both knights develop behind the pawns. Black waits to choose c5, e5 or f5 according to White’s centre.","White can restrict the bishops by closing the centre. Black must prepare a break before the lack of space becomes permanent.","Hedgehog,Fianchetto,Double fianchetto system","","b7 g7 d7 e7","A compact double fianchetto with knights usually on d7 and e7, delaying the central pawn breaks.","Hippo; Hippopotamus Defence","Other setups",[]],[4,"Hedgehog",".","c4 c5 Nf3 Nf6 g3 b6 Bg2 Bb7 O-O e6 Nc3 Be7 d4 cxd4 Qxd4 d6 Rd1 a6","Black keeps pawns on a6, b6, d6 and e6. The compact line hides the possibility of b5 or d5, releasing several pieces together.","White can double rooks on the d-file and stop the freeing breaks. A premature break may simply lose a pawn.","Maróczy Bind,Fianchetto","","a6 b6 d6 e6","A compact formation with black pawns typically on a6, b6, d6 and e6, ready for …b5 or …d5.",null,"Structures and development",[]],[4,"Maróczy Bind",".","e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 g6 c4","White’s pawns on c4 and e4 both control d5. That makes Black’s usual freeing break harder to arrange.","Black can trade pieces to relieve the space disadvantage and prepare b5. White must also watch the d4 knight.","Hedgehog,Outpost,Dragon Variation,Accelerated Dragon,Scheveningen Variation","","c4 e4 d5","White pawns on c4 and e4 restrain …d5 after the black c-pawn has been exchanged for White’s d-pawn.","Maroczy Bind","Structures and development",[]],[4,"Carlsbad structure",".","d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3","White’s half-open c-file points at c6. A minority attack with b4 and b5 can leave that pawn isolated or backward.","Black can counter in the centre or on the kingside while White spends time moving queenside pawns.","Minority attack,Isolated queen’s pawn,Hanging pawns,Backward pawn,Slav formation,Pawn chain","","c6 d5 d4 e3","An asymmetric pawn structure with a half-open c-file for White and e-file for Black, often from the Exchange Queen’s Gambit.","Karlsbad structure","Structures and development",[]],[5,"Minority attack",".","d4 d5 c4 e6 Nc3 Nf6 cxd5 exd5 Bg5 c6 e3 Be7 Bd3 O-O Qc2 Nbd7 Nge2 Re8 O-O Nf8 Rab1 Bd6 b4","White advances two queenside pawns against three. The point of b4–b5 is to create a lasting target on c6, not to win a pawn immediately.","Black can postpone the exchange, play a5, or create threats on the opposite wing. Protect the king before starting a slow attack.","Carlsbad structure,Hanging pawns,Backward pawn","","b4 b5 c6","An advance by fewer pawns against a larger pawn group to create a lasting weakness.",null,"Planning and endings",[]],[4,"Isolated queen’s pawn",".","d4 d5 c4 e6 Nc3 c5 cxd5 exd5 Nf3 Nc6 g3 Nf6 Bg2 Be7 O-O O-O dxc5 Bxc5","Black’s d5 pawn has no friendly c- or e-pawn. It controls c4 and e4, and a well-timed d4 can open the position for the bishops.","White can blockade on d4 and trade pieces. With fewer attackers on the board, the isolated pawn may need constant protection.","Hanging pawns,Outpost,Doubled pawns,Isolated pawn,Pawn island","","d5 d4 e4","A d-pawn with no friendly pawns on the c- or e-files to support it.","IQP; Isolani","Structures and development",[]],[4,"Hanging pawns",".","d4 Nf6 c4 e6 Nf3 b6 g3 Bb7 Bg2 Be7 O-O O-O Nc3 d5 cxd5 exd5 Bg5 c5 dxc5 bxc5","Black has neighbouring c5 and d5 pawns without support from the b- or e-file. Either pawn can advance to open a diagonal or dislodge a defender.","White can attack both pawns until one advances. The other can then become a fixed target.","Isolated queen’s pawn,Carlsbad structure,Backward pawn,Minority attack","","c5 d5","Two neighbouring pawns, usually on c4 and d4 or c5 and d5, with no friendly pawns on the adjacent outer files.",null,"Structures and development",[]],[4,"Fianchetto",".","Nf3 d5 g3 Nf6 Bg2","The bishop develops to g2 after g3. Its long diagonal runs through f3, e4 and d5 towards a8 once the knight moves.","A stable enemy pawn chain can block the diagonal. Exchanging this bishop may leave holes near the king.","King’s Indian Attack,Hippopotamus,Double fianchetto system,Queen’s Indian Defence,Catalan Opening,Owen’s Defence,Larsen’s Opening","","g2 f3 e4 d5","Developing a bishop to b2, g2, b7 or g7 behind an advanced knight’s pawn to work along a long diagonal.",null,"Structures and development",["King’s Indian Defence","Catalan Opening","Double fianchetto system"]],[1,"Botvinnik System",".","c4 e5 Nc3 Nc6 g3 g6 Bg2 Bg7 d3 d6 e4","The c4 and e4 pawns clamp down on d5. White can develop the king’s knight to e2 and prepare f4.","The d4 square is hard for White’s pawns to defend. Black can manoeuvre a knight there or prepare f5.","Maróczy Bind,Outpost","","c4 e4 d5 d4","An English Opening setup with White’s pawns on c4, d3 and e4 and a bishop on g2.",null,"Other setups",[]],[1,"Cow Opening",".","e3 d5 d3 e5 Ne2 Nf6 Nd2 Nc6 Nb3 Bd6 Ng3","The knights travel to b3 and g3 via d2 and e2. White can later strike at the centre with d4 or e4.","Moving both knights twice gives Black time to occupy the centre. Look for an early break if Black begins pushing the pawns forward.","Hippopotamus,King’s Indian Attack","","b3 g3 e3 d3","A modern novelty with d3 and e3 followed by knights rerouting through d2 and e2 to b3 and g3.","The Cow","Other setups",[]],[1,"Italian slow build-up",".","e4 e5 Nf3 Nc6 Bc4 Bc5 d3 Nf6 O-O d6 c3 O-O Re1 a6 Bb3 Ba7 Nbd2","White keeps the centre stable with d3, prepares d4 with c3 and can reroute the d2 knight through f1 to g3.","Black can prepare d5 before White completes the manoeuvre. Check whether e4 is protected each time a knight moves.","Greek gift,Outpost","","c3 d3 d2 f1 g3","A quiet Italian setup using d3 and c3 to prepare a later d4 break and a knight transfer.","Giuoco Pianissimo","Other setups",[]],[2,"Knight fork","Kh1 Nb5 ke8 ra8","Nc7+ Kd7 Nxa8","The knight on c7 checks e8 and attacks a8. Black must answer the check, so the rook falls next.","Before lining up a king and rook, check for squares from which a knight can reach both.","Double attack,Jobava London","","c7 e8 a8","One knight attacks two or more targets at once. A check can force the king to move before another target falls.",null,"Tactical motifs",["Royal fork","Family fork"]],[2,"Double attack","Ka1 Qd1 kg8 ne5","Qd5+ Kh8 Qxe5+","A queen can attack in more than one direction. Here a diagonal check buys time to take the target on e5.","An interposition that protects the second target can defeat this idea.","Knight fork,Skewer,Royal fork,Family fork,Bishop fork,Queen fork,Rook fork,Pawn fork","","d5 g8 e5","A single move creates two threats. They can come from the same piece or from different pieces.",null,"Tactical motifs",["Knight fork","Central pawn fork","Royal fork"]],[2,"Absolute pin","Ka1 Ra2 ke8 ne7","Re2 Kd8","The rook lines up the knight and king. The knight cannot legally leave the e-file while the king remains behind it.","Break the alignment and protect the pinned piece at the same time. Kd8 frees the knight and keeps it defended. A rook capture on e7 would now cost White the exchange.","Relative pin,Skewer,X-ray attack,X-ray defence","","e2 e7 e8","A piece may not legally leave a line if doing so would expose its own king to check.",null,"Tactical motifs",["Budapest Gambit trap","Blackburne Shilling Gambit trap"]],[2,"Relative pin","Ka1 Ba2 kh8 qf7 nd5","Bb3 Kh7","A piece shielding a queen may legally move. The cost of losing the queen can make it stay put just as effectively.","Moving the knight could expose f7 to Bxf7. Look first for a knight check or a stronger counterthreat.","Absolute pin,Skewer,Torre Attack,Trompowsky Attack","","b3 d5 f7","A piece can legally move, but doing so exposes a valuable piece or another important target.",null,"Tactical motifs",["Légal’s mate"]],[2,"Skewer","Ka1 Ra2 ke6 qe8","Re2+ Kd6 Rxe8","The rook checks the king from e2. When the king steps aside it exposes the queen behind it.","Keep valuable pieces off the same open line, or interpose a protected piece to meet the check.","Absolute pin,Double attack,X-ray attack,X-ray defence","","e2 e6 e8","A line attack drives the front target away to expose a second target behind it.",null,"Tactical motifs",[]],[2,"Discovered attack","Ka1 Re1 Be2 kg8 qe8","Bc4+ Kh8 Rxe8+","Moving the bishop uncovers the rook’s attack on the queen. The bishop gives check, so Black has no time to rescue the queen.","Avoid placing a queen opposite a rook when the only obstruction is an enemy piece.","Double check,Clearance,Windmill,Discovered check,Line clearance","","c4 e1 e8","Moving a blocking piece uncovers an attack by a friendly bishop, rook or queen behind it.",null,"Tactical motifs",["Discovered check","Windmill"]],[2,"Double check","Ka1 Re1 Be2 ke8","Bb5+ Kd8","The bishop checks along the b5–e8 diagonal and simultaneously uncovers the rook on e1. Only a king move can answer both checks.","Look for two lines converging on the king before removing a blocker.","Discovered attack,Smothered mate","","b5 e1 e8","Two pieces give check simultaneously. The only legal responses are king moves.",null,"Tactical motifs",[]],[2,"Deflection","Ka1 Re1 Rd1 kg8 re8 qd8 bd6","Rxe8+ Qxe8 Rxd6","Black’s queen has two jobs. White trades the rook on e8 with check and draws the queen away from the bishop on d6.","Look for another way to recapture or move the king instead. A defender with two jobs is vulnerable.","Overloading,Decoy,Exchange sacrifice,Desperado","","d8 e8 d6","A forcing move draws a defending piece away from a duty it must perform.","Diversion","Tactical motifs",["Opera mate"]],[2,"Decoy","Kh1 Nb5 Re1 kd8 ra8","Re8+ Kxe8 Nc7+ Kd7 Nxa8","Offer a piece on a square where accepting it enables a tactic. Here the rook lures the king into range of a knight fork.","Check the destination before accepting material. A decoy works only if the resulting threat is worth the offer.","Knight fork,Deflection","","e8 c7 a8","A sacrifice or forcing move draws a piece to a particular square where it becomes vulnerable.","Attraction","Tactical motifs",["Légal’s mate"]],[2,"Removal of the defender","Ka1 Qd1 Bg5 kg8 nf6 qd5 pg7","Bxf6 gxf6 Qxd5+","White removes the knight guarding d5. When Black recaptures the bishop with the g-pawn, the queen on d5 is undefended.","Count every attacker and defender before putting the queen in front of a knight.","Deflection,Overloading","","g5 d5 f6","A key defender is captured or driven away so that its former target can be taken.","Elimination of the defender","Tactical motifs",[]],[2,"Clearance","Ka1 Rd1 Bd3 kg8 qd8","Bh7+ Kxh7 Rxd8","The bishop vacates the d-file with check. The rook can now travel from d1 to d8 in one move.","Check the whole file behind an attacking bishop, especially before following a sacrifice.","Discovered attack,Greek gift,Line clearance","","d1 d3 d8","A piece vacates a square or a line so another friendly piece can use it.","Space clearance","Tactical motifs",["Line clearance"]],[2,"Zwischenzug","Ka1 Qd1 Bc4 ke8 rd8 pf7","Bxf7+ Kxf7 Qxd8","Instead of immediately taking the rook on d8, White inserts a check on f7. This illustrates the timing of an in-between move.","Taking the rook immediately would allow Kxd8. In this example the black king leaves e8 to take the bishop instead, so it can no longer recapture on d8.","Desperado,Clearance,Zwischenschach,Countercheck","","f7 d8","An unexpected intermediate move interrupts an anticipated sequence, usually with a more urgent threat.","Intermezzo; In-between move","Tactical motifs",["Zwischenschach"]],[2,"Desperado","Ka1 Nh7 kg8 pf6 pg7 pf7","Nxf6+ gxf6","The knight on h7 is attacked by the king. Before it goes, it takes f6 with check so Black must respond. This is a material-saving attempt.","Always compare the sacrifice with a retreat. A desperado is useful when the piece cannot be saved on good terms.","Zwischenzug,Double attack,Exchange sacrifice,Deflection","","h7 f6 g7","A piece likely to be lost extracts a final benefit before it is captured.",null,"Tactical motifs",[]],[5,"Zugzwang","Kf5 Pe4 kd4 pe5","Ke6 Kxe4 Kf6 Kf4","Both kings attack the other pawn while guarding their own. White must move, and every legal move abandons e4. This mutual zugzwang is called the trébuchet.","Before entering the position, count whose turn it will be. An extra pawn move elsewhere could reverse the result.","Opposition,Stalemate trap,Distant opposition,Diagonal opposition,Triangulation","","f5 d4 e4 e5","A position where the obligation to move worsens the result compared with being able to pass.","Compulsion to move","Planning and endings",[]],[5,"Opposition","Kc5 Pc4 kc7","Kd5 Kd7 c5","With one empty square between the kings, the player who moves first may have to yield ground. Here Black mirrors the white king, then White spends a pawn move.","Do not spend a reserve pawn move too early. The side to move can determine whether a king enters the next rank.","Zugzwang,Passed pawn,Distant opposition,Diagonal opposition,Triangulation,King activity,Key squares,Shouldering","","c5 c6 c7","Kings face one another across an odd number of intervening squares. The player without the move holds the opposition.",null,"Planning and endings",["Distant opposition","Diagonal opposition"]],[4,"Passed pawn","Kc5 Pb5 kh7 pg6","b6 g5 b7 g4 b8=Q","There is no black pawn ahead of the b-pawn on its file or either neighbouring file. Count how many moves each pawn needs to promote.","A king or piece can still stop a passed pawn. Here the black king is outside the square needed to catch it.","Opposition,Underpromotion,Connected passed pawns,Outside passed pawn,Protected passed pawn,Pawn breakthrough,Pawn race,Rule of the square,Pawn majority","","b5 b8 g6","No opposing pawn remains in front of this pawn on its file or either neighbouring file.",null,"Structures and development",["Outside passed pawn","Connected passed pawns","Pawn breakthrough"]],[2,"Underpromotion","Kh1 Pc7 ke7 ra7","c8=N+ Kd8 Nxa7","A new knight on c8 attacks the king on e7 and rook on a7. A queen would miss the check from this square.","Check all four promotion choices for forks, immediate mates and accidental stalemates.","Knight fork,Stalemate trap,Promotion with check","","c8 e7 a7","A pawn promotes to a knight, rook or bishop instead of a queen.",null,"Practical resources",[]],[2,"Stalemate trap","Kc6 Qb5 ka8","Qb6","The black king has no legal square after Qb6 but is not in check. The stronger side has thrown away the win.","When the opponent has only a king, check that it has a legal move after each quiet queen move.","Zugzwang,Queen and king mate,Stalemate,Perpetual check","","a8 a7 b7 b8","The defending side forces or invites a position with no legal moves and no check, drawing the game.",null,"Practical resources",[]],[5,"Outpost","Kg1 Nf3 Pd4 Pf4 kg8 pc6 pd5 pe6 pf5","Ne5","The pawns on d4 and f4 both support the knight. Neither neighbouring black pawn can retreat to chase it away.","A piece exchange or a pawn break against d4 or f4 can undermine the outpost.","Stonewall Attack,Stonewall Dutch,Overprotection,Prophylaxis,Weak square,Blockade","","e5 d4 f4","A square deep in enemy territory where a piece can settle without being driven off by an enemy pawn.",null,"Planning and endings",[]],[2,"Greek gift",".","e4 e6 d4 d5 Nc3 Nf6 e5 Nfd7 Bd3 Be7 Nf3 O-O h4 c5 Bxh7+ Kxh7 Ng5+","The bishop on d3 gives itself up to bring the king to h7. Ng5+ then creates time to bring the queen towards h5. The h4 pawn supports g5.","Check the king’s escape squares and the defenders of g5 before sacrificing. This demonstration shows the attacking idea, not a forced win.","Decoy,Clearance,Stonewall Attack","","h7 g5 h5","A bishop sacrifice on h7 or h2 intended to expose the castled king to a knight and queen attack.","Classical bishop sacrifice","Practical resources",[]],[2,"Central pawn fork",".","e4 e5 Nc3 Nf6 Bc4 Nxe4 Nxe4 d5","The pawn on d5 attacks a bishop and a knight. Black saw this fork before taking the apparently defended e4 pawn.","White can avoid the fork by declining the immediate recapture and looking for a counterattack.","Knight fork,Zwischenzug,Pawn fork","","d5 c4 e4","A central pawn advances or captures to attack two pieces at once.","Pawn fork","Practical resources",[]],[2,"Queen blunder",".","e4 e5 Qh5 Nc6 Qxe5+ Nxe5","The queen gives check on e5 but the knight on c6 can capture it. The informal nickname for losing a queen this way is the Botez Gambit.","Before taking with check, look for every legal reply that captures the checking piece.","Double attack,Scholar’s mate,En prise,Trapped piece","","c6 e5","A move that allows the opponent to win the queen without adequate compensation. The nickname is usually humorous.","Botez Gambit","Practical resources",[]],[2,"En passant tactic","Ka1 Re1 Pe5 ke8 pd7 !","d5 exd6+","The e-pawn leaves the rook’s file and uncovers check. En passant is possible only immediately after an adjacent pawn advances two squares.","When testing the resulting line, remove the captured pawn from its landing square. It will not be on the destination square.","Discovered attack,Clearance,Discovered check","","e1 e5 d6 e8","A pawn captures a neighbouring pawn immediately after its two-square advance, as though it had moved one square. Removing both pawns from a rank can open a line.",null,"Practical resources",[]],[2,"Overloading","Kg1 Ra1 Rh1 kf7 qa8 rh8 ra6","Rxa6 Qxa6 Rxh8","The queen on a8 guards both rooks. Once she recaptures on a6, she no longer protects h8. White wins a rook in this sequence.","A single defender can be stretched too thin. Before recapturing, check what the defending piece will leave behind.","Deflection,Removal of the defender,Interference,Grimshaw,Novotny,Plachutta","","a8 a6 h8","One defender has more duties than it can fulfil at the same time.","Overworked piece","Practical resources",[]],[3,"Fool’s mate",".","f3 e5 g4 Qh4#","The queen checks along h4–e1. White has moved the f-pawn and cannot block with g3 because the g-pawn has gone too far.","Keep the e1–h4 diagonal closed or leave a pawn able to block it. This is the shortest possible mate from the initial position.","Scholar’s mate,Back-rank mate","","h4 g3 f2 e1","The fastest possible mate from the initial position. Black’s queen reaches h4 after White weakens the diagonal to e1.","Two-move mate","Opening sequences",[]],[3,"Scholar’s mate",".","e4 e5 Qh5 Nc6 Bc4 Nf6 Qxf7#","The bishop supports the queen on f7. The king cannot capture her or escape through the surrounding pieces.","Before Nf6, Black can interrupt the attack with g6. Counting the attackers on f7 is more important than chasing the queen.","Fool’s mate,Queen blunder","","f7 c4 e8","White’s queen captures f7 with bishop support, typically on move four against an unprepared opponent.","Four-move mate","Opening sequences",[]],[3,"Back-rank mate","Kg1 Re1 kg8 pf7 pg7 ph7","Re8#","Three pawns imprison the king. The rook reaches the open back rank and attacks along it.","Make a safe flight square with a pawn move or keep a defender able to interpose on the back rank.","Ladder mate,Deflection,Luft,Prophylaxis,King safety,Englund Gambit trap,Quiet move","","e8 g8 f7 g7 h7","A rook or queen mates along the back rank while the king’s own pieces obstruct its escape.","Corridor mate","Mating patterns",["Englund Gambit trap"]],[3,"Smothered mate","Kh1 Qd5 Ng5 kh8 rf8 pg7 ph7","Nf7+ Kg8 Nh6+ Kh8 Qg8+ Rxg8 Nf7#","The queen sacrifice forces the rook onto g8. Black’s own pieces surround the king, so a knight can finish the game on its own.","Watch for the double check on h6. A knight check cannot be blocked, so the king needs a flight square or the knight must be captured.","Double check,Decoy,Suffocation mate,Blackburne Shilling Gambit trap,Budapest Gambit trap","","f7 g8 g7 h7 h8","A knight mates a king completely surrounded by its own pieces.",null,"Mating patterns",["Blackburne Shilling Gambit trap","Budapest Gambit trap"]],[3,"Arabian mate","Ka1 Ra7 Nf6 kh8","Rh7#","The knight on f6 covers g8 and protects the rook on h7. The rook covers g7 and checks the cornered king.","Break the knight’s support or leave the corner before the rook arrives.","Anastasia’s mate,Knight fork,Vuković mate,Hook mate","","f6 h7 g8","A rook mates a cornered king with a knight guarding the rook and covering an escape.",null,"Mating patterns",[]],[3,"Anastasia’s mate","Ka1 Ra3 Ne7 kh8 pg7","Rh3#","The knight covers g8 and g6. The king’s own g-pawn blocks g7 while the rook checks up the h-file.","Prevent the knight reaching e7 or keep a piece able to block the h-file.","Arabian mate,Clearance","","e7 g8 g7 g6 h3","A knight cuts off two flight squares as a rook or queen mates on the edge beside an obstructing enemy piece.",null,"Mating patterns",[]],[3,"Boden’s mate","Kh1 Bf4 Bf1 kc8 rd8 nd7","Ba6#","The bishop on a6 checks the king along b7. The other bishop takes b8 and c7. Black’s rook and knight obstruct the remaining exits.","Before castling long, check both diagonal approaches and whether the king’s own pieces trap it.","Double attack,Discovered attack,Balestra mate,Double bishop mate","","a6 f4 c8 d8 d7","Two bishops attack on crossing diagonals while the defending king’s pieces block its other exits.",null,"Mating patterns",[]],[3,"Epaulette mate","Ka1 Qb3 ke8 rd8 rf8","Qe6#","The queen controls all three seventh-rank escape squares. The rooks on the king’s shoulders block d8 and f8.","Avoid enclosing the king between two pieces when the queen can approach along the open file.","Back-rank mate,Queen and king mate","","d8 e8 f8 e6","A queen mates a king whose two side exits are occupied by its own pieces.","Epaulet mate","Mating patterns",[]],[3,"Dovetail mate","Ka1 Qf3 Pe5 kg7 rg8 ph7","Qf6#","The queen checks from a diagonally adjacent square. The king’s two remaining escape squares are occupied by its own pieces.","Free one of the blocked squares or remove the queen’s defender before the check.","Epaulette mate,Queen and king mate,Triangle mate,Kill box mate,Swallow’s tail mate","","g7 f6 g8 h7","A protected queen checks diagonally from an adjacent square while two defenders obstruct the remaining flights.","Cozio’s mate","Mating patterns",[]],[3,"Ladder mate","Kh1 Ra6 Rb7 kg8","Ra8#","One rook seals the seventh rank. The other checks along the eighth. Repeating this pattern can drive a king to the edge.","The defending king should approach an unprotected rook before the two ranks are completely sealed.","Back-rank mate,Rook and king mate,Blind swine mate,Rook on the seventh","","a8 b7 g8","Two heavy pieces alternate checks on neighbouring files or ranks to push the king to the edge.","Lawnmower mate","Mating patterns",[]],[3,"Queen and king mate","Kc6 Qc7 ka8","Qb7#","The queen checks from next to the king. White’s king protects the queen and covers the escape squares.","Keep checking that the defending king is not stalemated before the final move.","Stalemate trap,Epaulette mate","","b7 c6 a8","The queen confines the opposing king to the edge, with the friendly king controlling key escape squares.",null,"Mating patterns",[]],[3,"Rook and king mate","Kf6 Ra1 kf8","Ra8#","The kings face one another. White’s king controls e7, f7 and g7, and the rook removes the last rank.","Without opposition the defending king can usually step off the back rank. Bring your king closer first.","Opposition,Ladder mate","","f6 f8 a8","A rook delivers mate along an edge while its king covers the escape squares on the next rank or file.",null,"Mating patterns",[]],[3,"Two bishops mate","Kc7 Ba4 Bc5 ka8","Bc6#","One bishop checks along the dark diagonal. The second covers a7 while the king covers b8 and b7.","The bishops need help from their king. Keep the defending king away from the corner if possible.","Boden’s mate,Opposition","","c6 c5 c7 a8","Two bishops cover both square colours while the friendly king helps confine the enemy king to a corner.",null,"Mating patterns",[]],[3,"Corner knight mate","Ka1 Ng5 Pf6 kh8 rg8 ph7","Nf7#","The knight checks on f7 while Black’s rook and h-pawn obstruct two exits. White’s pawn controls g7.","A knight check cannot be blocked. Make sure a nearby escape square remains safe.","Smothered mate,Arabian mate","","f7 g7 h8","A knight delivers the final check to a cornered king whose remaining flights are blocked or controlled.","Corner mate","Mating patterns",[]],[3,"Opera mate",".","e4 e5 Nf3 d6 d4 Bg4 dxe5 Bxf3 Qxf3 dxe5 Bc4 Nf6 Qb3 Qe7 Nc3 c6 Bg5 b5 Nxb5 cxb5 Bxb5+ Nbd7 O-O-O Rd8 Rxd7 Rxd7 Rd1 Qe6 Bxd7+ Nxd7 Qb8+ Nxb8 Rd8#","The queen sacrifice deflects the knight from d7. A rook enters on d8, protected by the bishop on g5. Follow the last three moves to see both jobs.","Avoid leaving the king in the centre with pieces still on their starting squares. Each exchange here opens another line for White.","Deflection,Clearance,Morphy’s mate,Pillsbury’s mate","","d8 g5 e8","A rook mates on the back rank with support from a bishop, as in Morphy’s famous Opera Game.",null,"Opening sequences",[]],[3,"Légal’s mate",".","e4 e5 Nf3 d6 Bc4 Bg4 Nc3 g6 Nxe5 Bxd1 Bxf7+ Ke7 Nd5#","White gives up the queen to bring the bishop to f7 with check. The knight on d5 finishes, supported by the other knight’s control of escape squares.","Before accepting the queen, check forcing moves against your king. The pin on the f3 knight was only relative.","Relative pin,Double attack","","d5 e5 f7 e7","A queen offer draws a defender away and two knights and a bishop combine to mate the exposed king.","Legal trap; Légal Trap","Opening sequences",[]],[1,"Torre Attack",".","d4 Nf6 Nf3 e6 Bg5","The bishop pins the knight to the queen. After …Be7 the pin disappears.","","Trompowsky Attack,Relative pin","","g5 f6","White combines d4, Nf3 and Bg5 against a knight on f6, often following with e3 and Bd3.","","Queen’s pawn systems",[]],[1,"Trompowsky Attack",".","d4 Nf6 Bg5","Exchanging on f6 can damage Black’s pawns but gives up the bishop pair.","","Torre Attack,Relative pin","","g5 f6","White plays 2.Bg5 against …Nf6 before committing the king’s knight.","Trompowsky","Queen’s pawn systems",[]],[1,"Barry Attack",".","d4 Nf6 Nf3 g6 Nc3 d5 Bf4","The knight supports e4 but blocks the c-pawn. Black can challenge d4 with …c5.","","Jobava London,Richter–Veresov Attack","","c3 f4","A d4, Nf3, Nc3 and Bf4 setup against a kingside fianchetto, often followed by a direct attack.","","Queen’s pawn systems",[]],[1,"Richter–Veresov Attack",".","d4 d5 Nc3 Nf6 Bg5","The pin reduces the pressure on e4. Black can reinforce the knight with …Nbd7.","","Barry Attack,Jobava London","","c3 g5 e4","White pairs Nc3 with Bg5 against …d5 and …Nf6 to support an early e4.","Veresov Opening","Queen’s pawn systems",[]],[1,"Catalan Opening",".","d4 Nf6 c4 e6 g3 d5 Bg2","The bishop targets d5. After …dxc4 the diagonal opens but White must decide when to recover the pawn.","","Queen’s Indian Defence,Fianchetto","","g2 d5","White combines a queen’s gambit pawn centre with a bishop on g2 against …e6 and …Nf6.","","Queen’s pawn systems",[]],[1,"Blackmar–Diemer Gambit",".","d4 d5 e4 dxe4 Nc3 Nf6 f3","After …exf3 Nxf3 White gains a knight tempo and an open f-file at the price of a pawn.","","Gambit,Countergambit","","e4 f3","White offers the e-pawn against …d5 and follows up with f3 to gain open lines and rapid development.","BDG","Queen’s pawn systems",[]],[1,"Réti Opening",".","Nf3 d5 c4","After …d4 Black takes space, giving White a target to attack with e3.","","Hypermodern play","","f3 c4 d5","White starts with Nf3 and challenges a black pawn on d5 with c4 while delaying d4.","","Flank systems",[]],[1,"Larsen’s Opening",".","b3 e5 Bb2","The bishop attacks e5. Black can support it with …Nc6.","","Owen’s Defence,Fianchetto","","b2 e5","White opens with b3 to develop the queen’s bishop along the long diagonal.","Nimzo-Larsen Attack","Flank systems",[]],[1,"Bird’s Opening",".","f4 d5 Nf3","The knight reinforces e5. White has already weakened the diagonal towards e1.","","Stonewall Attack","","f4 e5","White advances the f-pawn two squares to control e5 from the flank.","","Flank systems",[]],[1,"Double fianchetto system",".","Nf3 d5 g3 Nf6 Bg2 e6 O-O Be7 b3 O-O Bb2","The bishops pressure both wings. A blocked centre can restrict both of them.","","Hippopotamus,Fianchetto","","b2 g2","Both bishops develop on the long diagonals behind the b- and g-pawns.","","Flank systems",[]],[1,"Leningrad Dutch",".","d4 f5 g3 Nf6 Bg2 g6 Nf3 Bg7 O-O O-O c4 d6","Black can prepare …e5. The f-pawn has left the diagonal to the king less protected.","","Stonewall formation,Stonewall Attack,Stonewall Dutch,Classical Dutch","","g7 f5 d6","Black combines the Dutch …f5 with a kingside fianchetto and usually …d6.","","Black setups",[]],[1,"Classical Dutch",".","d4 f5 g3 Nf6 Bg2 e6 Nf3 Be7 O-O O-O c4 d6","Black wants …e5 or …Ne4. White can prepare e4 to challenge the f-pawn.","","Stonewall formation,Stonewall Attack,Stonewall Dutch,Leningrad Dutch","","e6 f5 e7","A Dutch formation with …f5, …e6, …Nf6 and …Be7, often followed by …d6.","","Black setups",[]],[1,"Old Indian Defence",".","d4 Nf6 c4 d6 Nc3 e5 Nf3 Nbd7 e4 Be7","The bishop is compact but less active. White can gain space by advancing d5.","","Pirc Defence,Modern Defence,Czech Pirc","","e7 d6 e5","A defence using …Nf6, …d6, …e5 and a bishop on e7 rather than g7.","","Black setups",[]],[1,"Queen’s Indian Defence",".","d4 Nf6 c4 e6 Nf3 b6 g3 Bb7","The bishop and knight both cover e4. White can obstruct the diagonal with d5.","","Fianchetto,Catalan Opening","","b7 e4","Black uses …b6 and a queenside fianchetto against d4, c4 and Nf3 to influence e4.","","Black setups",[]],[1,"Nimzo-Indian Defence",".","d4 Nf6 c4 e6 Nc3 Bb4","An exchange on c3 may double White’s pawns but can surrender the bishop pair.","","Doubled pawns,Bishop pair","","b4 c3 e1","Black plays …Bb4 against the knight on c3 to restrain White’s e4 advance.","","Black setups",[]],[1,"Grünfeld Defence",".","d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7","The bishop already attacks d4. Black can add pressure with …c5.","","Mobile pawn centre,Hypermodern play","","g7 d4","Black uses an early …d5 alongside a kingside fianchetto to draw out and attack White’s pawn centre.","","Black setups",[]],[1,"Pirc Defence",".","e4 d6 d4 Nf6 Nc3 g6 Bg5 Bg7","The knight attacks e4. White can use the space advantage to develop quickly.","","Modern Defence,Czech Pirc,Old Indian Defence","","f6 g7","Black invites e4 and d4 with …d6, …Nf6 and …g6 before striking at the centre.","","Black setups",[]],[1,"Modern Defence",".","e4 g6 d4 Bg7 Nc3 d6","The bishop bears directly on d4. White may occupy more space with f4.","","Pirc Defence,Czech Pirc,Old Indian Defence","","g7 d4","Black develops the king’s bishop to g7 while keeping the g8 knight flexible.","Robatsch Defence","Black setups",[]],[1,"Owen’s Defence",".","e4 b6 d4 Bb7","White can defend e4 with Bd3 and keep both central pawns.","","Larsen’s Opening,Fianchetto","","b7 e4","Black answers e4 with …b6, preparing to pressure the centre from b7.","","Black setups",[]],[1,"Czech Pirc",".","e4 d6 d4 Nf6 Nc3 c6","The c-pawn covers d5 and clears the way for …Qa5.","","Pirc Defence,Modern Defence,Old Indian Defence","","c6 d5","Black combines …d6 and …Nf6 with …c6 against White’s broad centre.","Czech Defence","Black setups",[]],[1,"Accelerated Dragon",".","e4 c5 Nf3 Nc6 d4 cxd4 Nxd4 g6","Black hopes to play …d5 in one move. White can hinder this with c4.","","Dragon Variation,Maróczy Bind,Scheveningen Variation","","d7 g6","In the Open Sicilian, Black develops …Nc6 and …g6 while keeping the d-pawn on d7.","","Black setups",[]],[1,"Dragon Variation",".","e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6","The g7 bishop can support queenside play. White may castle long and advance the h-pawn.","","Accelerated Dragon,Maróczy Bind,Scheveningen Variation","","d6 g6","An Open Sicilian setup with …d6, …Nf6 and …g6 that places the bishop on g7.","Sicilian Dragon","Black setups",[]],[1,"Scheveningen Variation",".","e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 e6","The pawns guard four central squares but give White room for a kingside attack.","","Dragon Variation,Accelerated Dragon,Maróczy Bind","","d6 e6","Black builds a flexible Sicilian centre with pawns on d6 and e6.","","Black setups",[]],[4,"Doubled pawns",".","e4 e5 Nf3 Nc6 Bb5 a6 Bxc6 dxc6","Black has two c-pawns but gains the bishop pair and an open route for the c8 bishop.","","Nimzo-Indian Defence,Bishop pair,Isolated pawn,Isolated queen’s pawn,Pawn island","","c6 c7","Two pawns of one colour occupy the same file and cannot directly defend one another.","","Pawn structures",["Bishop pair"]],[4,"Isolated pawn",".","e4 e6 d4 d5 exd5 exd5 c4 Nf6 Nc3 Bb4 cxd5 Nxd5","The d4 pawn needs piece support. A black knight has occupied the square in front of it.","","Doubled pawns,Isolated queen’s pawn,Pawn island","","d4","A pawn has no friendly pawns on either neighbouring file.","","Pawn structures",["Isolated queen’s pawn"]],[4,"Pawn chain",".","e4 e6 d4 d5 e5 c5 c3","The chain gives White space. Black is already attacking the link on d4.","","French pawn chain,Closed centre,Central pawn break,Pawn wedge,Slav formation,Carlsbad structure","","c3 d4 e5","A diagonal sequence of pawns in which each pawn protects the one ahead.","","Pawn structures",["Stonewall formation","French pawn chain"]],[4,"French pawn chain",".","e4 e6 d4 d5 e5","Black can challenge d4 with …c5 or e5 with …f6.","","Closed centre,Central pawn break,Pawn chain","","d4 e5 e6 d5","Opposing chains with White’s d4–e5 facing Black’s e6–d5 point towards different wings.","","Pawn structures",[]],[4,"Benoni structure",".","d4 Nf6 c4 c5 d5 e6 Nc3 exd5 cxd5 d6","Black wants …b5 while White may build up e4 and f4.","","Pawn majority,Central pawn break","","d5 c5 d6","White’s advanced d5 pawn faces a black majority on the queenside and pressure along the e-file.","Modern Benoni","Pawn structures",[]],[4,"Slav formation",".","d4 d5 c4 c6","Developing …Bf5 too early can leave b7 vulnerable.","","Carlsbad structure,Pawn chain","","c6 d5 c8","A c6 pawn supports Black’s d5 pawn while the light-squared bishop can still develop outside the chain.","","Pawn structures",[]],[4,"Stonewall formation",".","d4 f5 g3 Nf6 Bg2 e6 Nf3 d5 O-O c6","Black controls e4 but has left a hole on e5.","","Stonewall Attack,Stonewall Dutch,Leningrad Dutch,Classical Dutch","","c6 d5 e6 f5","An interlocking arrangement of four pawns on one square colour secures an advanced central post.","","Pawn structures",[]],[4,"Closed centre",".","e4 e6 d4 d5 e5 c5 c3","White has room on the kingside. Black can undermine the base of the centre.","","French pawn chain,Central pawn break,Pawn chain","","e5 e6 d4 d5","Opposing central pawn chains lock together and restrict lines through the middle.","","Pawn structures",[]],[4,"Open centre",".","e4 e5 d4 exd4 Qxd4 Nc6 Qe3 Nf6 Nc3 d5 exd5+ Be7 dxc6 bxc6","Both central files are now free of pawns. The queen gave check along the e-file before the final exchange.","","Open file,Half-open file","","e4 d4","Exchanges remove the central pawns and open lines through the middle.","","Pawn structures",[]],[4,"Mobile pawn centre",".","d4 Nf6 c4 g6 Nc3 Bg7 e4","White threatens to gain space with e5. Black can restrain that advance with …d6.","","Grünfeld Defence,Hypermodern play,Space advantage,Pawn duo","","d4 e4","Connected central pawns have room to advance and displace opposing pieces.","","Pawn structures",[]],[4,"Bishop pair",".","d4 Nf6 c4 e6 Nc3 Bb4 a3 Bxc3+ bxc3","White has two bishops but doubled c-pawns. Opening the centre may help the bishops.","","Nimzo-Indian Defence,Doubled pawns,Bad bishop,Opposite-coloured bishops","","c1 f1","One side retains both bishops, allowing it to work on both colours.","","Piece arrangements",[]],[4,"Opposite-coloured bishops","Ka1 Bc1 Pe4 kh8 bc8 pe5","Bb2","A bishop cannot challenge the other directly. Here the dark-squared bishop attacks e5.","","Bad bishop,Bishop pair","","b2 c8","The two sides have bishops that travel on different square colours, with no second bishop on either side.","","Piece arrangements",[]],[4,"Battery","Kg1 Qd2 Bd3 kh8 ph7","Qc2","The queen backs the bishop along the diagonal towards h7.","","Alekhine’s gun,Doubled rooks,Connected rooks","","c2 d3 h7","Two or more long-range pieces line up so the rear piece supports the forward one.","","Piece arrangements",["Alekhine’s gun"]],[4,"Doubled rooks","Kg1 Ra1 Rd2 kg8 pd7","Rad1","Both rooks put pressure on d7. A defender may try to exchange the front rook.","","Battery,Alekhine’s gun,Connected rooks","","d1 d2 d7","Two rooks share a file or rank and support one another.","","Piece arrangements",[]],[4,"Alekhine’s gun","Kg1 Qb1 Rc2 Rc3 kg8 pc7","Qc1","The rooks can lead exchanges on c7 while the queen stays behind them.","","Battery,Doubled rooks,Connected rooks","","c1 c2 c3","Two rooks line up in front of their queen on the same file.","","Piece arrangements",[]],[4,"Connected rooks","Kg1 Ra1 Rf1 Bd1 kg8","Be2","Moving the bishop clears the first rank, letting either rook support the other.","","Battery,Alekhine’s gun,Doubled rooks","","a1 f1","The rooks have an unobstructed line between them and defend one another.","","Piece arrangements",[]],[5,"Prophylaxis",".","e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O h3","White prevents …Bg4 from pinning the knight when the centre opens. Spending a tempo only helps if the threat matters.","","Luft,Back-rank mate,King safety,Overprotection,Outpost","","h3 g4","A move anticipates an opponent’s intended plan and makes it harder to carry out.","","Planning",["Luft","Overprotection"]],[5,"Overprotection",".","e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Bd3","The pawn on d4 and knight on f3 both back e5. Black can still attack the supporting pawn on d4.","","Prophylaxis,Outpost,Luft","","e5 d4 f3","Several pieces defend an important point more heavily than its immediate safety requires.","","Planning",[]],[5,"Central pawn break",".","e4 e6 d4 d5 e5 c5","Black attacks d4 before White can consolidate the chain.","","French pawn chain,Closed centre,Pawn chain,Benoni structure,Pawn majority","","c5 d4","A pawn advance challenges a fixed central pawn and aims to open lines.","Pawn lever; Pawn break","Planning",[]],[5,"Space advantage",".","d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 f4","White occupies a broad front. Each advance leaves squares behind that may become weak.","","Mobile pawn centre,Pawn duo","","c4 d4 e4 f4","A side controls more territory, leaving more room to manoeuvre its own pieces.","","Planning",[]],[5,"Development",".","e4 e5 Nf3 Nc6 Bc4","The knight and bishop influence the centre and clear the way for castling.","","Tempo,Gambit","","f3 c4","Bringing pieces off their starting squares so they can perform useful work.","","Planning",["Tempo"]],[5,"Tempo",".","e4 d5 exd5 Qxd5 Nc3","White develops a knight while attacking the queen, forcing Black to respond.","","Development,Gambit","","c3 d5","A unit of time measured by one move. A forcing threat can gain time for another purpose.","","Planning",[]],[5,"Gambit",".","e4 e5 f4","White offers the f-pawn to pull the e-pawn away. The king’s diagonal is also weakened.","","Countergambit,Blackmar–Diemer Gambit,Development,Tempo","","f4 e5","A deliberate material offer, usually in the opening, made in exchange for time, space or attacking chances.","","Planning",["Blackmar–Diemer Gambit","Countergambit"]],[5,"Countergambit",".","e4 e5 f4 d5","Black responds to the flank offer by challenging the centre instead of taking on f4.","","Gambit,Blackmar–Diemer Gambit","","d5 e4","An answering material offer against an opponent’s gambit.","","Planning",[]],[5,"Hypermodern play",".","e4 Nf6 e5 Nd5 d4 d6","White’s advanced pawns gain time by chasing the knight. Black attacks the chain before it can settle.","","Grünfeld Defence,Mobile pawn centre,Réti Opening","","d6 e5","The player allows the opponent to occupy the centre before attacking it from a distance.","","Planning",["Grünfeld Defence","Réti Opening"]],[5,"Opposite-side castling",".","e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6 Be3 Bg7 f3 O-O Qd2 Nc6 O-O-O","White can push the h-pawn without exposing the king on c1. Black has the same freedom on the queenside.","","Pawn storm,Rook lift","","c1 g8","The two kings castle on different wings, freeing both sides to advance pawns towards the opposing king.","","Planning",[]],[5,"Pawn storm",".","e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 g6 Be3 Bg7 f3 O-O Qd2 Nc6 O-O-O Bd7 g4 Rc8 h4","White can push h5 to loosen g6. Black can counter down the c-file.","","Opposite-side castling,Rook lift","","g4 h4","A group of pawns advances towards the enemy king to open attacking files.","","Planning",[]],[5,"Open file","Kg1 Ra1 Pa2 kg8 pa7","Re1","The rook can penetrate to e7 if the opponent cannot contest the file.","","Open centre,Half-open file","","e1 e7","A file contains no pawns of either side, leaving a potential route for major pieces.","","Planning",[]],[5,"Half-open file",".","e4 c5 Nf3 d6 d4 cxd4 Nxd4","Black can pressure c2 down the c-file. White can target d6 on the d-file.","","Open centre,Open file","","c2 d6","One side has no pawn on a file that still contains an opposing pawn.","Semi-open file","Planning",[]],[5,"Rook lift","Kg1 Re1 Pf2 Pg2 kg8 pg7 ph7","Re3 h6 Rg3","The rook reaches g3 without waiting for the g-pawn to move. The target is g7.","","Opposite-side castling,Pawn storm","","e3 g3 g7","A rook steps up its file before swinging across a rank to join an attack.","","Planning",[]],[5,"Luft","Kg1 Rb1 Pf2 Pg2 Ph2 kg8 ra8","h3","The pawn vacates h2, giving the king a flight square against a back-rank check.","","Back-rank mate,Prophylaxis,King safety,Overprotection","","h3 h2","An escape square made for a king behind its pawn shelter.","Flight square","Planning",[]],[4,"Connected passed pawns","Ka1 Pc5 Pd5 kh7","c6","The d5 pawn now guards c6. Advancing both pawns together limits the king’s chances to catch them.","","Passed pawn,Outside passed pawn,Protected passed pawn","","c6 d5","Two passed pawns stand on neighbouring files and can support each other as they advance.","","Pawn features",[]],[4,"Protected passed pawn","Kc3 Pe4 Pd5 kf7 pa6","Kd4","The pawn on e4 guards d5. The king approaches before the pawns advance further.","","Connected passed pawns,Passed pawn,Outside passed pawn","","d5 e4","A passed pawn has the support of another friendly pawn.","","Pawn features",[]],[4,"Outside passed pawn","Kf3 Pa4 Pf4 Pg3 kf6 pf5 pg6","a5","Black must decide whether to approach the a-pawn or defend the kingside.","","Connected passed pawns,Passed pawn,Protected passed pawn","","a5 f6","A passed pawn far from the main group of pawns can distract the enemy king.","","Pawn features",[]],[4,"Pawn island","Kg1 Pa2 Pb2 Pd4 Pf2 Pg2 kg8 pa7 pb7 pg7","d5","White has three islands. The isolated d-pawn cannot be supported by another pawn.","","Doubled pawns,Isolated pawn,Isolated queen’s pawn","","a2 b2 d5 f2 g2","One or more neighbouring files occupied by friendly pawns form a group separated from other such groups by empty files.","","Pawn features",[]],[4,"Backward pawn","Kg1 Pd3 Pe4 kg8 pc5 re8","Kf2","The pawn on e4 cannot defend d3. The c5 pawn controls its advance to d4.","","Hanging pawns,Minority attack,Carlsbad structure","","d3 d4 c5","A pawn lags behind its neighbours and cannot safely advance to catch them.","","Pawn features",[]],[4,"Pawn majority","Kg1 Pa2 Pb2 Pc2 kg8 pa7 pb7","c4","White has three pawns against two. Timely exchanges can create a passed pawn.","","Pawn breakthrough,Pawn race,Rule of the square,Passed pawn,Benoni structure,Central pawn break","","a2 b2 c4","One side has more pawns than the other on a particular wing.","","Pawn features",[]],[4,"Pawn duo",".","e4 e6 d4","Together the pawns control four squares in front of them. They do not yet defend each other.","","Space advantage,Mobile pawn centre","","e4 d4","Two pawns of the same colour occupy adjacent squares on the same rank.","","Pawn features",[]],[4,"Pawn wedge","Kg1 Pd4 Pf4 Pe4 kg8 pd6 pf6","e5","Both pawns guard the tip on e5. Black can challenge it from either side.","","Pawn chain","","d4 f4 e5","An advanced pawn protected by two neighbouring pawns forms a wedge that cuts into enemy territory.","","Pawn features",[]],[5,"Blockade","Kg1 Nf3 kg8 pd5","Nd4","The knight stops the pawn but can still jump to other squares.","","Outpost,Weak square","","d4 d5","A piece sits directly in front of an enemy pawn to prevent its advance.","","Piece play",[]],[5,"Weak square","Kg1 Nc3 kg8 pc5 pe5","Nd5","Neither advanced pawn can move backwards to chase the knight.","","Outpost,Blockade","","d5 c5 e5","A square cannot easily be defended by a pawn and may become a permanent entry point.","Hole","Piece play",[]],[5,"Bad bishop",".","e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Bd7","Black’s light-squared bishop struggles behind the light-square chain. A pawn exchange may give it room.","","Bishop pair,Opposite-coloured bishops","","d7 e6 d5","A bishop is restricted by its own pawns fixed on its square colour.","","Piece play",[]],[5,"Rook on the seventh","Kg1 Ra1 kg8 pb7 pf7 ph7","Ra7","The rook attacks b7 and may sweep across the rank once the pawn falls.","","Blind swine mate,Ladder mate","","a7 b7","A rook penetrates to the enemy’s second rank to attack pawns from the side and restrict the king.","","Piece play",[]],[5,"King safety",".","e4 e5 Nf3 Nc6 Bc4 Bc5 O-O","Castling places the king behind three pawns and brings the rook towards the centre.","","Luft,Back-rank mate,Prophylaxis","","g1 f2 g2 h2","Pawn cover, escape squares and nearby defenders determine how vulnerable a king is.","","Piece play",[]],[5,"King activity","Kf2 Pe4 kf7 pe5","Ke3","The king defends e4 directly and can approach the centre.","","Key squares,Shouldering,Opposition","","e3 e4","A king approaches important squares to help win pawns or support their advance when mating threats are low.","","Piece play",[]],[5,"Exchange sacrifice","Kg1 Rc1 kg8 nc6 pb7 pd6","Rxc6 bxc6","The rook removes a knight and diverts the b-pawn. Whether the open lines justify the cost depends on the rest of the board.","","Desperado,Deflection","","c6 b7","A rook is deliberately given up for a bishop or knight in exchange for another benefit.","","Piece play",[]],[5,"Distant opposition","Kd1 kd6","Kd2","Three squares separate the kings. Black must be first to change the distance or step aside.","","Opposition,Diagonal opposition,Triangulation,Zugzwang","","d2 d6","Two kings face each other across three or more intervening squares, with an odd number of squares between them.","","Endgame technique",[]],[5,"Diagonal opposition","Kc2 ke5 Pa2","Kc3","The white king takes the diagonal opposition. Look for a switch to direct opposition.","","Opposition,Distant opposition,Triangulation,Zugzwang","","c3 e5","Two kings face each other along a diagonal with an odd number of squares between them.","","Endgame technique",[]],[5,"Rule of the square","Ka1 Pb4 kg5","b5 Kf5 b6 Ke6 b7 Kd7 b8=Q","After b5 the king is outside the pawn’s square and cannot arrive in time.","","Pawn breakthrough,Pawn race,Passed pawn,Pawn majority","","b8 d7","A geometric shortcut estimates whether the enemy king can catch an unsupported passed pawn.","Pawn square","Endgame technique",[]],[5,"Triangulation","Kd5 Pc5 kd7","Ke5 Kc7 Kd4 Kd7 Kd5","White returns to d5 after three steps. Black is back on d7 after two and must move.","","Opposition,Distant opposition,Diagonal opposition,Zugzwang","","d5 d7","A king spends three moves returning to its square while the opponent makes two, handing over the move.","","Endgame technique",[]],[5,"Shouldering","Kd4 Pa5 kf6","Ke4","The king denies e5 to Black, forcing a detour towards the a-pawn.","","King activity,Key squares,Opposition","","e4 e5","A king takes a route that blocks the other king’s shortest path to an important square.","Body check","Endgame technique",[]],[5,"Pawn breakthrough","Kh1 Pa5 Pb5 Pc5 kh8 pa7 pb7 pc7","b6 axb6 c6 bxc6 a6","The b-pawn draws the a-pawn away. The c-pawn then diverts that pawn again so the a-pawn can run.","","Pawn race,Rule of the square,Passed pawn,Pawn majority","","a6","One or more pawn sacrifices draw enemy pawns away so a remaining pawn can pass.","","Endgame technique",[]],[5,"Pawn race","Kf2 Pa5 kh7 ph4","a6 h3 a7 h2 a8=Q","White promotes first. The queen also covers h1, so it can capture a new black queen there.","","Pawn breakthrough,Rule of the square,Passed pawn,Pawn majority","","a8 h2","Both sides rush passed pawns towards promotion, often with a single tempo deciding the outcome.","","Endgame technique",[]],[5,"Key squares","Kd4 Pe4 ke7","Kd5","With the pawn on e4, White aims for d6, e6 or f6. The king should lead the pawn.","","King activity,Shouldering,Opposition","","d6 e6 f6","A king reaching certain squares can force promotion in a basic king-and-pawn ending, even against best defence.","","Endgame technique",[]],[2,"Discovered check","Ka1 Re1 Be4 ke8 qh7","Bc6+ Kf8","The bishop leaves the e-file and the rook checks. Black must deal with the check before doing anything else.","","Windmill,Discovered attack,Line clearance,En passant tactic","","e1 e8","Moving one piece uncovers a check from another friendly piece.","","Forcing moves",["Windmill","Double check"]],[2,"Royal fork","Kg1 Nb5 ke8 qa8","Nc7+ Kd7 Nxa8","The knight checks on c7 and wins the queen on a8 after the king moves.","","Double attack,Family fork,Bishop fork,Queen fork,Rook fork,Pawn fork","","a8","A single piece attacks the opposing king and queen simultaneously.","","Forcing moves",[]],[2,"Family fork","Kg1 Nb5 ke8 qa8 re6","Nc7+ Kd7 Nxa8","On c7 the knight attacks e8, a8 and e6. The queen is the most valuable capture.","","Double attack,Royal fork,Bishop fork,Queen fork,Rook fork,Pawn fork","","a8 e6","A single piece attacks the enemy king, queen and rook at once.","","Forcing moves",[]],[2,"Bishop fork","Ka1 Bd4 kh6 rb6","Be3+","Trace the diagonals from the bishop to both targets.","","Double attack,Royal fork,Family fork,Queen fork,Rook fork,Pawn fork","","e3 b6","One bishop simultaneously attacks targets on different diagonals.","","Forcing moves",[]],[2,"Queen fork","Ka1 Qd1 kg8 re5","Qd5+ Kh8 Qxe5+","The check on d5 forces a reply before Black can rescue the rook.","","Double attack,Royal fork,Family fork,Bishop fork,Rook fork,Pawn fork","","e5","One queen move attacks two targets, often with check.","","Forcing moves",[]],[2,"Rook fork","Kb1 Rg3 kh8 qc3","Rh3+","The rook checks and attacks the queen.","","Double attack,Royal fork,Family fork,Bishop fork,Queen fork,Pawn fork","","h3 c3","A rook attacks two targets along its rank and file.","","Forcing moves",[]],[2,"Pawn fork","Ka1 Pe4 kh8 nd6 rf6","e5","The pawn costs less than either target. Black needs a forcing reply or a way to remove it.","","Double attack,Royal fork,Family fork,Bishop fork,Queen fork,Rook fork,Central pawn fork","","e5 d6 f6","A pawn attacks two opposing pieces on its forward diagonals.","","Forcing moves",["Central pawn fork"]],[2,"Countercheck","Ke1 Bd4 kh6 re8","Be3+","The bishop blocks the e-file and simultaneously attacks the king on h6.","","Zwischenzug,Zwischenschach","","e3 h6","A move answers a check by giving check to the other king.","Cross-check","Forcing moves",[]],[2,"Zwischenschach","Ke1 Qd1 Bc4 ke8 qd8 pf7","Bxf7+ Kxf7 Qxd8","The bishop takes a pawn with check before the queen captures on d8.","","Zwischenzug,Countercheck","","d8","An intervening check interrupts an expected exchange or recapture.","Intermediate check","Forcing moves",[]],[2,"Windmill","Ka1 Bb2 Rg7 kh8 pd7 ph7","Rxd7+ Kg8 Rg7+ Kh8 Rg5#","The rook steps off the long diagonal with discovered check and returns to g7 to drive the king back.","","Discovered check,Discovered attack,Line clearance","","b2 h8","A sequence of alternating checks and discovered checks lets a piece repeatedly collect material.","Zwickmühle; Seesaw","Forcing moves",[]],[2,"Interference","Kg1 Rd1 Be4 kh8 ra7 qd7","Bb7","The bishop cuts the rook on a7 off from the queen on d7. Black can still save the queen by moving it.","","Grimshaw,Novotny,Plachutta,Overloading","","b7 a7 d7","A piece is placed between an opposing defender and the square or piece it protects.","","Interference and lines",["Grimshaw","Novotny","Plachutta"]],[2,"X-ray attack","Kg1 Ra1 kg8 na5 qa8","Ra2","The knight screens the queen. If it moves away, the rook attacks the queen directly.","","X-ray defence,Skewer,Absolute pin,Collinear move","","a2 a5 a8","A long-range piece exerts indirect pressure through a piece that currently obstructs the line.","","Interference and lines",[]],[2,"X-ray defence","Kg1 Ra1 Na7 kg8 ra5","Ra2","If the black rook captures the knight along the file, the white rook can recapture.","","X-ray attack,Skewer,Absolute pin","","a2 a5 a7","A sliding piece indirectly protects a friendly unit through an opposing piece that may move away.","","Interference and lines",[]],[2,"Line clearance","Ka1 Re1 Be4 ke8","Bc6+","The bishop clears the rook’s file with check. This is also a discovered check.","","Windmill,Discovered check,Discovered attack,Clearance","","e1 e8","A blocking piece leaves a line so another friendly piece can immediately use it.","","Interference and lines",[]],[2,"Trapped piece","Kg1 Pb5 Pc4 Pd5 Pd7 kg8 na7","b6","The pawn attacks a7. The c4 pawn controls b5 and d5 covers c6. The d7 pawn covers c8.","","Queen blunder,En prise","","a7 b6","A threatened piece has no safe retreat, even if it is not pinned.","","Interference and lines",[]],[2,"Perpetual check","Ka1 Qg5 kh8 ph7","Qf6+ Kg8 Qg5+ Kh8 Qf6+","The checks repeat the same positions. A single repeated position is not yet a threefold draw.","","Stalemate,Stalemate trap","","f6 h8","A player can keep checking indefinitely and can secure a draw through repetition.","","Practical resources",[]],[2,"Stalemate","Kc6 Qb5 ka8","Qb6","The queen covers a7 and b8 while the white king covers b7. No piece checks a8.","","Stalemate trap,Perpetual check","","a8 b6","The side to move has no legal move and its king is not in check.","","Practical resources",[]],[2,"Promotion with check","Ka1 Pc7 kh8","c8=Q+","The check forces Black to respond before pursuing a different threat.","","Underpromotion","","c8 h8","A pawn promotes and the newly chosen piece immediately attacks the opposing king.","","Practical resources",[]],[2,"Quiet move","Kg1 Ra3 kg8 pa6 pf7 pg7 ph7","Re3","The rook threatens Re8 mate. Black needs a flight square or a way to contest the e-file.","","Back-rank mate","","e3","A move without a capture or check creates a threat or prepares a tactical idea.","","Practical resources",[]],[2,"Collinear move","Kg1 Ra1 kg8 ra8 Pb2","Ra3","The rook moves along the a-file and is now protected by b2.","","X-ray attack","","a3 a8","A piece slides towards or away from an opposing piece along their shared line of attack without capturing it.","","Practical resources",[]],[2,"En prise","Ka1 Bc1 kg8 re7","Bg5","Check the bishop’s diagonal for an undefended rook.","","Queen blunder,Trapped piece","","g5 e7","A piece is available for capture, especially when it is undefended or insufficiently defended.","Hanging piece","Practical resources",[]],[3,"Swallow’s tail mate","Kg4 Qe3 kg6 pf7 ph7","Qg5#","The king on g4 protects the queen. Without either pawn Black would have an escape.","","Triangle mate,Kill box mate,Dovetail mate","","g5 f7 h7","A supported queen mates from directly beside the king while two of the king’s pieces block its rear diagonals.","Guéridon mate","Queen patterns",[]],[3,"Balestra mate","Ka1 Qg6 Bg5 kh8","Bf6#","The queen covers g8, g7 and h7. The bishop attacks the corner.","","Double bishop mate,Boden’s mate","","f6 g6","A bishop gives the final check while a queen controls the remaining exits.","","Queen patterns",[]],[3,"Kill box mate","Ka1 Qf7 Rg1 kh8","Rg8#","The queen defends g8 and controls both squares on the seventh rank.","","Triangle mate,Swallow’s tail mate,Dovetail mate","","f7 g8 h8","A queen confines the king and protects a rook that delivers mate at close range.","","Queen patterns",[]],[3,"Triangle mate","Ka1 Qe5 Rh5 kg6 pg7","Qf5#","The rook covers h6 and h7. The black pawn seals g7.","","Kill box mate,Swallow’s tail mate,Dovetail mate","","f5 h5 g7","The queen and rook occupy the ends of a short rank or file next to the king. A defender obstructs the remaining escape.","Fish tail mate","Queen patterns",[]],[3,"Damiano’s mate","Ka1 Qh3 Pg6 kg8 rf8","Qh7#","The pawn guards the queen and the rook blocks the last escape on f8.","","Anderssen’s mate","","g6 h7 f8","A queen mates beside a castled king with support from an advanced pawn.","","Queen patterns",[]],[3,"Blind swine mate","Ka1 Ra7 Rh7 kg8 rf8","Rag7#","The rooks protect one another. Black’s rook prevents escape to f8.","","Rook on the seventh,Ladder mate","","g7 h7 f8","Two rooks on the opponent’s second rank trap the king against its own back-rank piece.","Pigs on the seventh","Rook patterns",[]],[3,"Anderssen’s mate","Ka1 Ra7 Pg6 kh8 rg8","Rh7#","The g6 pawn defends the rook. Black’s rook occupies the remaining exit.","","Damiano’s mate","","g6 h7 g8","A pawn supports the rook that delivers a close-range mate along the edge.","","Rook patterns",[]],[3,"Pillsbury’s mate","Kb2 Ra1 Bc4 kh8 pg7","Rh1#","The bishop covers g8 and Black’s pawn obstructs g7.","","Morphy’s mate,Opera mate","","h1 c4 g8","A rook mates along a file while a bishop cuts off the king’s escape on the adjacent diagonal.","","Rook patterns",[]],[3,"Hook mate","Ka1 Rh2 Nf7 Pe6 kg8 pg7","Rh8#","The knight guards h8. The e6 pawn stops the king from capturing that knight on f7.","","Vuković mate,Arabian mate","","h8 f7 e6","A rook mates beside the king, guarded by a knight that is supported by a pawn.","","Rook patterns",[]],[3,"Vuković mate","Kg6 Rg7 Ne7 kh8","Rh7#","The king guards the rook. The knight covers g8.","","Arabian mate,Hook mate","","h7 g6 e7","A rook checks from close range with support from a third piece while a knight covers the king’s flight squares.","","Rook patterns",[]],[3,"Morphy’s mate","Ka1 Rg1 Bg5 kh8 ph7","Bf6#","The rook covers g8 and g7. Black’s own pawn takes h7 away.","","Pillsbury’s mate,Opera mate","","f6 g1 h7","A bishop mates on a diagonal while a rook controls the adjacent file.","","Bishop and knight patterns",[]],[3,"Double bishop mate","Ka1 Bg5 Be6 kh8 ph7","Bf6#","One bishop checks along the dark squares, the other guards g8.","","Balestra mate,Boden’s mate","","f6 e6 h7","Two bishops on adjacent diagonals cover the king and its remaining escape squares.","","Bishop and knight patterns",[]],[3,"Suffocation mate","Kg6 Ng5 Bh7 kh8 pg7","Nf7#","The bishop denies g8 and the white king protects h7 and controls g7.","","Smothered mate,Blackburne Shilling Gambit trap,Budapest Gambit trap","","f7 c4 g8","A knight mates a restricted king while a friendly piece covers the last available flight square.","","Bishop and knight patterns",[]],[3,"Blackburne Shilling Gambit trap",".","e4 e5 Nf3 Nc6 Bc4 Nd4 Nxe5 Qg5 Nxf7 Qxg2 Rf1 Qxe4+ Be2 Nf3#","The bishop cannot take the knight because the queen pins it to the king. White could have declined the bait with Nxd4.","","Suffocation mate,Smothered mate,Budapest Gambit trap","","f3 e2 e1","An opening trap in the Italian Game where a greedy knight raid allows a queen invasion and a smothered mate.","Kostić Gambit","Opening traps",[]],[3,"Budapest Gambit trap",".","d4 Nf6 c4 e5 dxe5 Ng4 Bf4 Nc6 Nf3 Bb4+ Nbd2 Qe7 a3 Ngxe5 axb4 Nd3#","The queen pins the e2 pawn. Capturing the bishop gives the knight time to mate.","","Suffocation mate,Smothered mate,Blackburne Shilling Gambit trap","","d3 e2 e7","In this Budapest Defence trap a bishop check draws a knight to d2 and sets up a smothered mate on d3.","Kieninger trap","Opening traps",[]],[3,"Englund Gambit trap",".","d4 e5 dxe5 Nc6 Nf3 Qe7 Bf4 Qb4+ Bd2 Qxb2 Bc3 Bb4 Qd2 Bxc3 Qxc3 Qc1#","The queen enters on c1 with the first rank blocked. White’s earlier Bc3 allowed the pin on the diagonal.","","Back-rank mate","","c1 e1","A queen raid on b2 can lead to a back-rank mating trap when White’s pieces obstruct the king.","","Opening traps",[]],[2,"Novotny","Ka1 Rd1 Rg1 Nb4 kh8 rd8 bb7 qd2 qg2","Nd5 Rxd5 Rxg2","The rook on d5 blocks the bishop’s defence of g2. If the bishop takes instead, d2 loses its rook defender.","","Interference,Grimshaw,Plachutta,Overloading","","d5 g2","A sacrifice on the intersection of two differently moving defenders cuts one line whichever piece captures.","Novotný","Chess composition",[]],[2,"Grimshaw","Ka1 Rd1 Rg1 kh8 rd8 bb7 qd2 qg2 !","Rd5 Rxg2","Moving the rook to d5 obstructs the bishop. Moving the bishop there instead would obstruct the rook. This fragment isolates the geometry.","","Interference,Novotny,Plachutta,Overloading","","d5 g2","Two differently moving defenders interfere with one another by moving to the same vacant square in different variations.","","Chess composition",[]],[2,"Plachutta","Kb1 Rd1 Rg1 Nb4 kh8 rd8 ra5 qd2 qg5","Nd5 Rdxd5 Rxd2 Rxd2 Rxg5","The rook on d5 has to defend both queens. Capturing on d2 draws it away from g5.","","Interference,Grimshaw,Novotny,Overloading","","d5 d2 g5","A sacrifice where two like-moving defenders intersect leaves the capturing piece overloaded. A second diversion exploits that overload.","","Chess composition",[]]]
-const sections=['Openings','Systems','Tactics','Checkmates','Formations','Strategy','Favourites']
+const sections=['Openings','Systems','Tactics','Checkmates','Formations','Strategy','Favourites','Custom']
 const lessons=lessonRows.map(([area,name,setup,moves,plan,defence,links,openingName,marks,def,syn,family,extra],i)=>{
  let custom=setup!=='.',p=root,frames=[],line=[],at=root
  if(custom){
@@ -1184,26 +1349,27 @@ function openShelf(area,restore=false){
 function paintShelf(){
  let pool=lessons.filter(l=>browse===6?fav26(l):l.area===browse)
  let terms=filter26.value.trim().split(/\s+/).map(clean)
+ if(browse===7){grid26.innerHTML=personalShelf5(terms);return}
  let matches=pool.filter(l=>terms.every(t=>clean([l.name,l.alias,l.def,l.family,...l.links].join(' ')).includes(t)))
  let groups=[...new Set(pool.map(family26))]
  if(!groups.includes(scope26))scope26=''
  $('shelfHeading').textContent=sections[browse]
- $('shelfFilters').innerHTML=['',...groups].map((group,i)=>'<button data-family="'+esc(group)+'" aria-pressed="'+(scope26===group)+'">'+esc(group||'All')+' · '+matches.filter(l=>!i||family26(l)===group).length+'</button>').join('')
- let html=''
+ $('shelfFilters').innerHTML=(browse!==6?'<button data-new5>＋ New</button>':'')+['',...groups].map((group,i)=>'<button data-family="'+esc(group)+'" aria-pressed="'+(scope26===group)+'">'+esc(group||'All')+' · '+matches.filter(l=>!i||family26(l)===group).length+'</button>').join('')
+ let html=browse===6?'':personalShelf5(terms)
  if(browse===6&&saved.length&&!scope26){
  let fav=saved.map((v,i)=>({v,i})).filter(({v})=>terms.every(t=>clean(v.name+' '+v.text).includes(t)))
- if(fav.length)html='<h3>Saved boards and lines</h3><div class="tileGrid">'+fav.map(({v,i})=>'<button class="atlasTile" data-saved26="'+i+'"><small>'+esc(v.type)+'</small><b>'+esc(v.name)+'</b><p>'+esc(v.text)+'</p></button>').join('')+'</div>'
+ if(fav.length)html='<h3>Saved boards and lines</h3><div class="tileGrid">'+fav.map(({v,i})=>favTile5(v,i)).join('')+'</div>'
  }
  if(browse===6&&!scope26){
  let cards=saved3.map((s,i)=>{if(!terms.every(t=>clean(s.title).includes(t)))return ''
- try{return '<button class="atlasTile" data-return3="'+i+'"><small>Sandbox</small>'+board({...read3(s.final||s.start),a:'a1',b:'a1'})+'<b>'+esc(s.title)+'</b></button>'}catch{return ''}}).join('')
+ try{return '<button class="atlasTile favTile5" data-return3="'+i+'"><small>Sandbox</small>'+board({...read3(s.final||s.start),a:'a1',b:'a1'})+'<b>'+esc(s.title)+'</b></button>'}catch{return ''}}).join('')
  if(cards)html+='<h3>Sandbox positions and lines</h3><div class="tileGrid">'+cards+'</div>'
  }
  for(let group of groups){
  if(scope26&&scope26!==group)continue
  let rows=matches.filter(l=>family26(l)===group).sort((a,b)=>a.name.localeCompare(b.name))
  if(!rows.length)continue
- html+='<h3>'+esc(group)+' <span>'+rows.length+'</span></h3><div class="tileGrid">'+rows.map(l=>'<button class="atlasTile" data-card="'+l.i+'"><small>'+esc(l.custom?'Illustration':'Opening line')+' '+(fav26(l)?'★':'')+'</small>'+diagram(l.frames[l.keyFrame],l.marks)+'<b>'+esc(l.name)+'</b><p>'+esc(l.def)+'</p></button>').join('')+'</div>'
+ html+='<h3>'+esc(group)+' <span>'+rows.length+'</span></h3><div class="tileGrid">'+rows.map(l=>'<button class="atlasTile '+(fav26(l)?'starred5':'')+'" data-card="'+l.i+'"><small>'+esc(l.custom?'Illustration':'Opening line')+' '+(fav26(l)?'★':'')+'</small>'+diagram(l.frames[l.keyFrame],l.marks)+'<b>'+esc(l.name)+'</b><p>'+esc(l.def)+'</p></button>').join('')+'</div>'
  }
  grid26.innerHTML=html||'<p class="none26">'+(browse===6&&!filter26.value?'Save a board, line or lesson to find it here.':'No matches. Try a shorter word or another group.')+'</p>'
 }
@@ -1217,7 +1383,7 @@ shelf.onclick=e=>{
  if(d.size)size26(+d.size)
 }
 filter26.oninput=()=>{paintShelf();grid26.scrollTop=0}
-filter26.onkeydown=e=>{if(e.key==='Enter')grid26.querySelector('button')?.click()}
+filter26.onkeydown=e=>{if(e.key==='Enter')grid26.querySelector('.atlasTile')?.click()}
 grid26.addEventListener('wheel',e=>{if(e.ctrlKey||e.metaKey){e.preventDefault();size26(e.deltaY<0?12:-12)}},{passive:false})
 let pan26
 grid26.onpointerdown=e=>{if(e.button===1){e.preventDefault();grid26.setPointerCapture(e.pointerId);pan26=[e.clientY,grid26.scrollTop]}}
@@ -1246,6 +1412,7 @@ function lessonStar(l){
  guidePanel()
 }
 function guidePanel(){
+ if(lesson?.own5){ownPanel5();return}
  pathways()
  let l=lesson,n=l.frames[stepNo],main=l.original||l,m=n.initial?'Setup':(n.white?'White':'Black')+' · '+n.notation
  $('paneTitle').textContent=sections[main.area]+' · '+family26(main)
@@ -1257,7 +1424,7 @@ function guidePanel(){
  let badges='<small>'+esc(main.kind26)+' · '+esc(l.custom?'Illustrative setup':'Example from move one')+'</small>'
  let current=l.history.find(t=>t.node.level===stepNo+1)
  let tools26='<div class="ctrl26"><button data-mark26="1" aria-pressed="'+marks26+'">'+(marks26?'Hide':'Show')+' highlights</button>'+(current?'<button data-opening="'+current.node.id+'">Open position ↗</button>':'')+'</div>'
- let html='<h2>'+esc(main.name)+'</h2>'+aliasesHtml4([main.alias].filter(Boolean))+badges+ret+'<button data-sandbox>Try this board in sandbox ↗</button><p class="definition26">'+esc(main.def)+'</p>'+(main.examples.length?example:'')+'<div class="caption26">'+esc(m)+' · '+esc(lessonTitle26(l,n))+'</div>'+diagram(n,marks26&&stepNo===l.keyFrame?l.marks:[])+tools26+'<div class="steps">'+line+'</div>'
+ let html='<h2>'+esc(main.name)+'</h2>'+aliasesHtml4([main.alias].filter(Boolean))+badges+ret+'<button data-sandbox>Try this board in sandbox ↗</button><button data-pick5>☆ Save or customise</button><p class="definition26">'+esc(main.def)+'</p>'+(main.examples.length?example:'')+'<div class="caption26">'+esc(m)+' · '+esc(lessonTitle26(l,n))+'</div>'+diagram(n,marks26&&stepNo===l.keyFrame?l.marks:[])+tools26+'<div class="steps">'+line+'</div>'
  html+=(stepNo!==l.keyFrame?'<button data-step="'+l.keyFrame+'" class="next">Show key position</button>':'')+'<h3>In this example</h3><p>'+esc(l.plan)+'</p>'+(l.defence?'<h3>What to watch for</h3><p>'+esc(l.defence)+'</p>':'')
  if(trail)html+='<h3>Openings along this line</h3>'+trail
  else if(l.custom)html+='<p class="fine">This diagram starts from a constructed position. It has no recorded opening sequence.</p>'
@@ -1444,7 +1611,7 @@ function paint(){
  if(a.cx*z+x< -130*z||a.cx*z+x>w+130*z||a.cy*z+y< -150*z||a.cy*z+y>h+150*z)continue
  let n=a.n,hit=a.hit>=0,title=lesson?(n.initial?'Starting setup':(lesson.history.find(t=>t.node.level===a.hit+1)?.label.split(': ').pop().split(', ').pop()||(n.white?'White':'Black')+' · '+n.notation)):titleOf(n),sub=lesson?(a.hit===lesson.keyFrame?lesson.name:'Step '+(a.hit+1)+' of '+layout.length):hit?classification(n):'Connecting move · '+notation(n)
  let colour=lesson?'#90e2c2':hit?tint[bucket(n)]:'#7790a3'
- html+='<button data-cell="'+a.id+'" title="'+esc(title)+'" class="node flowNode '+(hit?'match':'through')+(a===activeCell?' target':'')+'" style="left:'+(a.cx-120)+'px;top:'+(a.cy-143.5)+'px;--colour:'+colour+'"><b>'+esc(title)+'</b>'+(lesson&&marks26&&a.hit===lesson.keyFrame?diagram(n,lesson.marks):board(n))+'<small>'+esc(sub)+'</small></button>'
+ html+='<button data-cell="'+a.id+'" title="'+esc(title)+'" class="node flowNode '+(lesson?.own5?'personal5 ':'')+(hit?'match':'through')+(a===activeCell?' target':'')+'" style="left:'+(a.cx-120)+'px;top:'+(a.cy-143.5)+'px;--colour:'+colour+'"><b>'+esc(title)+'</b>'+(lesson&&marks26&&a.hit===lesson.keyFrame?diagram(n,lesson.marks):board(n))+'<small>'+(lesson?.own5?'Custom · ':'')+esc(sub)+'</small></button>'+badge5(n,a.cx-120,a.cy-143.5,'f'+a.id)
  }
  world.innerHTML='<svg>'+edges+'</svg>'+html
 }
@@ -1474,7 +1641,8 @@ function card(n,on,alt=false){
  decorate(n);let X=n.X,Y=n.Y
  let footer=n===root?'White to move':('<i class="'+(n.white?'':'black')+'"></i>'+(n.white?'White':'Black')+' · '+n.a+' – '+n.b)
  let status=!n.count&&rawOptions(n).length?'Filtered':n.count?n.count+(n.count===1?' reply':' replies'):(legal(n).length?'Book ends':attacked(n.board,Object.keys(n.board).find(s=>n.board[s]===(n.white?'k':'K')),n.white)?'Checkmate':'Stalemate')
- html+='<button class="node '+(on?'active':alt?'alt':!enabled.has(bucket(n))?'bridge':'')+'" data-id="'+n.id+'" style="left:'+(X-120)+'px;top:'+Y+'px" title="'+n.hint+esc(n.desc)+'"><b style="font-size:'+Math.min(17,365/n.caption.length)+'px">'+n.caption+'</b>'+board(n)+'<small>'+footer+' &nbsp; <em>'+status+'</em></small></button>'
+ html+='<button class="node '+(n.end5||n.my5?'personal5 ':'')+(chains5.has(seq(n))?'chain5 ':'')+(on?'active':alt?'alt':!enabled.has(bucket(n))?'bridge':'')+'" data-id="'+n.id+'" style="left:'+(X-120)+'px;top:'+Y+'px" title="'+n.hint+esc(n.desc)+'"><b style="font-size:'+Math.min(17,365/n.caption.length)+'px">'+n.caption+'</b>'+board(n)+'<small>'+(n.end5?'Custom · '+esc(n.end5[0].name):n.my5?'Custom · '+esc(notation(n)):footer+' &nbsp; <em>'+status+'</em>')+'</small></button>'
+ html+=badge5(n,X-120,Y,n.id)
  if(n.routes)html+='<button class="join" aria-label="Compare move orders" data-join="'+n.id+'" style="left:'+(X+99)+'px;top:'+(Y-11)+'px"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 4v3q0 3 3 4l4 2 4-2q3-1 3-4V4M12 13v7"/><circle cx="5" cy="4" r="2"/><circle cx="19" cy="4" r="2"/><circle cx="12" cy="20" r="2"/></svg></button>'
 }
 function connect(from,to,depth,color){
@@ -1544,7 +1712,7 @@ function fit(){
 function closeCompare(){if(compare){compare=null;z=savedZoom}}
 function go(n){if(previousView)leaveView(false);
  clearPreview();closeCompare()
- if(!all&&n.level>2&&!n.known&&!n.played4){all=true;$('legal').setAttribute('aria-pressed','true')}
+ if(!all&&n.level>2&&!n.known&&!n.played4&&!n.my5&&!n.end5){all=true;$('legal').setAttribute('aria-pressed','true')}
  selected=n;draw();focusNode()
 }
 function activate(btn){if(previousView){if(btn.dataset.cell!==undefined)flowClick(btn);return}
@@ -1589,14 +1757,14 @@ $('items').onclick=e=>{
  if(d.save)star(selected,d.save)
  if(d.next)go(nodes[d.next])
  if(d.open!==undefined)restore(saved[d.open])
- if(d.remove!==undefined){saved.splice(+d.remove,1);persist();renderPanel()}
+ if(d.remove!==undefined){saved.splice(+d.remove,1);persist();draw()}
 }
 function expand(n,right){
  if(right){setFocus(true);focusAnchor=n}
  let seen=new Set()
  while(!seen.has(n.group)){
  seen.add(n.group)
- let children=rawOptions(n).filter(c=>c.known)
+ let children=rawOptions(n).filter(c=>c.known||c.my5||c.end5)
  if(children.length!==1||!allowed(children[0])||seen.has(children[0].group))break
  n=children[0]
  }
@@ -1804,7 +1972,7 @@ function child3(p,u){
  p.preferred=c
  return c
 }
-function line3(n){return path(n).slice(1).map((t,i)=>(t.white?t.num+'. ':i?'':t.num+'…')+t.notation).join(' ')}
+function line3(n){return path(n).slice(1).map((t,i)=>(t.white?t.num+'. ':i?'':t.p.num+'…')+t.notation).join(' ')}
 function from3(n){
  let route=path(n),a=copy3(route[0])
  if(invalid3(a))return null
@@ -1812,6 +1980,8 @@ function from3(n){
  return a
 }
 function openLab(n){
+ if(n)sourceArea5=lesson?.own5?.area??lesson?.area??0
+ if(!labActive)document.querySelector('.labInfo').scrollTop=0
  if(!labActive){closeShelf();clearPreview();clearMotion();results.innerHTML='';q.value='';q.blur();labActive=true;lab.hidden=false;document.body.classList.add('labOn')
  for(let b of document.querySelectorAll('[data-area]'))b.setAttribute('aria-pressed','false')
  $('playTab').setAttribute('aria-pressed','true')}
@@ -1829,7 +1999,7 @@ function exit3(){
  stop3()
 }
 function note3(msg){$('sHint').textContent=msg}
-function switch3(n){pos3=n;edit3=null;draw3()}
+function switch3(n){let prev=edit3?null:pos3;pos3=n;edit3=null;draw3();animate5(prev,n)}
 function setup3(n){edit3=copy3(n);tool3='move';draw3()}
 function apply3(){
  if(!edit3)return
@@ -1889,7 +2059,7 @@ function renderBoard3(){
  html+='<button class="'+cl.join(' ')+'" data-square="'+s+'" aria-label="'+s+(m?' '+piece3(m):' empty')+'">'+icon3(m)+(j%8===0?'<em>'+s[1]+'</em>':'')+(j>=56?'<small>'+s[0]+'</small>':'')+'</button>'
  }
  if(promotion3)html+='<div class="sPromotion">'+promotion3.map(u=>'<button data-promote="'+u+'" aria-label="Promote to '+pieces[u[4]]+'">'+icon3(n.white?u[4]:u[4].toUpperCase())+'</button>').join('')+'<button data-promote="">Cancel</button></div>'
- surface.innerHTML=html
+ surface.innerHTML=html+'<svg id="arrowsLayer5" aria-hidden="true" viewBox="0 0 800 800"></svg>';engineVisual5()
 }
 function down3(e){
  let b=e.target.closest('[data-square],[data-piece]');if(!b||promotion3)return
@@ -2021,17 +2191,12 @@ function motifs3(n,partial=false){
  return out
 }
 function detect3(){
- let n=pos3;$('sOpening').innerHTML=sandbox4(n)
+ let n=pos3;$('sOpening').innerHTML=sandbox4(n)+personal5.filter(c=>mine5.has(c.id)&&key(mine5.get(c.id))===key(n)&&(prefs5.lessons||!c.area)).map(c=>'<button class="customTag5" data-mine5="'+c.id+'">Custom · '+esc(c.name)+' ↗</button>').join('')
  let hits=motifs3(n)
  $('sIdeas').innerHTML=hits.length?hits.map((o,i)=>'<div class="sFact" style="border-radius:9px"><button data-mark3="'+o.marks.join(' ')+'" aria-pressed="false">'+esc(o.name)+'</button>'+(o.lesson?'<button data-lesson3="'+o.lesson.i+'" title="Open lesson" aria-label="Learn about '+esc(o.name)+'">Lesson ↗</button>':'')+'<span>'+esc(o.text)+'</span>'+(o.exact?'<small class="sMuted">Exact lesson match</small>':'')+'</div>').join(''):'<p>No recognised pattern here yet.</p>'
 }
-function eval3(){
- if(!labActive||edit3)return
- let n=pos3,l=scores.get(engineKey(n)),status=ending3(n)
- $('sEval').innerHTML=!engine3?'Analysis off':!legal(n).length||status.startsWith('Draw')?esc(status):l?'<div class="sMuted">'+tagSF(l[0])+' · Depth '+l[0].depth+' · White’s perspective</div>'+l.map(v=>'<button class="sPV" data-u3="'+v.steps[0].u+'"><b>'+numberSF(v)+'</b> '+v.steps.map(notation).join(' ')+'</button>').join('')+'<p>Choose a line to play its first move.</p>':failed?'<button data-retry3="1">Engine unavailable · Retry</button>':'Analysing locally…'
-}
 function shelf3(){
- $('sShelf').innerHTML=saved3.map((s,i)=>'<div class="labRow"><button data-load3="'+i+'">'+esc(s.title)+'</button><button aria-label="Remove saved line" data-remove3="'+i+'">×</button></div>').join('')
+ $('sShelf').innerHTML=saved.map((v,i)=>v.type==='line'?'<div class="labRow"><button data-load5="'+i+'">★ '+esc(v.name)+' · '+esc(v.text)+'</button><button aria-label="Remove favourite" data-unstar5="'+i+'">×</button></div>':'').join('')+saved3.map((s,i)=>'<div class="labRow"><button data-load3="'+i+'">'+esc(s.title)+'</button><button aria-label="Remove saved line" data-remove3="'+i+'">×</button></div>').join('')
 }
 function persist3(){
  try{localStorage.setItem('atlasSandboxLines',JSON.stringify(saved3));return true}catch{return false}
@@ -2061,7 +2226,7 @@ function draw3(){
  $('sFen').value=fen3(n);shelf3()
  for(let id of ['sStart','sUndo'])$(id).disabled=editing||!pos3.p
  for(let id of ['sEnd','sRedo'])$(id).disabled=editing||!pos3.preferred
- renderBoard3()
+ refresh5();renderBoard3()
  if(editing){
  $('sTray').innerHTML=[...'KQRBNPkqrbnp'].map(m=>'<button data-piece="'+m+'" aria-label="'+piece3(m)+'" title="'+piece3(m)+'" aria-pressed="'+(tool3===m)+'">'+icon3(m)+'</button>').join('')
  pressed3('sPick',tool3==='move');pressed3('sErase',tool3==='erase')
@@ -2078,20 +2243,19 @@ function draw3(){
  }
  let state=ending3(n)
  if(state)$('sTurn').append(' · '+state)
- note3(state||'Drag a piece or select its start and destination. Select an idea to highlight it.')
+ note3(state||'Drag a piece or tap two squares to move.')
  detect3()
  let sequence=path(n)
- $('sMoves').innerHTML=sequence.map((v,i)=>'<button data-jump3="'+i+'" aria-pressed="'+(v===n)+'">'+(i?(v.white?v.num+'. ':v.num+'…')+v.notation:'Start')+'</button>').join('')
+ $('sMoves').innerHTML=sequence.map((v,i)=>'<button data-jump3="'+i+'" aria-pressed="'+(v===n)+'">'+(i?(v.white?v.num+'. ':v.p.num+'…')+v.notation:'Start')+'</button>').join('')
  $('sMoves').scrollTop=$('sMoves').scrollHeight
  $('sBranches').innerHTML=n.kids.length?'<span class="sMuted">Continue</span>'+n.kids.map(k=>'<button data-u3="'+k.u+'">'+k.notation+'</button>').join(''):''
- let has=saved3.some(s=>s.start===fen3(tree3)&&s.moves===seq(n))
- $('sSave').textContent=has?'★ Saved':'☆ Save line';pressed3('sSave',has)
  pressed3('sEngine',engine3);eval3()
  if(engine3&&!state.startsWith('Draw'))analyse(n)
 }
 lab.onclick=e=>{
  let b=e.target.closest('button');if(!b)return
  let d=b.dataset
+ if(d.mine5){openOwn5(d.mine5);return}
  if(d.square&&e.detail===0&&!promotion3&&(edit3||!ending3(pos3).startsWith('Draw')))press3(d.square)
  if(d.piece&&e.detail===0){tool3=d.piece;draw3()}
  if(d.promote!==undefined){if(d.promote)perform3(d.promote);else draw3()}
@@ -2118,9 +2282,9 @@ $('sClear').onclick=()=>setup3({board:{},white:false})
 $('sWhite').onclick=()=>{edit3.white=false;edit3.ep='';draw3()}
 $('sBlack').onclick=()=>{edit3.white=true;edit3.ep='';draw3()}
 $('sCancel').onclick=()=>switch3(pos3)
-$('sFlip').onclick=()=>{labFlip=!labFlip;renderBoard3()}
+$('sFlip').onclick=()=>{labFlip=!labFlip;refresh5();renderBoard3()}
 $('sNew').onclick=()=>openLab(root)
-$('sSave').onclick=save3;$('sSaveSetup').onclick=save3
+$('sSaveSetup').onclick=save3
 $('sEngine').onclick=()=>{engine3=!engine3;draw3()}
 $('sStart').onclick=()=>switch3(tree3)
 $('sUndo').onclick=()=>{if(pos3.p)switch3(pos3.p)}
@@ -2335,9 +2499,317 @@ function sandbox4(n){
  let title=m?.label||(key(n)===key(root)?'Starting position':'Custom position')
  return '<h3>'+esc(title)+'</h3>'+(status?'<span class="sMuted">'+status+(m.eco?' · '+m.eco:'')+'</span>':'')+
  (rows.length>1?'<div class="crumb4">'+rows.map(({t,label})=>'<button data-jump3="'+t.level+'">'+Math.ceil(t.level/2)+(t.white?'. ':'… ')+esc(label)+'</button>').join(' › ')+'</div>':'')+
- (standard&&n.level?'<button data-played4="1">View played line in Openings ↗</button>':m?'<button data-ref3="'+m.ref.id+'">View in timeline ↗</button>':'')+(!exact?resembles4(n):'')
+ (standard&&n.level?'<button data-played4="1">View played line in Openings ↗</button>':m?'<button data-ref3="'+m.ref.id+'">View in timeline ↗</button>':'')+(!exact&&prefs5.lessons?resembles4(n):'')
 }
 
+const prefs5={bar:true,captures:true,arrows:false,lines:true,targets:true,animation:true,lessons:true}
+try{let data=JSON.parse(localStorage.getItem('atlas.view5'));for(let k of Object.keys(prefs5))if(typeof data?.[k]==='boolean')prefs5[k]=data[k]}catch{}
+let tick5
+function toast5(t){let el=$('toast5');el.hidden=false;el.textContent=t;clearTimeout(tick5);tick5=setTimeout(()=>el.hidden=true,2400)}
+function write5(k,data){try{localStorage.setItem(k,JSON.stringify(data));return true}catch{toast5('Storage unavailable. Changes last for this visit.');return false}}
+function preferences5(){
+ $('opts5').innerHTML=Object.entries({bar:'Evaluation bar',captures:'Captured pieces and material',arrows:'Engine arrows',lines:'Engine lines',targets:'Legal move hints',animation:'Move animations',lessons:'Lessons beyond openings'}).map(([k,v])=>'<label>'+v+'<input type="checkbox" data-pref5="'+k+'" '+(prefs5[k]?'checked':'')+'></label>').join('')
+ $('prefs5').showModal()
+}
+$('view5').onclick=preferences5
+$('opts5').onchange=e=>toggle5(e.target.dataset.pref5,e.target.checked)
+function toggle5(k,v){
+ prefs5[k]=v;write5('atlas.view5',prefs5)
+ if(!prefs5.lessons)look3=[]
+ if(!edit3)detect3()
+ renderBoard3();refresh5();eval3()
+}
+$('arrows5').onclick=()=>toggle5('arrows',!prefs5.arrows)
+$('lessons5').onclick=()=>toggle5('lessons',!prefs5.lessons)
+function refresh5(){
+ lab.classList.toggle('noBar5',!!edit3||!prefs5.bar)
+ lab.classList.toggle('noTakes5',!!edit3||!prefs5.captures)
+ lab.classList.toggle('noTargets5',!prefs5.targets)
+ pressed3('arrows5',prefs5.arrows);pressed3('lessons5',prefs5.lessons)
+ $('arrows5').disabled=!engine3
+ $('sIdeas').hidden=!prefs5.lessons
+ $('sPattern').hidden=!prefs5.lessons
+ if(edit3)return
+ favControls5()
+ let taken={white:[],black:[]},points=0
+ for(let t of path(pos3).slice(1)){
+ let captured=t.p.board[t.b]
+ if(!captured&&t.a[0]!==t.b[0]&&t.p.board[t.a]?.toLowerCase()==='p')captured=t.white?'p':'P'
+ if(captured)taken[t.white?'white':'black'].push(captured)
+ }
+ for(let m of Object.values(pos3.board))points+=(white(m)?1:-1)*worth[m.toLowerCase()]
+ for(let w of [true,false]){
+ let side=w?'white':'black',arr=taken[side].sort((a,b)=>worth[a.toLowerCase()]-worth[b.toLowerCase()]),gain=w?points:-points
+ let el=$(labFlip===w?'takenTop5':'takenBase5')
+ el.innerHTML='<i class="'+side+'"></i><b>'+side+'</b><span>'+arr.map(icon3).join('')+'</span>'+(gain>0?'<em>+'+gain+'</em>':'')
+ el.title=side3(w)+' captured '+(arr.map(piece3).join(', ')||'no pieces')+(gain>0?' · Material +'+gain:'')
+ el.setAttribute('aria-label',el.title)
+ }
+}
+function engineVisual5(){
+ if(edit3||!labActive)return
+ let n=pos3,lines=engine3?scores.get(engineKey(n)):null,a=lines?.[0],end=ending3(n),mate=end.startsWith('Checkmate'),draw=/^(Draw|Stalemate)/.test(end),bar=$('meter5')
+ let cp=mate?(n.white?9999:-9999):draw?0:!a?null:a.kind==='mate'?Math.sign(a.value)*9999:a.value
+ let pct=cp===null?50:Math.abs(cp)===9999?(cp>0?100:0):50+47*Math.tanh(cp/530)
+ let score=mate?'#':draw?'½':!a?'':a.kind==='mate'?'M'+Math.abs(a.value):(Math.abs(cp)/100).toFixed(1)
+ bar.classList.toggle('idle5',cp===null)
+ bar.classList.toggle('flip5',labFlip)
+ bar.classList.toggle('black5',cp<0)
+ bar.style.setProperty('--pct',pct+'%')
+ bar.querySelector('span').textContent=score
+ bar.title=mate||draw?end:!engine3?'Analysis off':a?numberSF(a)+' · White’s perspective':failed?'Engine unavailable':'Analysing'
+ bar.setAttribute('aria-label',bar.title)
+ let el=$('arrowsLayer5');if(!el)return
+ if(!lines||!prefs5.arrows||selection3||look3.length||promotion3||mate||draw){el.innerHTML='';return}
+ let coord=s=>{let i=files.indexOf(s[0]),j=8-Number(s[1]);return [(labFlip?7-i:i)*100+50,(labFlip?7-j:j)*100+50]}
+ el.innerHTML=lines.slice(0,2).map((l,i)=>{
+ let u=l?.steps?.[0]?.u;if(!u)return ''
+ let [x,y]=coord(u.slice(0,2)),[X,Y]=coord(u.slice(2,4)),len=Math.hypot(X-x,Y-y),ang=Math.atan2(Y-y,X-x)*180/Math.PI
+ return '<g transform="translate('+x+' '+y+') rotate('+ang+')" fill="'+(i?'#2862d7':'#008859')+'" opacity="'+(i?'.78':'.93')+'" stroke="#ffffffcc" stroke-width="2.6" stroke-linejoin="round"><path d="M18 -9H'+(len-39)+'v-15L'+(len-5)+' 0l-34 24V9H18a9 9 0 0 1 0-18Z"/></g>'
+ }).reverse().join('')
+}
+function eval3(){
+ if(!labActive||edit3)return
+ engineVisual5()
+ let n=pos3,lines=engine3?scores.get(engineKey(n)):null,status=ending3(n),end=/^(Checkmate|Draw|Stalemate)/.test(status)
+ let label=!engine3?'Analysis off':end?esc(status):lines?'Depth '+lines[0].depth+' · White’s perspective':failed?'<button data-retry3="1">Engine unavailable · Retry</button>':'Analysing position…'
+ $('sEval').innerHTML='<div class="status5">'+label+'</div>'+(!prefs5.lines?'':'<div class="lines5">'+(!end&&lines?lines.slice(0,2).map((l,i)=>{
+ let m=l?.steps?.[0];if(!m)return ''
+ return '<button class="sPV pv5 pv'+i+'" data-u3="'+m.u+'" title="Play '+esc(notation(m))+'"><i></i><b>'+esc(numberSF(l))+'</b><strong>'+esc(notation(m))+'</strong><span>'+esc(l.steps.slice(1).map(notation).join(' '))+'</span><em>›</em></button>'
+ }).join(''):!end&&engine3&&!failed?'<div class="waiting5"></div><div class="waiting5"></div>':'<div class="empty5">'+(end?'Game over':engine3?'No suggestions available.':'Enable analysis to see suggestions.')+'</div>')+'</div>')
+}
+function animate5(prev,next){
+ if(!prefs5.animation||!prev||!next||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return
+ let forward=next.p===prev,t=forward?next:prev.p===next?prev:null
+ if(!t)return
+ let pairs=[[t.a,t.b]]
+ if(t.p.board[t.a]?.toLowerCase()==='k'&&Math.abs(files.indexOf(t.a[0])-files.indexOf(t.b[0]))===2)pairs.push(t.b[0]==='g'?['h'+t.b[1],'f'+t.b[1]]:['a'+t.b[1],'d'+t.b[1]])
+ for(let [a,b] of pairs){
+ let src=surface.querySelector('[data-square="'+(forward?a:b)+'"]'),dst=surface.querySelector('[data-square="'+(forward?b:a)+'"]')
+ let icon=dst?.querySelector('svg')
+ if(!src||!icon?.animate)continue
+ dst.style.zIndex=2
+ let anim=icon.animate([{transform:'translate('+(src.offsetLeft-dst.offsetLeft)+'px,'+(src.offsetTop-dst.offsetTop)+'px)'},{transform:'translate(0,0)'}],{duration:165,easing:'cubic-bezier(.2,.7,.25,1)'})
+ anim.onfinish=()=>dst.style.zIndex=''
+ }
+}
+// User content is keyed by its starting position and actual move sequence.
+// No custom title is ever registered in the opening catalogue.
+let personal5=[],customFocus5=null,sourceArea5=0,editId5='',draft5=null,pickNode5=null
+let marks5=new Map(),chains5=new Set(),mine5=new Map()
+function readPersonal5(){
+ try{let a=JSON.parse(localStorage.getItem('atlas.custom5')||'[]')
+ if(Array.isArray(a))personal5=a.filter(c=>c&&typeof c.id==='string'&&/^[a-z0-9-]+$/i.test(c.id)&&typeof c.name==='string'&&typeof c.start==='string'&&typeof c.moves==='string'&&Number.isInteger(c.area)&&c.area>=0&&c.area<6)
+ }catch{}
+}
+const firstKey5=key(root)
+function standard5(n){return key(path(n)[0])===firstKey5}
+function lineKey5(n){let start=key(path(n)[0]);return (start===firstKey5?'':start+'|')+seq(n)}
+function still5(n){return {...n,initial:true,a:'a1',b:'a1'}}
+function unpack5(start,moves){
+ let n=read3(start)
+ if(moves&&invalid3(n))throw Error('Unplayable position')
+ for(let u of moves.split(' ').filter(Boolean)){if(!legal(n).includes(u))throw Error('Line unavailable');n=child3(n,u)}
+ return n
+}
+function index5(){
+ marks5.clear();chains5.clear();mine5.clear()
+ for(let s of saved){
+ marks5.set(s.type+':'+s.k,true)
+ if(s.type==='line'&&!s.k.includes('|')){
+ let line=''
+ for(let m of s.line.split(' ')){line+=(line?' ':'')+m;chains5.add(line)}
+ }
+ }
+ for(let n of nodes){delete n.my5;delete n.end5}
+ for(let c of personal5){
+ try{
+ let n=unpack5(c.start,c.moves)
+ mine5.set(c.id,n)
+ if(!standard5(n)||!n.level)continue
+ let t=root
+ for(let child of path(n).slice(1)){
+ t=insert(t,child.u,false)
+ if(!t.known&&!t.p.group.replies.has(t.u))t.my5=true
+ }
+ ;(t.end5??=[]).push(c)
+ }catch{}
+ }
+}
+function has5(n,type){return marks5.has(type+':'+saveKey(n,type))}
+function fav5(n,type){
+ if(type==='line'&&!n.level)return
+ let k=saveKey(n,type),i=saved.findIndex(a=>a.type===type&&a.k===k)
+ if(i>=0)saved.splice(i,1)
+ else{
+ let m=match4(n)||path(n).reverse().map(match4).find(Boolean),parent=path(n)[0],custom=personal5.find(c=>mine5.has(c.id)&&lineKey5(mine5.get(c.id))===lineKey5(n))
+ let name=custom?.name||n.end5?.[0]?.name||m?.label||(n.level?notation(n):'Starting position')
+ let line=seq(n),text=n.level?moves5(n):'Setup'
+ saved.unshift({k,type,line,name,text,start:fen3(parent),final:fen3(n),personal:!!(custom||n.end5||n.my5)})
+ }
+ persist()
+ toast5(!storageOK?'Saved for this visit only':i>=0?'Removed from favourites':type==='line'?'Line saved':'Board saved')
+ if(labActive){favControls5();shelf3()}
+ else if(browse)paintShelf()
+ else if(previousView){if(lesson)guidePanel();paint()}
+ else draw()
+}
+function restore5(s){
+ if(s.start&&key(read3(s.start))!==firstKey5||!s.line){
+ let n=unpack5(s.start||fen3(root),s.line);openLab(n);return
+ }
+ let n=root
+ for(let u of s.line.split(' ')){if(!legal(n).includes(u))return;n=insert(n,u,false);n.played4=true}
+ setPanel('analysis');reveal(n)
+}
+function favControls5(){
+ for(let [type,id] of [['board','saveBoard5'],['line','sSave']]){
+ let on=has5(pos3,type),b=$(id);b.textContent=(on?'★ ':'☆ ')+(type==='line'?'Line':'Board')
+ pressed3(id,on);b.disabled=type==='line'&&!pos3.level
+ }
+}
+function favTile5(v,i){
+ let n
+ try{n=unpack5(v.start||fen3(root),v.line)}catch{return ''}
+ return '<button class="atlasTile favTile5 '+(v.type==='line'?'lineTile5':'')+(v.personal?' personal5':'')+'" data-saved26="'+i+'"><small>★ '+(v.type==='line'?'Line · '+n.level+' ply':'Board')+(v.personal?' · Custom':'')+'</small>'+board(n.level?n:still5(n))+'<b>'+esc(v.name)+'</b><p>'+esc(v.text)+'</p></button>'
+}
+function label5(n){
+ let b=has5(n,'board'),l=has5(n,'line')
+ return b&&l?'★↗':b?'★':l?'↗':'☆'
+}
+function badge5(n,x,y,attr){
+ let on=has5(n,'board')||has5(n,'line'),caption=has5(n,'board')?(has5(n,'line')?'Saved board and line':'Saved board'):has5(n,'line')?'Saved line':'Save board or line'
+ return '<button class="quick5'+(on?' marked5':'')+'" data-quick5="'+attr+'" style="left:'+(x-12)+'px;top:'+(y-12)+'px" title="'+caption+' · Custom actions" aria-label="'+caption+' and custom actions">'+label5(n)+'</button>'
+}
+function actions5(n){
+ pickNode5=n
+ let rows=personal5.filter(c=>{let m=mine5.get(c.id);return m&&lineKey5(m)===lineKey5(n)})
+ $('picked5').innerHTML='<div class="preview5">'+board(n.level?n:still5(n))+'<b>'+esc(match4(n)?.label||n.desc||'Position')+'</b></div>'+
+ ['board','line'].map(t=>'<button data-fav5="'+t+'" '+(t==='line'&&!n.level?'disabled':'')+'>'+(has5(n,t)?'★ Remove '+t+' from favourites':'☆ Save '+t)+'</button>').join('')+
+ '<button data-build5>Continue in sandbox ↗</button><button data-name5>＋ Name a custom line</button>'+
+ rows.map(c=>'<button data-own5="'+c.id+'">Custom · '+esc(c.name)+'</button>').join('')
+ $('pick5').showModal()
+}
+map.addEventListener('pointerdown',e=>{if(e.target.closest('[data-quick5]')){cancelM();pending=null;e.stopImmediatePropagation()}},true)
+map.addEventListener('click',e=>{
+ let b=e.target.closest('[data-quick5]');if(!b)return
+ e.stopImmediatePropagation()
+ let v=b.dataset.quick5
+ let n=v[0]==='f'?layout[+v.slice(1)]?.n:nodes[+v]
+ if(n)actions5(n)
+},true)
+$('picked5').onclick=e=>{
+ let b=e.target.closest('button');if(!b)return
+ let d=b.dataset,n=pickNode5
+ $('pick5').close()
+ if(d.fav5)fav5(n,d.fav5)
+ else if(d.build5!==undefined)begin5(n,lesson?.own5?.area??lesson?.area??0)
+ else if(d.name5!==undefined)editor5(n,lesson?.own5?.area??lesson?.area??0)
+ else if(d.own5)openOwn5(d.own5)
+}
+function begin5(n,area){
+ openLab(n);sourceArea5=area;customFocus5=null
+ note3('Play your continuation, then select “Save custom” to name it.')
+}
+function editor5(n,area=0,id=''){
+ let c=personal5.find(x=>x.id===id)
+ draft5=n;editId5=id
+ $('customArea5').innerHTML=sections.slice(0,6).map((s,i)=>'<option value="'+i+'">'+s+'</option>').join('')
+ $('customArea5').value=String(c?.area??area)
+ $('editorTitle5').textContent=c?'Edit custom entry':'Save custom line'
+ $('customName5').value=c?.name||''
+ $('customText5').value=c?.note||''
+ $('customPreview5').innerHTML=board(n.level?n:still5(n))+'<span>'+esc(n.level?moves5(n):'Current setup')+'</span>'
+ $('remove5').hidden=!c;$('remove5').textContent='Delete'
+ $('custom5').showModal();$('customName5').focus()
+}
+function finish5(){
+ write5('atlas.custom5',personal5);index5();$('custom5').close()
+ if(labActive){refresh5();if(!edit3)detect3()}
+ else if(browse)paintShelf()
+ else if(lesson?.own5){let c=personal5.find(c=>c.id===lesson.own5.id);if(c)openOwn5(c.id);else openShelf(7)}
+ else if(previousView){if(lesson)guidePanel();paint()}
+ else draw()
+}
+$('customForm5').onsubmit=e=>{
+ e.preventDefault()
+ let name=$('customName5').value.trim(),n=draft5
+ if(!name){$('customName5').focus();return}
+ let c={id:editId5||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),name,area:+$('customArea5').value,note:$('customText5').value.trim(),start:fen3(path(n)[0]),moves:seq(n)}
+ let i=personal5.findIndex(a=>a.id===editId5)
+ if(i<0)personal5.unshift(c);else personal5[i]=c
+ sourceArea5=c.area
+ toast5('Saved to Custom · '+name);finish5()
+}
+$('remove5').onclick=()=>{
+ if($('remove5').textContent==='Delete'){$('remove5').textContent='Confirm deletion';return}
+ personal5=personal5.filter(c=>c.id!==editId5);finish5()
+}
+function openOwn5(id){
+ let c=personal5.find(x=>x.id===id),n=mine5.get(id);if(!c||!n)return
+ scope26='';filter26.value=''
+ let frames=path(n)
+ if(frames.length>1&&standard5(n))frames.shift()
+ frames[0].a??='a1';frames[0].b??='a1'
+ exit3();showLesson({own5:c,area:7,frames,keyFrame:frames.length-1,marks:[],name:c.name,history:[]})
+}
+function ownPanel5(){
+ let l=lesson,c=l.own5,n=l.frames[stepNo]
+ $('paneTitle').textContent='Custom · '+sections[c.area]
+ $('items').innerHTML='<div class="customTag5">Custom · '+esc(sections[c.area])+'</div><h2>'+esc(c.name)+'</h2><p class="note5">'+esc(c.note||'')+'</p>'+
+ '<div class="actions"><button data-browse26="1">‹ Custom</button><button data-edit5="'+c.id+'">Edit</button></div>'+board(n)+
+ '<div class="steps">'+l.frames.map((p,i)=>'<button data-step="'+i+'" class="'+(stepNo===i?'current':'')+'">'+esc(p.initial?'Setup':p.notation)+'</button>').join('')+'</div>'+
+ '<button class="next" data-extend5>Continue from here ↗</button><button class="next" data-pick5>☆ Save board or line</button>'+
+ (standard5(n)&&n.level?'<button class="next" data-tree5>Show in Openings ↗</button>':'')+
+ (match4(n)?'<p class="fine">Recognised position · '+esc(match4(n).label)+'</p>':'')
+ updateCount()
+}
+function personalShelf5(terms){
+ let pool=personal5.filter(c=>(browse===7||browse===c.area)&&terms.every(t=>clean(c.name+' '+c.note+' '+sections[c.area]).includes(t)))
+ if(browse===7){
+ let groups=[...new Set(pool.map(c=>sections[c.area]))]
+ if(!groups.includes(scope26))scope26=''
+ $('shelfHeading').textContent='Custom'
+ $('shelfFilters').innerHTML=['',...groups].map(s=>'<button data-family="'+esc(s)+'" aria-pressed="'+(s===scope26)+'">'+(s||'All')+' · '+pool.filter(c=>!s||sections[c.area]===s).length+'</button>').join('')
+ }else if(scope26)return ''
+ let html=pool.filter(c=>!scope26||sections[c.area]===scope26).map(c=>{
+ let n=mine5.get(c.id)
+ if(!n)return ''
+ return '<button class="atlasTile personal5" data-own5="'+c.id+'"><small>Custom · '+sections[c.area]+'</small>'+board(n.level?n:still5(n))+'<b>'+esc(c.name)+'</b><p>'+esc(c.note||moves5(n)||'Setup')+'</p></button>'
+ }).join('')
+ return (browse===7?'<div class="make5"><button data-new5>＋ New line</button><button data-setup5>Set up a board</button></div>':'')+(html?'<h3>Custom</h3><div class="tileGrid">'+html+'</div>':browse===7?'<p class="none26">'+(terms.some(Boolean)?'No matching custom entries.':'Play a line in the sandbox and choose Save custom, or use the star on any board to extend it.')+'</p>':'')
+}
+shelf.addEventListener('click',e=>{
+ let d=e.target.closest('button')?.dataset;if(!d)return
+ if(d.own5)openOwn5(d.own5)
+ if(d.new5!==undefined||d.setup5!==undefined){begin5(root,browse===7||browse===6?0:browse);if(d.setup5!==undefined)setup3(root)}
+})
+$('items').addEventListener('click',e=>{
+ let d=e.target.closest('button')?.dataset;if(!d)return
+ let n=lesson?lesson.frames[stepNo]:selected
+ if(d.edit5)editor5(mine5.get(d.edit5),0,d.edit5)
+ if(d.pick5!==undefined)actions5(n)
+ if(d.extend5!==undefined)begin5(n,lesson?.own5?.area??lesson?.area??0)
+ if(d.tree5!==undefined){let t=nodes.find(t=>seq(t)===seq(n));if(t){trail4=t;goOpening(t)}}
+ if(d.own5)openOwn5(d.own5)
+})
+$('saveBoard5').onclick=()=>fav5(pos3,'board')
+$('sSave').onclick=()=>fav5(pos3,'line')
+$('add5').onclick=()=>editor5(edit3||pos3,sourceArea5)
+$('addSetup5').onclick=()=>editor5(edit3||pos3,sourceArea5)
+for(let b of document.querySelectorAll('[data-close5]'))b.onclick=()=>b.closest('dialog').close()
+for(let d of document.querySelectorAll('.modal5'))d.addEventListener('keydown',e=>e.stopPropagation())
+readPersonal5();index5()
+
+function moves5(n){return n.lab?line3(n):pgn(n)}
+$('sShelf').addEventListener('click',e=>{
+ let d=e.target.closest('button')?.dataset
+ if(d?.load5!==undefined){let s=saved[+d.load5];openLab(unpack5(s.start||fen3(root),s.line))}
+ if(d?.unstar5!==undefined){saved.splice(+d.unstar5,1);persist();draw3()}
+})
+
+const search5=q.oninput;q.oninput=q.onfocus=()=>{search5();let s=clean(q.value);if(s){let hits=personal5.filter(c=>clean(c.name).includes(s)).slice(0,6);if(hits.length)results.innerHTML=hits.map(c=>'<button data-own5="'+c.id+'"><b>'+esc(c.name)+'</b><small>Custom · '+sections[c.area]+'</small></button>').join('')+(results.querySelector('button')?results.innerHTML:'')}}
+results.addEventListener('click',e=>{let b=e.target.closest('[data-own5]');if(b){e.stopImmediatePropagation();openOwn5(b.dataset.own5)}},true)
 reset();if(typeof location!=='undefined'){if(location.hash==='#sandbox')openLab();else openSample();$('load').textContent=snapshot4.length.toLocaleString('en-GB')+' lines · Refresh'}
 
 
