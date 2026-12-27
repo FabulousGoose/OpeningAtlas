@@ -881,9 +881,27 @@ header button{padding-inline:9px}
 #compare16,#what16{margin-top:5px;width:100%;white-space:normal;height:auto;padding:9px;background:#67cfa323;border-color:#78cdb3}
 #lens16 button{font-size:13px;white-space:normal;height:auto;padding:8px}
 #feedback16{font-weight:bold}
-@media(max-width:520px){#lens16{padding:9px}.twins16{gap:4px}.twins16 article{padding:5px;font-size:12px}.twins16 article p{font-size:12px}.routes16{grid-template-columns:repeat(2,minmax(0,1fr))}.routes16 article{padding:4px;font-size:12px}}.twins16 article>b{min-height:2.8em;display:grid;align-items:center}#lens16 [hidden]{display:none!important}#lens16 details{margin-top:12px}#lens16 summary{cursor:pointer}</style>
+@media(max-width:520px){#lens16{padding:9px}.twins16{gap:4px}.twins16 article{padding:5px;font-size:12px}.twins16 article p{font-size:12px}.routes16{grid-template-columns:repeat(2,minmax(0,1fr))}.routes16 article{padding:4px;font-size:12px}}.twins16 article>b{min-height:2.8em;display:grid;align-items:center}#lens16 [hidden]{display:none!important}#lens16 details{margin-top:12px}#lens16 summary{cursor:pointer}.start19,.outcome19{border:1px solid #6ac4ad63;border-radius:12px;padding:14px;background:#67cfa30d}
+.start19{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:12px 0}
+.start19 strong{font-size:19px}
+.start19 p,.outcome19 p,#probe19 p{font-size:13px;line-height:1.45;margin:7px 0}
+.start19 .board{width:128px;height:auto;flex:none}
+.opts19{display:flex;flex-wrap:wrap;gap:6px}
+.opts19 button,#probe19 button,#items .opts19 button{white-space:normal;height:auto;padding:8px;font-size:13px}
+.opts19 button:first-child,#fetch19{background:#92e1c4;color:#14251e;border-color:transparent}
+.guide19{margin:10px 0}
+.outcome19{margin:9px 0;padding:10px;display:grid;gap:4px;grid-template-columns:minmax(0,1fr)}
+.outcome19 strong{font-size:19px}
+#probe19 [hidden],#probe19[hidden]{display:none!important}
+#probe19 button.choice19{display:grid;width:100%;grid-template-columns:58px 1fr;gap:2px;text-align:left;margin-bottom:4px;align-items:center}
+.choice19 small{grid-column:2;opacity:.8}
+.choice19.hold19{background:#5fc5a520;border-color:#5fc5a581}
+#probe19 summary,.guide19 summary{cursor:pointer;margin:8px 0;font-weight:600;font-size:13px}
+.hint19,.outcome19 small{font-size:12px;opacity:.83;line-height:1.45}
+#probe19 a{color:inherit;text-decoration:underline}
+@media(max-width:600px){.start19{display:grid;grid-template-columns:minmax(0,1fr) 90px;padding:9px;gap:7px}.start19 strong{font-size:15px}.start19 .board{width:90px}.start19>div{display:contents}.start19 p,.start19 strong{grid-column:1}.start19 .board{grid-column:2;grid-row:1/3}.start19 .opts19{grid-column:1/-1}.start19 .opts19 button{flex:1;padding:6px;font-size:12px}}#drill19{width:min(440px,96vw);max-height:92dvh;overflow:auto}#play19{margin:10px auto;width:min(100%,46vh);cursor:pointer}#play19 svg{display:block;width:100%;height:auto;touch-action:manipulation}#message19{font-size:14px;min-height:38px}#drill19 summary{font-size:14px;cursor:pointer;margin:8px 0}#drill19 [hidden]{display:none!important}#answers19{margin-bottom:10px}#drill19 .top5{display:flex;align-items:center;justify-content:space-between}#startLab19{width:min(450px,96vw)}#startLab19 [hidden]{display:none!important}#startLab19 .top5{display:flex;justify-content:space-between;align-items:center}#startLab19 p{font-size:14px;line-height:1.55}</style>
 <header><svg class=logo width=42 height=42 viewBox="0 0 40 40"><path fill="#13242b" d="M5 36v-4h30v4zm3-6q1-9 13-16l-8 4-6 7-5-5L14 7l-2-5 9 4 5-4v5q9 7 7 23Z"/><circle cx=14 cy=12 r=1.6 fill="#90e2c2"/></svg><strong>Opening Atlas</strong>
-<aside><svg width=20 height=20 fill=none stroke="#acbbc7" stroke-width=2><circle cx=8 cy=8 r=6/><path d="M13 13l6 6"/></svg><input id=q placeholder="Search the atlas" aria-label="Search openings and concepts" autocomplete=off><div id=results></div></aside>
+<aside><svg width=20 height=20 fill=none stroke="#acbbc7" stroke-width=2><circle cx="8" cy="8" r="6"/><path d="M13 13l6 6"/></svg><input id=q placeholder="Search the atlas" aria-label="Search openings and concepts" autocomplete=off><div id=results></div></aside>
 <button id="look6" title="Appearance" aria-label="Appearance"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2a10 10 0 1 0 0 20c4 0-1-6 3-6h3c6 0 5-14-6-14Z"/><g fill="currentColor" stroke="none"><circle cx="7" cy="10" r="1.6"/><circle cx="11" cy="6.8" r="1.6"/><circle cx="16" cy="8" r="1.6"/><circle cx="7.5" cy="15" r="1.6"/></g></svg></button><button id="split6" aria-label="Split screen" title="Split screen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"><rect x="2" y="4" width="8" height="16" rx="1.5"/><rect x="14" y="4" width="8" height="16" rx="1.5"/></svg></button><button id="touchPref" aria-label="Touch controls" title="Touch controls">☝</button><button id="analysis" title="Position analysis" aria-label="Analysis" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M12 3v14"/></svg><span>Analysis</span></button><button id="stars" title="Favourites" aria-label="Favourites" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 1l2.8 5.7 6.2.9-4.5 4.4 1 6.2L10 15.3l-5.5 2.9 1-6.2L1 7.6l6.2-.9Z"/></svg><span>Favourites</span></button><button id="rotate" title="Rotate timeline anticlockwise" aria-label="Rotate timeline anticlockwise"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3v6h6M2 9a8 8 0 1 1 2 7"/></svg><span>Rotate timeline</span></button>
 <button id=flip title="Flip boards"><svg width=20 height=20 viewBox="0 0 20 20" fill=none stroke=currentColor stroke-width=1.6><path d="M1 10h18M3 7l4-5h6l4 5ZM3 13l4 5h6l4-5Z"/></svg><span>Flip boards</span></button>
 <button id=home title="Back to start"><svg width=20 height=20 fill=none stroke=currentColor stroke-width=1.8><path d="M1 10L10 2L19 10M4 8V18H8V12H12V18H16V8"/></svg><span>Reset</span></button><button id="full" aria-label="Full screen" title="Full screen"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8V2h6m4 0h6v6M2 12v6h6m4 0h6v-6"/></svg></button></header><nav id="tabs"><button id="mid14">Middlegame</button><button id="end14">Endgame</button><button id="study14">Study</button><button data-area="0" aria-pressed="true">Openings</button><button id="stats12" aria-pressed="false">Statistics</button><button id="prep12" aria-pressed="false">Repertoire</button><button id="findTab9">Position search</button><button data-area="1" aria-pressed="false">Systems</button><button data-area="4" aria-pressed="false">Formations</button><button data-area="2" aria-pressed="false">Tactics</button><button data-area="5" aria-pressed="false">Strategy</button><button data-area="3" aria-pressed="false">Checkmates</button><button data-area="8" aria-pressed="false">Traps</button><button data-area="9" aria-pressed="false">Games</button><button data-area="6" aria-pressed="false">Favourites</button><button id="playTab" aria-pressed="false">Sandbox</button></nav><section id="sandbox" hidden aria-label="Chess sandbox">
@@ -902,7 +920,7 @@ header button{padding-inline:9px}
 <h3>Side to move</h3><div class="labTools"><button id="sWhite">White</button><button id="sBlack">Black</button></div>
 <h3>Castling rights</h3><div id="sRights"></div><p id="sInvalid"></p>
 <div class="labTools"><button id="setupFind9">Find</button><button id="sApply" class="sAccent">Play position</button><button id="sCancel">Cancel</button><button id="addSetup5">Save custom</button><button id="sSaveSetup">☆ Save setup</button></div><div id="sPattern"></div></div></div>
-<div id="sLive"><div class="labCard"><div class="labRow"><h3>Stockfish 18 Lite</h3><div class="opts5"><button id="arrows5">Arrows</button><button id="sEngine">Analysis</button></div></div><div id="sEval"></div></div><div class="save5"><button id="saveBoard5">☆ Board</button><button id="sSave">☆ Line</button><button id="add5">＋ Save custom</button></div><div class="labCard"><div class="labRow"><h3>Move history</h3></div><div id="sMoves"></div><div id="sBranches"></div></div><div class="labCard"><div class="labRow"><div class="labKicker">Position</div><button id="lessons5">Lessons</button></div><div id="sOpening"></div><div id="sIdeas"></div></div></div><details class="labCard" id="sFile"><summary>Position &amp; saved lines</summary><p>Paste a FEN position or copy the current board.</p><textarea id="sFen" aria-label="FEN position" rows="3" spellcheck="false"></textarea><div class="labTools"><button id="sImport">Load setup</button><button id="sCopy">Copy FEN</button></div><div id="sShelf"></div></details>
+<div id="sLive"><div class="labCard" id="probe19" hidden></div><div class="labCard"><div class="labRow"><h3>Stockfish 18 Lite</h3><div class="opts5"><button id="arrows5">Arrows</button><button id="sEngine">Analysis</button></div></div><div id="sEval"></div></div><div class="save5"><button id="saveBoard5">☆ Board</button><button id="sSave">☆ Line</button><button id="add5">＋ Save custom</button></div><div class="labCard"><div class="labRow"><h3>Move history</h3></div><div id="sMoves"></div><div id="sBranches"></div></div><div class="labCard"><div class="labRow"><div class="labKicker">Position</div><button id="lessons5">Lessons</button></div><div id="sOpening"></div><div id="sIdeas"></div></div></div><details class="labCard" id="sFile"><summary>Position &amp; saved lines</summary><p>Paste a FEN position or copy the current board.</p><textarea id="sFen" aria-label="FEN position" rows="3" spellcheck="false"></textarea><div class="labTools"><button id="sImport">Load setup</button><button id="sCopy">Copy FEN</button></div><div id="sShelf"></div></details>
 </div></div><div id="sGhost" hidden></div></section>
 <dialog id="dialog11" aria-labelledby="heading11"><form method="dialog"><button style="float:right">Close</button></form><h2 id="heading11">Import games</h2><p>Paste PGN or choose a file. Standard chess · up to 20 games. Only the main line is replayed. Imported games stay in this tab until reload.</p><input type="file" id="file11" accept=".pgn,.txt" aria-label="Choose PGN"><textarea id="text11" rows="8" spellcheck="false" aria-label="PGN moves" placeholder="1. e4 Nf6 2. e5 Nd5 3. d4 c5"></textarea><p id="error11" role="alert"></p><button id="submit11">Import and replay</button></dialog><section id="shelf" hidden><div class="shelfBar"><h2 id="shelfHeading"></h2><input id="filter26" type="search" placeholder="Filter these boards" aria-label="Filter these boards"><button data-size="-25" aria-label="Smaller boards">−</button><button data-size="25" aria-label="Larger boards">+</button></div><div id="shelfFilters"></div><div id="atlasGrid"></div></section>
 <div class="tools" id="flowControls" hidden><button id="restartLine">Start</button><button id="earlier">Previous</button><div id="counter"></div><button id="later">Next</button><button id="showAll">Fit tree</button><button id="bringList" hidden>List</button><button id="exitFlow">Exit discovery</button></div>
@@ -930,7 +948,7 @@ header button{padding-inline:9px}
 </div><label class="slider9">Minimum match <input type="range" id="similar9" min="0" max="100" step="1" value="100"><output id="percent9">100%</output></label>
 <div id="summary9" role="status"></div><div id="hits9"></div><button id="more9">Show more</button></div></div></dialog>
 <dialog id="diff9" class="modal5 wide9"><div class="top5"><h2>Board differences</h2><button data-close5>Done</button></div><div id="pair9"></div><p id="changes9"></p><div class="row9"><button id="pin9">Keep left board</button><button id="jump9" class="primary5">Open right board ↗</button></div></dialog>
-<dialog class="modal5" id="lens16"><div class="top5"><h2>Compare positions</h2><button data-close5>Close</button></div><div id="contrast16"></div></dialog><dialog id="tree14" class="modal5"><div class="top5"><h2 id="title14">Study</h2><button data-close5>Close</button></div><p>Dotted links skip moves. Examples illustrate related ideas.</p><div id="studyBody14"></div></dialog>
+<dialog class="modal5" id="startLab19"><div class="top5"><h2>Endgame laboratory</h2><button data-close5>Close</button></div><p>Choose a position or set up your own. A new board replaces the current sandbox position. Saved lines stay available.</p><div class="opts19"><button id="resume19" data-start19="resume">Resume sandbox</button><button data-start19="empty">Empty board</button><button data-start19="0">Opposition</button><button data-start19="7">Rook promotion</button><button data-start19="17">Réti study</button></div><p>King and pawn against king works locally. For other positions with up to seven pieces and no castling rights, request a Syzygy check in Play mode.</p></dialog><dialog class="modal5" id="drill19"><div class="top5"><h2 id="goal19"></h2><button data-close5>Close</button></div><div id="play19"></div><div id="message19" role="status"></div><div class="opts19" id="pick19"></div><details><summary>Choose by notation</summary><div id="answers19" class="opts19"></div></details><div class="opts19"><button id="retry19">Retry</button><button id="explain19">Open lesson</button><button id="next19">Next position</button></div></dialog><dialog class="modal5" id="lens16"><div class="top5"><h2>Compare positions</h2><button data-close5>Close</button></div><div id="contrast16"></div></dialog><dialog id="tree14" class="modal5"><div class="top5"><h2 id="title14">Study</h2><button data-close5>Close</button></div><p>Dotted links skip moves. Examples illustrate related ideas.</p><div id="studyBody14"></div></dialog>
 <dialog id="sync14" class="modal5"><div class="top5"><h2>Saves &amp; sync</h2><button data-close5>Close</button></div>
 <p id="summary14"></p>
 <div class="actions14"><button id="backup14">Export backup</button><button id="import14">Import &amp; merge</button><input id="file14" type="file" accept=".json,application/json" hidden><button id="recover14">Recover previous saves</button></div>
@@ -1938,6 +1956,15 @@ for(let [name,moves,marks,def,plan,risk,end,links,vs,setup,kind] of [["Rauzer fo
  }
  profiles16.set(name,{def,plan,risk,end,vs})
 }
+const data19=[["Opposition · White to move","Ke5 Pe4 ke7","Kd5 Kd7 e5 Ke7 e6 Ke8 Kd6 Kd8 e7+ Ke8 Ke6","e5 e7 d6 f6","Both kings face each other with one square between them. White must give up the opposition.","After Kd5, Black follows with …Kd7. Keep the kings opposite until White pushes. The last move in this line leaves Black without a move or a check.","Switch the turn. The same pawn becomes a winning asset when Black must step aside.","Opposition,Stalemate","P","T","1",["draw",0,0,[["e5d4","draw",0,0],["e5f4","draw",0,0],["e5d5","draw",0,0],["e5f5","draw",0,0]]]],["Opposition · Black to move","! Ke5 Pe4 ke7","Kd7 Kf6 Ke8 e5","e5 e7 f6","Only the side to move has changed. Black must concede an entry square.","After …Kd7, the white king steps diagonally to f6. The pawn stays behind its king until the king has made room for it.","A winning result for White appears as a loss for the player moving first here. Keep track of whose turn it is.","Opposition,Key squares","P","T","0",["loss",-4,-4,[["e7d7","win",3,3],["e7f7","win",3,3],["e7e8","win",3,3],["e7f8","win",3,3],["e7d8","win",3,3]]]],["A king on the sixth rank","Ke6 Pe5 ke8","Kd6 Kd8 e6 Ke8 e7 Kf7 Kd7","d6 e6 f6","A king on the sixth rank in front of a non-rook pawn can shield its promotion.","Move sideways to d6 or f6. White keeps the king a rank ahead and can meet a blockade on e8 by taking the other entry square.","Kd5 and Kf5 both surrender the win. Distance from the pawn matters less than which squares the king controls.","Key squares,King activity","P","T","6",["win",3,3,[["e6d6","loss",-2,-2],["e6f6","loss",-2,-2],["e6d5","draw",0,0],["e6f5","draw",0,0]]]],["The rook-pawn corner","Kh6 Ph7 kh8","Kg6","h7 h8 g8 g7","A rook pawn leaves its king no route around the outside of the board.","Kg6 protects h7 but seals g7. The pawn attacks g8. Black has no legal move and is not in check.","Forcing the defending king into this corner can secure the draw for the defender. Count the exits before moving.","Stalemate,Opposition","P","T","11",["draw",0,0,[["h6g6","draw",0,0],["h6g5","draw",0,0],["h6h5","draw",0,0]]]],["Entering the square","! Ka1 Pc4 kg7","Kf6 c5 Ke6 c6 Kd6 c7 Kxc7","c4 c8 g4 g8","The imaginary square stretches from the pawn to its promotion rank and as far across as that distance.","Black steps diagonally towards the pawn. Follow the line to see the king catch it on c7. Against other plans the king needs to control entry squares as well.","…Kg6 still lets Black catch an immediate sprint, but loses to more patient king play. The square tests a race, not every possible plan.","Rule of the square,King activity","P","T","5",["draw",0,0,[["g7f6","draw",0,0],["g7f7","draw",0,0],["g7f8","draw",0,0],["g7g6","win",13,13],["g7g8","win",13,13],["g7h6","win",1,1],["g7h7","win",1,1],["g7h8","win",1,1]]]],["The misleading sprint","Ka1 Pc4 kg7","Ka2","a1 a2 b2 c4","The pawn cannot outrun the defender on its own. White can still win by bringing the king up.","Ka2 and Kb2 both improve the king while holding the pawn back. In the laboratory, compare them with c5.","A pawn move resets the move counter but can also throw away a win. Here c5 draws.","Rule of the square,King activity","P","V","24",["win",13,13,[["a1a2","loss",-12,-12],["a1b2","loss",-12,-12],["c4c5","draw",0,0],["a1b1","draw",0,0]]]],["Stalemate on the seventh","Kf6 Pe6 kf8","e7+ Ke8 Ke6","e6 e7 e8","A pawn that reaches the seventh rank with check can force the defending king onto the promotion square.","After e7+ the king blocks on e8. White protects e7 with Ke6, but now Black is stalemated.","Try the neighbouring example with the white king already in front. The position of that king changes the result.","Stalemate,Key squares","P","T","2",["draw",0,0,[["e6e7","draw",0,0],["f6e5","draw",0,0],["f6f5","draw",0,0],["f6g5","draw",0,0],["f6g6","draw",0,0]]]],["Underpromotion to a rook","Kc6 Pc7 ka7","c8=R","c7 c8 a7 a6","The queen covers one square too many. Promoting to a rook leaves the defender a legal move.","The new rook controls the eighth rank and the king covers b6 and b7. The black king can still use a6. A rook and king can force mate.","After c8=Q the queen also takes away a6. Try both promotions to see the difference between stalemate and a win.","Underpromotion,Stalemate,Rook and king mate","E","T","3",["win",1,1,[["c7c8r","loss",-2,-2],["c6d7","loss",-2,-2],["c6d6","loss",-4,-4],["c7c8q","draw",0,0],["c7c8b","draw",0,0],["c7c8n","draw",0,0],["c6b5","draw",0,0],["c6c5","draw",0,0],["c6d5","draw",0,0]]]],["Queen against a rook pawn","Kb5 Qd5 kg1 ph2","Qg5+","h2 h1 g1","An advanced rook pawn can draw against a queen when the stronger king is too far away.","Qg5+ keeps checking, but the king can shelter in the corner. The white king needs time to approach before the queen can force a win.","Look carefully at the familiar corner trick. When the king sits on h1 and the pawn on h2, a white queen on f2 takes away g1 and g2. The h-pawn cannot move through its own king.","Stalemate,Promotion with check","Q","T","3",["draw",0,0,[["d5c6","draw",0,0],["d5a2","draw",0,0],["d5d2","draw",0,0],["d5b3","draw",0,0],["d5d3","draw",0,0],["d5f3","draw",0,0],["d5c4","draw",0,0],["d5d4","draw",0,0],["d5e4","draw",0,0],["d5c5","draw",0,0],["d5e5","draw",0,0],["d5f5","draw",0,0],["d5g5","draw",0,0],["d5h5","draw",0,0],["d5d1","draw",0,0],["d5d6","draw",0,0],["d5e6","draw",0,0],["d5b7","draw",0,0],["d5d7","draw",0,0],["d5f7","draw",0,0],["d5a8","draw",0,0],["d5d8","draw",0,0],["d5g8","draw",0,0],["b5a4","draw",0,0],["b5b4","draw",0,0],["b5c4","draw",0,0],["b5a5","draw",0,0],["b5c5","draw",0,0],["b5a6","draw",0,0],["b5b6","draw",0,0],["b5c6","draw",0,0],["d5h1","win",1,1],["d5g2","win",1,1]]]],["Rook behind the passer","Kg2 Ra1 Pa6 kg7","a7","a1 a6 a7 a8","A rook behind a passed pawn keeps protecting it as the pawn advances.","After a7 the rook guards the pawn along the entire file. The black king is far away and cannot stop a8=Q.","A rook on a8 would first need to leave the promotion square. Test that arrangement in the setup editor.","Passed pawn,Rook on the seventh","R","P","22",["win",1,1,[["a6a7","loss",-2,-2],["a1f1","loss",-2,-2],["a1b1","loss",-2,-2],["a1c1","loss",-2,-2],["a1d1","loss",-2,-2],["a1e1","loss",-2,-2],["a1a4","loss",-2,-2],["a1a5","loss",-2,-2],["g2h1","loss",-2,-2],["g2f2","loss",-2,-2],["g2h2","loss",-2,-2],["g2f3","loss",-2,-2],["g2g3","loss",-2,-2],["g2h3","loss",-2,-2],["a1g1","loss",-2,-2],["a1h1","loss",-2,-2],["a1a2","loss",-2,-2],["a1a3","loss",-2,-2],["g2f1","loss",-2,-2],["g2g1","loss",-2,-2]]]],["Two knights against a king","Kd5 Nd4 Nf5 ke8","Nc2","d4 f5 e8","Two knights can construct a mate but cannot force it against a lone king from this position.","Nc2 is one of many drawing moves. The defender can refuse the final step into a mating net.","The possibility of a cooperative mate means this differs from king and one knight against a lone king, where no mate is possible.","Stalemate,King activity","N","T","18",["draw",0,0,[["d4c2","draw",0,0],["d4e2","draw",0,0],["d4b3","draw",0,0],["d4f3","draw",0,0],["d4b5","draw",0,0],["d4c6","draw",0,0],["d4e6","draw",0,0],["f5e3","draw",0,0],["f5g3","draw",0,0],["f5h4","draw",0,0],["f5d6","draw",0,0],["f5h6","draw",0,0],["f5e7","draw",0,0],["f5g7","draw",0,0],["d5c4","draw",0,0],["d5e4","draw",0,0],["d5c5","draw",0,0],["d5e5","draw",0,0],["d5c6","draw",0,0],["d5d6","draw",0,0],["d5e6","draw",0,0]]]],["Wrong bishop and rook pawn","Kg6 Bc4 Ph6 kh8","h7","c4 h6 h8","The bishop cannot attack the pawn’s promotion square. Black has already reached the corner.","The bishop stays on light squares, while h8 is dark. After h7 Black cannot move. White has no way to force the king out.","Change the bishop’s colour and keep the kings and pawn fixed. The same advance can still be premature.","Colour complex,Stalemate","B","T","12",["draw",0,0,[["h6h7","draw",0,0],["c4a2","draw",0,0],["c4b3","draw",0,0],["c4d5","draw",0,0],["c4e6","draw",0,0],["c4f7","draw",0,0],["c4f1","draw",0,0],["c4e2","draw",0,0],["c4d3","draw",0,0],["c4b5","draw",0,0],["c4a6","draw",0,0],["c4g8","draw",0,0],["g6f5","draw",0,0],["g6g5","draw",0,0],["g6h5","draw",0,0],["g6f6","draw",0,0],["g6f7","draw",0,0]]]],["Right bishop and rook pawn","Kg6 Bd2 Ph6 kh8","Bb4","d2 h6 h8","A bishop of the right colour can help drive the king off the promotion square.","Bb4 keeps the h-pawn on h6. The king must leave h8 via g8. White can then advance with the bishop available to guard h8.","An immediate h7 stalemates even with the right bishop. The difference is the option to wait.","Colour complex,Stalemate","B","V","11",["win",3,3,[["d2b4","loss",-2,-2],["d2g5","loss",-2,-2],["d2c1","loss",-2,-2],["d2e1","loss",-2,-2],["d2c3","loss",-2,-2],["d2e3","loss",-2,-2],["d2f4","loss",-2,-2],["d2a5","loss",-2,-2],["g6f7","loss",-6,-6],["g6f6","loss",-6,-6],["g6g5","loss",-6,-6],["g6f5","loss",-8,-8],["g6h5","loss",-6,-6],["h6h7","draw",0,0]]]],["Bishop against knight","Kc4 Bf4 Pe5 kf7 nd7","e6+","f4 d7 e6","A bishop can support a passed pawn from a distance, while a knight can threaten a blockade or a fork.","The push e6+ attacks the king on f7 and the knight on d7 at once. Check whether the king can simply capture the pawn.","The fork does not win here. After …Kxe6 neither lone minor piece can force mate against accurate defence in this position.","Pawn fork,Blockade","BN","V","20",["draw",0,0,[["e5e6","draw",0,0],["f4c1","draw",0,0],["f4d2","draw",0,0],["f4h2","draw",0,0],["f4e3","draw",0,0],["f4g3","draw",0,0],["f4g5","draw",0,0],["f4h6","draw",0,0],["c4b3","draw",0,0],["c4c3","draw",0,0],["c4d3","draw",0,0],["c4b4","draw",0,0],["c4d4","draw",0,0],["c4b5","draw",0,0],["c4d5","draw",0,0]]]],["Rook against bishop","Kc4 Ra4 ke7 bf6","Ra1","a4 f6 e7","The exchange advantage means a rook against a minor piece. Extra material alone does not determine the result.","After Ra1 the rook can start checking from a distance. Black should preserve contact between king and bishop and avoid a skewer.","The starting position is drawn. A distant bishop can still fall to a checking move that also attacks it.","Skewer,King activity","X","V","13",["draw",0,0,[["a4a1","draw",0,0],["a4a2","draw",0,0],["a4a3","draw",0,0],["a4b4","draw",0,0],["a4a5","draw",0,0],["a4a6","draw",0,0],["a4a7","draw",0,0],["a4a8","draw",0,0],["c4b3","draw",0,0],["c4d3","draw",0,0],["c4b4","draw",0,0],["c4b5","draw",0,0],["c4c5","draw",0,0],["c4d5","draw",0,0]]]],["Opposite bishops · connected passers","Kd5 Bc4 Pe5 Pf4 ke7 be8","f5","e5 f4 e8","Opposite-coloured bishops cannot exchange each other. Connected passers can overwhelm a blockade.","The pawn on f5 supports e6. The c4 bishop covers e6 as well, so the white king has time to help the pawns advance.","The result depends on the pawn ranks and the defending king. Opposite-coloured bishops alone do not guarantee a draw.","Opposite-coloured bishops,Connected passed pawns","B","V","11",["win",1,1,[["f4f5","loss",-2,-2],["d5e4","loss",-4,-4],["c4d3","loss",-4,-4],["d5d4","loss",-4,-4],["c4f1","loss",-6,-6],["c4e2","loss",-6,-6],["c4a6","loss",-6,-6],["d5c5","loss",-6,-6],["e5e6","loss",-4,-4],["c4a2","draw",0,0],["c4b3","draw",0,0],["c4b5","draw",0,0]]]],["Mixed pieces · rook activity","Kf2 Rb1 Be3 kg6 re8 ph5","Bd4","b1 d4 h5","In mixed endings, rook activity and a dangerous passer can offset a material imbalance.","Bd4 keeps the bishop central and controls h8. The tablebase holds this position for Black despite White’s extra bishop.","Rb8 lets the e8 rook take it. Check the opponent’s forcing captures before trying to simplify.","Coordination,Passed pawn","M","V","14",["draw",0,0,[["e3c1","draw",0,0],["e3d2","draw",0,0],["e3d4","draw",0,0],["e3f4","draw",0,0],["e3c5","draw",0,0],["e3g5","draw",0,0],["e3b6","draw",0,0],["e3h6","draw",0,0],["e3a7","draw",0,0],["b1a1","draw",0,0],["b1c1","draw",0,0],["b1d1","draw",0,0],["b1e1","draw",0,0],["b1f1","draw",0,0],["b1g1","draw",0,0],["b1h1","draw",0,0],["b1b2","draw",0,0],["b1b3","draw",0,0],["b1b4","draw",0,0],["b1b5","draw",0,0],["b1b6","draw",0,0],["b1b7","draw",0,0],["f2e1","draw",0,0],["f2f1","draw",0,0],["f2g1","draw",0,0],["f2e2","draw",0,0],["f2g2","draw",0,0],["f2f3","draw",0,0],["f2g3","draw",0,0],["b1b8","win",1,1]]]],["Réti’s double threat","Kh8 Pc6 ka6 ph5","Kg7 h4 Kf6 Kb6 Ke5 Kxc6 Kf4","h8 g7 f6 e5 c6 h5","Richard Réti’s 1921 study combines two tasks in one diagonal king march.","Kg7 is the only drawing move. Kf6 and Ke5 bring the king towards both pawns. When Black captures on c6, Kf4 steps into the path of the h-pawn.","After …h3 instead of …Kb6, Ke7 supports White’s own promotion race. Racing immediately with c7 loses.","Rule of the square,Pawn race,King activity","P","S","4",["draw",0,0,[["h8g7","draw",0,0],["c6c7","win",3,3],["h8h7","win",1,1],["h8g8","win",1,1]]]],["A queen against a king","Kf6 Qg5 kh8","Qg7#","g5 g7 f6 h8","The queen checks beside the enemy king while its own king protects it.","Qg7 covers h7 and g8 and is protected by the king on f6. The black king cannot take the queen.","Qg6 instead seals the same corner without giving check. That is stalemate.","Queen and king mate,Stalemate","E","T","19",["win",1,1,[["g5g7","loss",-1,-1],["g5g1","loss",-2,-2],["g5g2","loss",-2,-2],["g5g3","loss",-2,-2],["g5g4","loss",-2,-2],["g5h6","loss",-2,-2],["f6g6","loss",-2,-2],["f6f7","loss",-2,-2],["g5c1","loss",-4,-4],["g5d2","loss",-4,-4],["g5e3","loss",-4,-4],["g5f4","loss",-4,-4],["g5h4","loss",-4,-4],["g5a5","loss",-4,-4],["g5b5","loss",-4,-4],["g5c5","loss",-4,-4],["g5d5","loss",-4,-4],["g5e5","loss",-4,-4],["g5f5","loss",-4,-4],["g5h5","loss",-4,-4],["f6e5","loss",-4,-4],["f6f5","loss",-4,-4],["f6e6","loss",-4,-4],["f6e7","loss",-4,-4],["g5g6","draw",0,0],["g5g8","draw",0,0]]]],["A rook against a king","Kf6 Ra1 kg8","Rh1","a1 h1 f6 g8","A rook cuts off a file while its king removes escape squares.","Rh1 keeps the black king off the h-file. Once the king steps to f8, the rook can deliver mate on h8.","A rook does not cover diagonals. Check that the attacking king controls the rank immediately in front of the defender.","Rook and king mate,Opposition","E","V","18",["win",3,3,[["a1h1","loss",-2,-2],["a1b1","loss",-4,-4],["a1c1","loss",-4,-4],["a1d1","loss",-4,-4],["a1e1","loss",-4,-4],["a1a2","loss",-4,-4],["a1a3","loss",-4,-4],["a1a4","loss",-4,-4],["a1a5","loss",-4,-4],["a1a6","loss",-4,-4],["a1a7","loss",-4,-4],["a1a8","loss",-4,-4],["f6g6","loss",-4,-4],["a1f1","loss",-6,-6],["a1g1","loss",-6,-6],["f6e7","loss",-8,-8],["f6g5","loss",-10,-10],["f6e6","loss",-10,-10],["f6f5","loss",-12,-12],["f6e5","loss",-16,-16]]]],["A knight against a rook pawn","! Kd4 Ne4 kg2 ph3","h2","h3 h2 e4 g3","A knight can struggle to catch an edge pawn because some of its usual approach squares lie off the board.","Only …h2 wins. The black king covers g3 and h1. Compare the time White gains if Black moves the king first.","Do not spend a tempo escorting a pawn that is already protected. The knight may find a checking route.","Pawn race,Underpromotion","N","V","13",["win",1,1,[["h3h2","loss",-2,-2],["g2f1","draw",0,0],["g2g1","draw",0,0],["g2h1","draw",0,0],["g2h2","draw",0,0],["g2f3","draw",0,0]]]],["Trebuchet · mutual zugzwang","Kf5 Pe4 kd4 pe5","Kf6 Kxe4","d4 e4 e5 f5","Both kings attack the other pawn while defending their own. Whoever moves first must relinquish a task.","After Kf6, …Kxe4 removes the unguarded pawn. The white king can no longer prevent the remaining pawn from advancing with king support.","Count pawn moves as well as king moves. Here the locked pair gives neither side a spare tempo.","Zugzwang,Opposition","P","T","0",["loss",-2,-2,[["f5g4","win",1,1],["f5f6","win",1,1],["f5g5","win",1,1],["f5g6","win",1,1],["f5e6","win",1,1]]]],["Shelter on the fourth rank","Kc8 Pc7 Rf1 ka7 rd2","Rf4","c8 c7 f4 d2","A rook on the fourth rank can become a shield against checks while the king clears the promotion square.","Rf4 keeps a theoretical win and prepares to interpose the rook. Ra1+ is a quicker route to progress here. Compare their distances in the laboratory.","This position illustrates the bridge idea associated with Lucena. The precise king and rook placements allow more than one winning method.","Passed pawn,Interposition","R","V","23",["win",5,5,[["f1a1","loss",-4,-4],["f1c1","loss",-6,-6],["f1b1","loss",-8,-8],["f1e1","loss",-8,-8],["f1g1","loss",-8,-8],["f1h1","loss",-8,-8],["f1f3","loss",-8,-8],["f1f4","loss",-10,-10],["f1f5","loss",-12,-12],["f1f8","loss",-12,-12],["f1f6","loss",-14,-14],["f1f7","loss",-14,-14],["f1d1","draw",0,0],["f1f2","win",1,1]]]],["Philidor defence · starter","! Ke5 Pe4 Ra1 ke8 rh6","Rb6","e5 e4 b6 e8","In the Philidor defence the weaker side holds the promotion square and denies the attacking king the sixth rank.","Black plays …Rb6 and waits along that rank. Once the pawn reaches e6 the king loses its shelter from rear checks. Then the rook can switch behind it.","…Rh7 abandons the barrier too soon and loses here. The timing of the switch matters.","Blockade,King activity","R","T","22",["draw",0,0,[["h6h2","draw",0,0],["h6h3","draw",0,0],["h6h4","draw",0,0],["h6h5","draw",0,0],["h6b6","draw",0,0],["h6c6","draw",0,0],["h6g6","draw",0,0],["e8d7","draw",0,0],["e8e7","draw",0,0],["e8f7","draw",0,0],["e8d8","draw",0,0],["e8f8","draw",0,0],["h6h7","win",5,5],["h6h8","win",3,3],["h6a6","win",1,1],["h6h1","win",1,1],["h6d6","win",1,1],["h6f6","win",1,1],["h6e6","win",1,1]]]],["Outside the square","Ka1 Pc4 kh7","c5","c4 c8 g4 g8 h7","One file farther from the pawn, the black king can no longer catch it even if it runs immediately.","White plays c5. After …Kg7 the pawn reaches c6 with only two steps left, while the king remains four files away from c8.","Move the defending king back to g7 in the starting position. Now the same immediate push only draws.","Rule of the square,Pawn race","P","V","5",["win",1,1,[["c4c5","loss",-2,-2],["a1a2","loss",-10,-10],["a1b2","loss",-10,-10],["a1b1","loss",-14,-14]]]]]
+const material19={E:'Elementary mates',P:'King and pawn',N:'Knight endings',B:'Bishop endings',BN:'Bishop vs knight',R:'Rook endings',Q:'Queen endings',X:'Exchange advantage',M:'Mixed pieces'}
+const status19={T:'Named theory',V:'Derived variation',P:'Recognised pattern',S:'Composed study'}
+const meta19=new Map()
+for(let [i,[name,setup,moves,marks,def,plan,risk,links,mat,tag,peer,probe]] of data19.entries()){
+ let alias=({7:'Rook promotion',11:'Wrong rook pawn · fortress',17:'Réti study · Richard Réti 1921',21:'Trébuchet · reciprocal zugzwang',22:'Lucena bridge technique',23:'Third-rank defence · Philidor'})[i]||''
+ lessonRows.push([5,name,setup,moves,plan,risk,links+','+data19[+peer][0],'',marks,def,alias,material19[mat],[]])
+ meta19.set(name,{i,probe,status:status19[tag],mat,peer:data19[+peer][0]})
+}
 const lessons=lessonRows.map(([area,name,setup,moves,plan,defence,links,openingName,marks,def,syn,family,extra],i)=>{
  let custom=setup!=='.',p=root,frames=[],line=[],at=root
  if(custom){
@@ -2118,7 +2145,7 @@ function linkBar(n){
  related=related.flatMap(variants8)
  return '<details class="ties" '+(related.length<7?'open':'')+'><summary>Lessons through this position · '+related.length+'</summary>'+related.map(l=>'<button class="next" data-lesson="'+l.i+'" data-view8="'+l.area+'">'+esc(l.name)+'<small>'+sections[l.area]+'</small></button>').join('')+'</details>'
 }
-function family26(l){return l.family||sections[l.area]}
+function family26(l){if(meta19.has(l.name)&&browse===22)return meta19.get(l.name).status;return l.family||sections[l.area]}
 function fav26(l){if(l.import11)return false;return bookmarks.has(lessons[l.i]?.name||l.name)}
 function closeShelf(){
  queueMicrotask(sync14)
@@ -2127,7 +2154,7 @@ function closeShelf(){
  for(let b of document.querySelectorAll('[data-area]'))b.setAttribute('aria-pressed',String(+b.dataset.area===mode&&!discovery))
 }
 function openShelf(area,restore=false){
- if(area>=16)phase14=1;else if(area===10||area===11)phase14=area-9
+ if(area>=19)phase14=2;else if(area>=16)phase14=1;else if(area===10||area===11)phase14=area-9
  else if(area>=12)phase14=2
  else if([2,3,4,5].includes(area)&&phase14!==2)phase14=1
  queueMicrotask(sync14)
@@ -2153,7 +2180,7 @@ function paintShelf(){
  if(!groups.includes(scope26))scope26=''
  $('shelfHeading').textContent=sections[browse]
  $('shelfFilters').innerHTML=(browse===9?'<button data-import11>＋ Import PGN</button>':browse===8||browse>=10?'':browse!==6?'<button data-new5>＋ New</button>':'')+['',...groups].map((group,i)=>'<button data-family="'+esc(group)+'" aria-pressed="'+(scope26===group)+'">'+esc(group||'All')+' · '+matches.filter(l=>!i||family26(l)===group).length+'</button>').join('')
- let html=browse===6||!custom10?'':personalShelf5(terms)
+ let html=browse===6||!custom10?'':personalShelf5(terms);if(browse===11&&!terms.some(Boolean)&&!scope26)html=top19()+html
  if(browse===6&&saved.length&&!scope26){
  let fav=saved.map((v,i)=>({v,i})).filter(({v})=>terms.every(t=>clean(v.name+' '+v.text).includes(t)))
  if(fav.length)html='<h3>Saved boards and lines</h3><div class="tileGrid">'+fav.map(({v,i})=>favTile5(v,i)).join('')+'</div>'
@@ -2167,7 +2194,7 @@ function paintShelf(){
  if(scope26&&scope26!==group)continue
  let rows=matches.filter(l=>group==='All traps'||family26(l)===group).sort((a,b)=>Number(clean(b.name).includes(clean(filter26.value)))-Number(clean(a.name).includes(clean(filter26.value)))||a.name.localeCompare(b.name))
  if(!rows.length)continue
- html+='<h3>'+esc(group)+' <span>'+rows.length+'</span></h3>'+(browse===1?'<p class="help7">'+systemHelp7[groups.indexOf(group)]+'</p>':'')+'<div class="tileGrid">'+rows.map(l=>'<button class="atlasTile '+(fav26(l)?'starred5':'')+'" data-card="'+l.i+'"><small>'+esc(l.area===8?l.family:l.area===9?l.kind26:l.custom?'Illustration':'Opening line')+' '+(fav26(l)?'★':'')+'</small>'+diagram(l.frames[l.keyFrame],l.marks)+'<b>'+esc(l.name)+'</b><p>'+esc(l.def)+'</p></button>').join('')+'</div>'
+ html+='<h3>'+esc(group)+' <span>'+rows.length+'</span></h3>'+(browse===1?'<p class="help7">'+systemHelp7[groups.indexOf(group)]+'</p>':'')+'<div class="tileGrid">'+rows.map(l=>'<button class="atlasTile '+(fav26(l)?'starred5':'')+'" data-card="'+l.i+'"><small>'+esc(badge19(l))+' '+(fav26(l)?'★':'')+'</small>'+diagram(l.frames[l.keyFrame],l.marks)+'<b>'+esc(l.name)+'</b><p>'+esc(l.def)+'</p></button>').join('')+'</div>'
  }
  grid26.innerHTML=html||'<p class="none26">'+(browse===6&&!filter26.value?'Save a board, line or lesson to find it here.':'No matches. Try a shorter word or another group.')+'</p>'
 }
@@ -2188,6 +2215,7 @@ grid26.onpointerdown=e=>{if(e.button===1){e.preventDefault();grid26.setPointerCa
 grid26.onpointermove=e=>{if(pan26)grid26.scrollTop=pan26[1]+pan26[0]-e.clientY}
 grid26.onlostpointercapture=grid26.onpointerup=()=>pan26=null
 function topicSources(l){
+ if(meta19.has(l.name))return '<a href="https://lichess.org/analysis/standard/'+fen3(l.frames[0]).replaceAll(' ','_')+'" target="_blank" rel="noopener noreferrer">Check position on Lichess ↗</a> <a href="https://handbook.fide.com/chapter/E012023" target="_blank" rel="noopener noreferrer">FIDE Laws of Chess ↗</a>'+(l.name==='Réti’s double threat'?'<a href="https://chesscafe.com/mueller/mueller118.pdf" target="_blank" rel="noopener noreferrer">Réti study · K. Müller ↗</a>':'')
  let refs=[],w='https://en.wikipedia.org/wiki/'
  if(l.area===1)refs.push(['Lichess opening names','https://github.com/lichess-org/chess-openings'],['Opening explorer','https://lichess.org/opening'])
  if(l.area===4)refs.push(['Pawn structures',w+'Pawn_structure']);if(formations16.has(l.name))refs.push(['Tacoma Chess Club · formations','https://tacomachess.org/pawn-formations/'],['Exeter Chess Club · pawn plans','https://exeterchessclub.org.uk/content/pawn-formations'])
@@ -2201,7 +2229,7 @@ function topicSources(l){
  return refs.map(([name,url])=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(name)+' ↗</a>').join(' · ')
 }
 function lessonTitle26(l,n){
- if(n.initial)return 'Setup'
+ if(n.initial)return meta19.has(l.name)?side3(!n.white)+' to play':'Setup'
  if(l.area===8)return l.frames.indexOf(n)===l.keyFrame?'The mistake':l.frames.indexOf(n)>l.keyFrame?'The continuation':n.label11||'The setup';if(l.area===9)return n.label11||n.status11;let step=l.frames.indexOf(n),ref=l.history.find(t=>t.node.level===step+1)
  return ref?.label||n.desc
 }
@@ -2215,20 +2243,20 @@ function guidePanel(){
  if(lesson?.own5){ownPanel5();return}
  pathways()
  let l=lesson,n=l.frames[stepNo],main=l.original||l,m=n.initial?'Setup':(n.white?'White':'Black')+' · '+n.notation
- $('paneTitle').textContent=sections[main.area]+' · '+family26(main)
+ $('paneTitle').textContent=(meta19.has(main.name)?'Endgame':sections[main.area])+' · '+family26(main)
  let related=main.links.map(s=>lessons.find(t=>t.name===s)).filter(Boolean)
  let line=l.frames.map((t,i)=>'<button data-step="'+i+'" class="'+(i===stepNo?'current':'')+'">'+esc(t.initial?'Setup':(t.turn11||(t.white?Math.ceil(t.level/2)+'. ':''))+t.notation)+'</button>').join('')
- let ret='<div class="actions"><button data-browse26="1">‹ Browse '+sections[back16||main.area]+'</button><button data-like26="1" aria-pressed="'+fav26(main)+'">'+(fav26(main)?'★ Saved':'☆ Save')+'</button></div>'
+ let ret='<div class="actions"><button data-browse26="1">‹ Browse '+sections[back16||(meta19.has(main.name)?11:main.area)]+'</button><button data-like26="1" aria-pressed="'+fav26(main)+'">'+(fav26(main)?'★ Saved':'☆ Save')+'</button></div>'
  if(main.import11)ret='<button data-browse26="1">‹ Browse Games</button>';let example='<div class="egs">'+[main,...main.examples].map((a,i)=>'<button data-eg="'+i+'" aria-pressed="'+(a===l)+'">'+esc(a.exampleTitle||'Original')+'</button>').join('')+'</div>'
  let trail=l.history.map(({node,label,at11})=>'<button class="next" data-opening="'+node.id+'"><b>'+esc((node.white?Math.ceil(node.level/2)+'. ':Math.ceil(node.level/2)+'…')+notation(node))+'</b>'+esc((at11!=null&&l.frames[at11]?.trans11?'↗ ':'')+label)+'</button>').join('')
- let badges='<small>'+esc(main.area===1||main.area===8?main.family:main.kind26)+' · '+esc(l.area===8?'Opening trap':l.area===9?'Game replay':l.custom?'Illustrative setup':'Example from move one')+'</small>'
+ let badges='<small>'+esc(main.area===1||main.area===8?main.family:main.kind26)+' · '+esc(meta19.has(l.name)?side3(!l.frames[0].white)+' to play':l.area===8?'Opening trap':l.area===9?'Game replay':l.custom?'Illustrative setup':'Example from move one')+'</small>'
  let current=l.history.find(t=>(t.at11??(t.node.level-1))===stepNo)
  let tools26='<div class="ctrl26"><button data-mark26="1" aria-pressed="'+marks26+'">'+(marks26?'Hide':'Show')+' highlights</button>'+(current||n.ref11?'<button data-opening="'+(current?.node||n.ref11).id+'">Open position ↗</button>':'')+'</div>'
  let html='<h2>'+esc(main.name)+'</h2>'+aliasesHtml4([main.alias].filter(Boolean))+badges+lenses8(main)+ret+'<button data-sandbox>Try this board in sandbox ↗</button><button data-pick5>☆ Save or customise</button><p class="definition26">'+esc(main.def)+'</p>'+(main.area===9?stats11(l,n):main.area===8?'<div class="actions"><button data-step="'+(l.keyFrame-1)+'">Before the mistake</button><button data-step="'+(l.keyFrame+1)+'">Show reply</button></div>':'')+(main.examples.length?example:'')+'<div class="caption26">'+esc(m)+' · '+esc(lessonTitle26(l,n))+'</div>'+diagram(n,marks26&&stepNo===l.keyFrame?l.marks:[])+tools26+'<div class="steps">'+line+'</div>'
- html+=profile16(main)
+ html+=guide19(main,n)+profile16(main)
  if(!formations16.has(main.name)||l!==main&&l.original)html+=(stepNo!==l.keyFrame?'<button data-step="'+l.keyFrame+'" class="next">Show key position</button>':'')+'<h3>'+(l.area===8?'How the trap works':l.area===9?'Game notes':l.area===5&&shared8[l.name]?esc(l.kind26):'In this example')+'</h3><p>'+esc(l.plan)+'</p>'+(l.defence?'<h3>'+(l.area===8?'How to avoid it':'What to watch for')+'</h3><p>'+esc(l.defence)+'</p>':'')
  if(trail)html+='<h3>Openings along this line</h3>'+trail
- else if(l.custom)html+='<p class="fine">This diagram starts from a constructed position. It has no recorded opening sequence.</p>'
+ else if(l.custom&&!meta19.has(l.name))html+='<p class="fine">This diagram starts from a constructed position. It has no recorded opening sequence.</p>'
  if(formations16.has(main.name)&&stepNo!==l.keyFrame)html+='<button data-step="'+l.keyFrame+'" class="next">Show key position</button>'
  if(related.length)html+='<h3>Related concepts</h3>'+related8(related)
  if(main.source11)html+='<a href="'+esc(main.source11)+'" target="_blank" rel="noopener noreferrer">Game source ↗</a>';else if(main.area<8)html+='<h3>Further reading</h3><div class="read26">'+topicSources(main)+'</div>'+story4(stories4.get(clean(main.name)))
@@ -2290,7 +2318,7 @@ function goOpening(n){
 
 function showLesson(l){
  if(browse)back16=browse;else if(!previousView)back16=0
- if(back16>=16||back16===10)phase14=1;else if(back16>=11&&back16<=15)phase14=2;else if(l.area!==7&&l.area!==9)phase14=groups14.flat().includes(l.name)?2:[1,8].includes(l.area)&&phase14!==1?0:1
+ if(back16>=19||meta19.has(l.name))phase14=2;else if(back16>=16||back16===10)phase14=1;else if(back16>=11&&back16<=15)phase14=2;else if(l.area!==7&&l.area!==9)phase14=groups14.flat().includes(l.name)?2:[1,8].includes(l.area)&&phase14!==1?0:1
  queueMicrotask(sync14)
  closeShelf();pathways();
  if(l.i!==undefined&&shared8[lessons[l.i]?.name])l=view8(lessons[l.i],l.area)
@@ -2670,7 +2698,7 @@ $('items').addEventListener('click',e=>{
  let d=button.dataset
  if(d.lens8&&lesson){lesson=view8(lesson,+d.lens8);mode=lesson.area;switchUI(true);$('items').dataset.reading='';guidePanel();paint();return}
  if(d.mark26){marks26=!marks26;guidePanel();paint();return}
- if(d.browse26){openShelf(back16||lesson.area,true);return}
+ if(d.browse26){openShelf(back16||(meta19.has(lesson.name)?11:lesson.area),true);return}
  if(d.like26){lessonStar(lesson.original||lesson);return}
  if(d.eg!==undefined){let m=lesson.original||lesson;showLesson([m,...m.examples][+d.eg]);return}
  if(d.lesson!==undefined)showLesson(view8(lessons[+d.lesson],+d.view8))
@@ -2791,6 +2819,7 @@ function openLab(n){
  lab.scrollTop=0;draw3()
 }
 function exit3(){
+ if(window.ready14){ticket19++;request19?.abort()}
  queueMicrotask(sync14)
  if(!labActive)return
  labActive=false;lab.hidden=true;document.body.classList.remove('labOn');$('playTab').setAttribute('aria-pressed','false')
@@ -3026,7 +3055,7 @@ function draw3(){
  $('sFen').value=fen3(n);shelf3()
  for(let id of ['sStart','sUndo'])$(id).disabled=editing||!pos3.p
  for(let id of ['sEnd','sRedo'])$(id).disabled=editing||!pos3.preferred
- refresh5();renderBoard3()
+ refresh5();renderBoard3();if(!editing)lab19(n)
  if(editing){
  $('sTray').innerHTML=[...'KQRBNPkqrbnp'].map(m=>'<button data-piece="'+m+'" aria-label="'+piece3(m)+'" title="'+piece3(m)+'" aria-pressed="'+(tool3===m)+'">'+icon3(m)+'</button>').join('')
  pressed3('sPick',tool3==='move');pressed3('sErase',tool3==='erase')
@@ -4560,9 +4589,9 @@ const groups14=[
 ]
 sections.push('Middlegame','Endgame','King technique','Pawn structures','Pawn battles','Piece endings')
 function pool14(i){
- if(i>=16)return lessons.filter(themes16[i-16][1])
- let g=i===11?groups14.flat():groups14[i-12]
- return lessons.filter(l=>i===10?[1,2,3,4,5].includes(l.area)&&!groups14[0].includes(l.name):g.includes(l.name))
+ if(i>=19)return libraryPool19(i);if(i>=16)return lessons.filter(themes16[i-16][1])
+ if(i===11)return [...library19,...lessons.filter(l=>groups14.flat().includes(l.name))];let g=i===11?groups14.flat():groups14[i-12]
+ return lessons.filter(l=>meta19.has(l.name)?i===11:i===10?[1,2,3,4,5].includes(l.area)&&!groups14[0].includes(l.name):g.includes(l.name))
 }
 const nav14=$('tabs'),sub14=document.createElement('div')
 sub14.id='sub14'
@@ -4912,6 +4941,260 @@ $('contrast16').addEventListener('click',e=>{let b=e.target.closest('[data-alt16
 
 function pawnsKey16(b){return Object.keys(b).filter(k=>b[k].toUpperCase()==='P').sort().map(k=>b[k]+k).join(' ')}
 const signatures16=lessons.filter(l=>formations16.has(l.name)).map(l=>[pawnsKey16(l.frames[l.keyFrame].board),l])
+// Retrograde analysis. Orient the pawn upwards, mirror files e-h, solve higher ranks first.
+let kpk19
+function generate19(){
+ const wins=new Uint8Array(24*8192),sq=[...Array(64).keys()]
+ const near=(a,b)=>Math.max(Math.abs((a&7)-(b&7)),Math.abs((a>>3)-(b>>3)))<=1
+ const adj=sq.map(a=>sq.filter(b=>a!==b&&near(a,b)))
+ const covers=(p,b)=>(b>>3)===(p>>3)+1&&Math.abs((p&7)-(b&7))===1
+ for(let j=23;j>=0;j--){
+ let p=8+(j>>2)*8+(j&3),base=j*8192,q=p+8
+ let change=true
+ while(change){
+ change=false
+ for(let a=0;a<64;a++)for(let d=0;d<64;d++){
+ if(a===p||d===p||near(a,d))continue
+ let i=base+a*64+d
+ if(!wins[i]&&!covers(p,d)){
+ let force=false
+ if(q!==a&&q!==d){
+ if(q>=56)force=!near(q,d)||near(q,a)
+ else force=!!wins[i+4*8192+4096]||(p<16&&q+8!==a&&q+8!==d&&!!wins[i+8*8192+4096])
+ }
+ if(!force)for(let t of adj[a])if(t!==p&&!near(t,d)&&wins[base+4096+64*t+d]){force=true;break}
+ if(force){wins[i]=1;change=true}
+ }
+ if(!wins[i+4096]){
+ let any=covers(p,d),safe=false
+ for(let t of adj[d]){
+ if(near(t,a)||covers(p,t))continue
+ any=true
+ if(t===p||!wins[base+64*a+t]){safe=true;break}
+ }
+ if(any&&!safe){wins[i+4096]=1;change=true}
+ }
+ }
+ }
+ }
+ return wins
+}
+function local19(n){
+ let squares=Object.keys(n.board)
+ if(squares.length!==3)return
+ let k=squares.find(t=>n.board[t].toLowerCase()==='p')
+ if(!k)return
+ let w=n.board[k]==='P',flip=(w?0:56)^(files.indexOf(k[0])>3?7:0)
+ let id=t=>(files.indexOf(t[0])+8*(+t[1]-1))^flip
+ let p=id(k),a=id(squares.find(t=>n.board[t]===(w?'K':'k'))),d=id(squares.find(t=>n.board[t]===(w?'k':'K')))
+ if(!kpk19)kpk19=generate19()
+ return kpk19[(((p>>3)-1)*4+(p&7))*8192+(n.white===w?4096:0)+64*a+d]?(n.white===w?'loss':'win'):'draw'
+}
+sections.push('Theoretical positions','Material types','Techniques','Studies','Laboratory')
+let library19=lessons.filter(l=>meta19.has(l.name))
+const stored19=new Map(),live19=new Map()
+const position19=n=>fen3(n).split(' ').slice(0,4).join(' ')
+for(let l of library19){
+ let data=meta19.get(l.name)
+ l.keyFrame=0;l.kind26=data.status
+ stored19.set(position19(l.frames[0]),data.probe)
+}
+for(let [key,value] of [["8/4k3/8/3K4/4P3/8/8/8 b - -",["draw",0,0,[["e7d7","draw",0,0],["e7f6","win",3,3],["e7f8","win",3,3],["e7f7","win",3,3],["e7e8","win",3,3],["e7d8","win",3,3]]]],["8/3k4/8/3K4/4P3/8/8/8 w - -",["draw",0,0,[["e4e5","draw",0,0],["d5c4","draw",0,0],["d5d4","draw",0,0],["d5c5","draw",0,0],["d5e5","draw",0,0]]]],["8/3k4/8/3KP3/8/8/8/8 b - -",["draw",0,0,[["d7e7","draw",0,0],["d7d8","win",5,5],["d7c7","win",1,1],["d7e8","win",3,3],["d7c8","win",1,1]]]],["8/4k3/8/3KP3/8/8/8/8 w - -",["draw",0,0,[["e5e6","draw",0,0],["d5c4","draw",0,0],["d5d4","draw",0,0],["d5e4","draw",0,0],["d5c5","draw",0,0],["d5c6","draw",0,0]]]],["8/4k3/4P3/3K4/8/8/8/8 b - -",["draw",0,0,[["e7e8","draw",0,0],["e7f6","win",3,3],["e7d8","win",3,3],["e7f8","win",3,3]]]],["4k3/8/4P3/3K4/8/8/8/8 w - -",["draw",0,0,[["e6e7","draw",0,0],["d5c4","draw",0,0],["d5d4","draw",0,0],["d5e4","draw",0,0],["d5c5","draw",0,0],["d5e5","draw",0,0],["d5c6","draw",0,0],["d5d6","draw",0,0]]]],["4k3/8/3KP3/8/8/8/8/8 b - -",["draw",0,0,[["e8d8","draw",0,0],["e8f8","win",3,3]]]],["3k4/8/3KP3/8/8/8/8/8 w - -",["draw",0,0,[["e6e7","draw",0,0],["d6c5","draw",0,0],["d6d5","draw",0,0],["d6e5","draw",0,0],["d6c6","draw",0,0]]]],["3k4/4P3/3K4/8/8/8/8/8 b - -",["draw",0,0,[["d8e8","draw",0,0],["d8c8","win",1,1]]]],["4k3/4P3/3K4/8/8/8/8/8 w - -",["draw",0,0,[["d6e6","draw",0,0],["d6c5","draw",0,0],["d6d5","draw",0,0],["d6e5","draw",0,0],["d6c6","draw",0,0],["d6c7","draw",0,0]]]],["8/3k4/8/4K3/4P3/8/8/8 w - -",["win",3,3,[["e5f6","loss",-2,-2],["e5d5","loss",-6,-6],["e5f5","loss",-6,-6],["e5d4","draw",0,0],["e5f4","draw",0,0]]]],["8/3k4/5K2/8/4P3/8/8/8 b - -",["loss",-2,-2,[["d7d8","win",1,1],["d7c6","win",1,1],["d7d6","win",1,1],["d7c7","win",1,1],["d7c8","win",1,1],["d7e8","win",1,1]]]],["4k3/8/5K2/8/4P3/8/8/8 w - -",["win",1,1,[["e4e5","loss",-2,-2],["f6e6","loss",-2,-2],["f6e5","draw",0,0],["f6f5","draw",0,0],["f6g5","draw",0,0],["f6g6","draw",0,0],["f6g7","draw",0,0]]]],["4k3/8/3K4/4P3/8/8/8/8 b - -",["loss",-2,-2,[["e8f7","win",1,1],["e8d8","win",1,1],["e8f8","win",1,1]]]],["3k4/8/3K4/4P3/8/8/8/8 w - -",["win",1,1,[["e5e6","loss",-2,-2],["d6e6","loss",-4,-4],["d6c5","draw",0,0],["d6d5","draw",0,0],["d6c6","draw",0,0]]]],["3k4/8/3KP3/8/8/8/8/8 b - -",["loss",-2,-2,[["d8e8","win",1,1],["d8c8","win",1,1]]]],["4k3/8/3KP3/8/8/8/8/8 w - -",["win",1,1,[["e6e7","loss",-4,-4],["d6c5","draw",0,0],["d6d5","draw",0,0],["d6e5","draw",0,0],["d6c6","draw",0,0],["d6c7","draw",0,0]]]],["4k3/4P3/3K4/8/8/8/8/8 b - -",["loss",-4,-4,[["e8f7","win",3,3]]]],["8/4Pk2/3K4/8/8/8/8/8 w - -",["win",3,3,[["d6d7","loss",-2,-2],["e7e8b","draw",0,0],["e7e8n","draw",0,0],["e7e8q","draw",0,0],["e7e8r","draw",0,0],["d6c5","draw",0,0],["d6d5","draw",0,0],["d6e5","draw",0,0],["d6c6","draw",0,0],["d6c7","draw",0,0]]]],["8/8/5k2/8/2P5/8/8/K7 w - -",["draw",0,0,[["c4c5","draw",0,0],["a1b1","draw",0,0],["a1a2","draw",0,0],["a1b2","draw",0,0]]]],["8/8/5k2/2P5/8/8/8/K7 b - -",["draw",0,0,[["f6e5","draw",0,0],["f6f5","draw",0,0],["f6e6","draw",0,0],["f6e7","draw",0,0],["f6f7","draw",0,0],["f6g5","win",1,1],["f6g6","win",1,1],["f6g7","win",1,1]]]],["8/8/4k3/2P5/8/8/8/K7 w - -",["draw",0,0,[["c5c6","draw",0,0],["a1b1","draw",0,0],["a1a2","draw",0,0],["a1b2","draw",0,0]]]],["8/8/2P1k3/8/8/8/8/K7 b - -",["draw",0,0,[["e6d6","draw",0,0],["e6e7","draw",0,0],["e6d5","win",1,1],["e6e5","win",1,1],["e6f5","win",1,1],["e6f6","win",1,1],["e6f7","win",1,1]]]],["8/8/2Pk4/8/8/8/8/K7 w - -",["draw",0,0,[["c6c7","draw",0,0],["a1b1","draw",0,0],["a1a2","draw",0,0],["a1b2","draw",0,0]]]],["8/2P5/3k4/8/8/8/8/K7 b - -",["draw",0,0,[["d6c7","draw",0,0],["d6d7","draw",0,0],["d6c5","win",1,1],["d6d5","win",1,1],["d6e5","win",1,1],["d6c6","win",1,1],["d6e6","win",1,1],["d6e7","win",1,1]]]],["5k2/4P3/5K2/8/8/8/8/8 b - -",["draw",0,0,[["f8e8","draw",0,0],["f8g8","win",1,1]]]],["4k3/4P3/5K2/8/8/8/8/8 w - -",["draw",0,0,[["f6e6","draw",0,0],["f6e5","draw",0,0],["f6f5","draw",0,0],["f6g5","draw",0,0],["f6g6","draw",0,0],["f6g7","draw",0,0]]]],["8/6K1/k1P5/7p/8/8/8/8 b - -",["draw",0,0,[["h5h4","draw",0,0],["a6b6","draw",0,0],["a6a7","draw",0,0],["a6b5","win",1,1],["a6a5","win",1,1]]]],["8/6K1/k1P5/8/7p/8/8/8 w - -",["draw",0,0,[["g7f6","draw",0,0],["c6c7","win",3,3],["g7f7","win",3,3],["g7f8","win",3,3],["g7g6","win",1,1],["g7h6","win",1,1],["g7h7","win",1,1],["g7g8","win",1,1],["g7h8","win",1,1]]]],["8/8/k1P2K2/8/7p/8/8/8 b - -",["draw",0,0,[["h4h3","draw",0,0],["a6b6","draw",0,0],["a6a7","draw",0,0],["a6a5","win",1,1],["a6b5","win",1,1]]]],["8/8/1kP2K2/8/7p/8/8/8 w - -",["draw",0,0,[["f6e5","draw",0,0],["f6f5","win",1,1],["f6g5","win",1,1],["f6e6","win",1,1],["f6g6","win",1,1],["f6e7","win",1,1],["f6f7","win",1,1],["f6g7","win",1,1],["c6c7","win",1,1]]]],["8/8/1kP5/4K3/7p/8/8/8 b - -",["draw",0,0,[["b6c6","draw",0,0],["h4h3","draw",0,0],["b6a7","draw",0,0],["b6c7","draw",0,0],["b6a6","win",3,3],["b6b5","win",1,1],["b6a5","win",1,1],["b6c5","win",1,1]]]],["8/8/2k5/4K3/7p/8/8/8 w - -",["draw",0,0,[["e5e4","draw",0,0],["e5f4","draw",0,0],["e5d4","win",1,1],["e5f5","win",1,1],["e5e6","win",1,1],["e5f6","win",1,1]]]],["8/8/5K2/4p3/3kP3/8/8/8 b - -",["win",1,1,[["d4e4","loss",-4,-4],["d4c5","win",1,1],["d4d3","win",1,1],["d4c4","win",1,1],["d4c3","win",1,1],["d4e3","win",1,1]]]],["4k3/8/5K2/4P3/8/8/8/8 b - -",["loss",-2,-2,[["e8d7","win",1,1],["e8d8","win",1,1],["e8f8","win",1,1]]]],["8/3KPk2/8/8/8/8/8/8 b - -",["loss",-2,-2,[["f7f6","win",1,1],["f7g6","win",1,1],["f7g7","win",1,1],["f7g8","win",1,1]]]],["8/2k5/8/8/8/8/8/K7 w - -",["draw",0,0,[["a1b1","draw",0,0],["a1a2","draw",0,0],["a1b2","draw",0,0]]]],["8/6k1/8/8/2P5/8/K7/8 b - -",["loss",-12,-12,[["g7f6","win",11,11],["g7f7","win",11,11],["g7f8","win",11,11],["g7g6","win",9,9],["g7g8","win",9,9],["g7h6","win",1,1],["g7h7","win",1,1],["g7h8","win",1,1]]]],["2R5/k7/2K5/8/8/8/8/8 b - -",["loss",-2,-2,[["a7a6","win",1,1]]]],["8/8/8/1K4Q1/8/8/7p/6k1 b - -",["draw",0,0,[["g1f1","draw",0,0],["g1h1","draw",0,0],["g1f2","draw",0,0]]]],["8/P5k1/8/8/8/8/6K1/R7 b - -",["loss",-2,-2,[["g7f6","win",1,1],["g7g6","win",1,1],["g7h6","win",1,1],["g7f7","win",1,1],["g7h7","win",1,1],["g7f8","win",1,1],["g7g8","win",1,1],["g7h8","win",1,1]]]],["4k3/8/8/3K1N2/8/8/2N5/8 b - -",["draw",0,0,[["e8d7","draw",0,0],["e8f7","draw",0,0],["e8d8","draw",0,0],["e8f8","draw",0,0]]]],["7k/8/6KP/8/1B6/8/8/8 b - -",["loss",-2,-2,[["h8g8","win",1,1]]]],["8/3n1k2/4P3/8/2K2B2/8/8/8 b - -",["draw",0,0,[["f7e6","draw",0,0],["f7f6","draw",0,0],["f7e7","draw",0,0],["f7e8","draw",0,0],["f7f8","draw",0,0],["f7g6","win",1,1],["f7g7","win",1,1],["f7g8","win",1,1]]]],["8/4k3/5b2/8/2K5/8/8/R7 b - -",["draw",0,0,[["f6a1","draw",0,0],["f6b2","draw",0,0],["f6h4","draw",0,0],["f6e5","draw",0,0],["f6g5","draw",0,0],["f6g7","draw",0,0],["f6h8","draw",0,0],["e7d6","draw",0,0],["e7e6","draw",0,0],["e7d7","draw",0,0],["e7f7","draw",0,0],["e7d8","draw",0,0],["e7e8","draw",0,0],["e7f8","draw",0,0],["f6c3","win",1,1],["f6d4","win",1,1]]]],["4b3/4k3/8/3KPP2/2B5/8/8/8 b - -",["loss",-2,-2,[["e7f7","win",1,1],["e8a4","win",1,1],["e8h5","win",1,1],["e8d7","win",1,1],["e8f7","win",1,1],["e7d7","win",1,1],["e7f8","win",1,1],["e8b5","win",1,1],["e8g6","win",1,1],["e7d8","win",1,1],["e8c6","win",1,1]]]],["4r3/8/6k1/7p/3B4/8/5K2/1R6 b - -",["draw",0,0,[["h5h4","draw",0,0],["e8e4","draw",0,0],["e8e6","draw",0,0],["e8e7","draw",0,0],["e8a8","draw",0,0],["e8c8","draw",0,0],["e8d8","draw",0,0],["e8f8","draw",0,0],["e8g8","draw",0,0],["g6f5","draw",0,0],["g6g5","draw",0,0],["g6h6","draw",0,0],["g6f7","draw",0,0],["g6h7","draw",0,0],["e8e5","win",1,1],["e8h8","win",1,1],["e8e1","win",1,1],["e8e2","win",1,1],["e8b8","win",1,1],["e8e3","win",1,1]]]],["8/8/2k5/8/5K1p/8/8/8 b - -",["draw",0,0,[["h4h3","draw",0,0],["c6b5","draw",0,0],["c6c5","draw",0,0],["c6d5","draw",0,0],["c6b6","draw",0,0],["c6d6","draw",0,0],["c6b7","draw",0,0],["c6c7","draw",0,0],["c6d7","draw",0,0]]]],["6k1/8/5K2/8/8/8/8/7R b - -",["loss",-2,-2,[["g8f8","win",1,1]]]],["8/8/8/8/3KN3/8/6kp/8 w - -",["loss",-2,-2,[["e4d2","win",1,1],["e4c3","win",1,1],["e4c5","win",1,1],["e4g5","win",1,1],["e4d6","win",1,1],["e4f6","win",1,1],["d4c3","win",1,1],["d4d3","win",1,1],["d4e3","win",1,1],["d4c4","win",1,1],["d4c5","win",1,1],["d4d5","win",1,1],["d4e5","win",1,1],["e4f2","win",1,1],["e4g3","win",1,1]]]],["8/8/5K2/4p3/4k3/8/8/8 w - -",["loss",-4,-4,[["f6e6","win",3,3],["f6g5","win",3,3],["f6g6","win",3,3],["f6e7","win",3,3],["f6f7","win",3,3],["f6g7","win",3,3]]]],["2K5/k1P5/8/8/5R2/8/3r4/8 b - -",["loss",-10,-10,[["d2c2","win",9,9],["d2d3","win",5,5],["d2d6","win",5,5],["d2a2","win",7,7],["d2b2","win",7,7],["a7a6","win",7,7],["d2e2","win",5,5],["d2g2","win",5,5],["d2h2","win",5,5],["d2d1","win",5,5],["d2d5","win",5,5],["a7b6","win",3,3],["d2f2","win",1,1],["d2d4","win",1,1],["d2d7","win",1,1],["d2d8","win",1,1],["a7a8","win",1,1]]]],["4k3/8/1r6/4K3/4P3/8/8/R7 w - -",["draw",0,0,[["a1c1","draw",0,0],["a1d1","draw",0,0],["a1e1","draw",0,0],["a1f1","draw",0,0],["a1g1","draw",0,0],["a1h1","draw",0,0],["a1a2","draw",0,0],["a1a3","draw",0,0],["a1a4","draw",0,0],["a1a5","draw",0,0],["a1a7","draw",0,0],["a1a8","draw",0,0],["e5d4","draw",0,0],["e5f4","draw",0,0],["e5d5","draw",0,0],["e5f5","draw",0,0],["a1b1","win",1,1],["a1a6","win",1,1]]]],["8/7k/8/2P5/8/8/8/K7 b - -",["loss",-2,-2,[["h7g6","win",1,1],["h7h6","win",1,1],["h7g7","win",1,1],["h7g8","win",1,1],["h7h8","win",1,1]]]]])stored19.set(key,value)
+function libraryPool19(i){
+ if(i===19)return library19.filter(l=>meta19.get(l.name).status==='Named theory')
+ if(i===20)return library19
+ if(i===21)return lessons.filter(l=>groups14.flat().includes(l.name)||['Blockade','Restriction','Simplification','Two weaknesses','Domination','Prophylaxis','Luft','Skewer','Interposition','Deflection','Countercheck'].includes(l.name))
+ if(i===22)return library19.filter(l=>meta19.get(l.name).status==='Composed study'||['Underpromotion to a rook','The misleading sprint','Stalemate on the seventh','Trebuchet · mutual zugzwang'].includes(l.name))
+ if(i===24)return library19.filter(l=>[3,8,11,14,23].includes(meta19.get(l.name).i))
+ if(i===25)return library19.filter(l=>meta19.get(l.name).mat==='P')
+}
+sections.push('Fortresses & defence','King and pawn')
+let tabs19=[]
+for(let i of [19,20,25,21,24,22,23]){
+ let b=document.createElement('button');b.textContent=sections[i];b.dataset.sub14=i
+ b.onclick=()=>i===23?launch19():openShelf(i)
+ tabs19.push(b)
+}
+sub14.prepend(...tabs19.slice(0,3))
+sub14.insertBefore(tabs19[6],tabs19[0])
+sub14.insertBefore(tabs19[3],sub14.querySelector('[data-sub14="15"]'))
+sub14.append(tabs19[4],tabs19[5])
+function badge19(l){
+ let m=meta19.get(l.name)
+ return m?m.status+' · '+side3(!l.frames[0].white)+' to play':l.own5?'Custom':l.area===8?l.family:l.area===9?l.kind26:l.custom?'Illustration':'Opening line'
+}
+function top19(){
+ let n=library19[0].frames[0]
+ return '<div class="start19"><div><strong>Does the turn change the result?</strong><p>Compare the same board with either side to move, or practise a tablebase challenge.</p><div class="opts19"><button data-eg19="0">White to move</button><button data-eg19="1">Black to move</button><button data-eg19="lab">Laboratory</button><button data-eg19="train">Practise</button></div></div>'+board(still5(n))+'</div>'
+}
+grid26.addEventListener('click',e=>{
+ let d=e.target.closest('[data-eg19]')?.dataset.eg19
+ if(d==='train')start19(tests19[Math.floor(Math.random()*tests19.length)])
+ else if(d==='lab')launch19()
+ else if(d!=null)showLesson(library19[+d])
+})
+function name19(cat,n){
+ let us=side3(!n.white),them=side3(n.white)
+ return ({win:us+' wins',loss:them+' wins',draw:'Draw','cursed-win':us+' wins without the 50-move rule · draw with it','blessed-loss':them+' wins without the 50-move rule · draw with it','maybe-win':us+' may win','maybe-loss':them+' may win','syzygy-win':us+' has a theoretical win','syzygy-loss':them+' has a theoretical win'})[cat]||'Result unavailable'
+}
+function flip19(c){return ({win:'loss',loss:'win',draw:'draw','cursed-win':'blessed-loss','blessed-loss':'cursed-win','maybe-win':'maybe-loss','maybe-loss':'maybe-win','syzygy-win':'syzygy-loss','syzygy-loss':'syzygy-win'})[c]||'unknown'}
+function moves19(n){
+ let cat=local19(n)
+ if(!cat)return
+ let rows=legal(n).map(u=>{
+ let t=trial(n,u),v=local19(t)
+ if(!v){
+ v='draw'
+ if(u.length===5&&/[qr]/i.test(u[4])){
+ let replies=legal(t)
+ if(!replies.some(s=>s.slice(2,4)===t.b)&&(replies.length||notation(t).endsWith('#')))v='loss'
+ }
+ }
+ return [u,v,null,null]
+ })
+ return [cat,null,null,rows.sort((a,b)=>['loss','draw','win'].indexOf(a[1])-['loss','draw','win'].indexOf(b[1]))]
+}
+function materialLabel19(n){
+ let s=Object.values(n.board).map(t=>t.toUpperCase()).filter(x=>!['K','P'].includes(x)).sort().join('')
+ if(!s)return Object.keys(n.board).length===2?'Bare kings':'King and pawn'
+ if(/^B+$/.test(s))return 'Bishop ending'
+ if(/^N+$/.test(s))return 'Knight ending'
+ if(s==='BN')return 'Bishop and knight'
+ if(/^R+$/.test(s))return 'Rook ending'
+ if(/^Q+$/.test(s))return 'Queen ending'
+ if(/^[BN]R$/.test(s))return 'Rook and minor piece'
+ return 'Mixed material'
+}
+function clock19(n,cat,d){
+ let left=Math.max(0,100-(n.half||0))
+ if(!left)return 'Fifty moves reached. Check the right to claim a draw before continuing.'
+ if(cat==='draw')return 'No forced win. Clock '+(n.half||0)+'/100 half-moves.'
+ if(d!=null&&Math.abs(d)>left)return 'A draw claim may intervene before the next reset. The theoretical result assumes a fresh clock.'
+ if(!d&&n.half>0)return 'Board result only. The current clock and repetition history may change it.'
+ return left+' half-moves to the 50-move threshold. Captures and pawn moves restart the count.'
+}
+function verdict19(n,data,origin,interactive=false){
+ let [cat,d,exact,rows]=data,dist=exact??d
+ let title=name19(cat,n)
+ let end=ending3(n)
+ if(/^(Checkmate|Draw|Stalemate)/.test(end))title=end
+ let html='<div class="outcome19"><small>'+origin+' · '+side3(!n.white)+' to move</small><strong>'+esc(title)+'</strong>'
+ if(dist!=null&&dist!==0)html+='<span>DTZ '+(exact==null?'≈ ':'')+Math.abs(dist)+' half-moves</span>'
+ if(!/^(Checkmate|Draw|Stalemate)/.test(end))html+='<p>'+clock19(n,cat,dist)+'</p>'
+ if(interactive&&rows.length&&!/^(Checkmate|Draw|Stalemate)/.test(end)){
+ let group=rows.map(([u,c,dz,precise],i)=>{
+ let r=flip19(c),t=trial(n,u),value=precise??dz,good=r===cat&&r!=='unknown'
+ return '<button class="choice19 '+(good?'hold19':'')+'" data-u19="'+u+'"><b>'+esc(notation(t))+'</b><span>'+esc(name19(r,n))+'</span><small>'+(notation(t).endsWith('#')?'Mate':n.board[t.a].toLowerCase()==='p'||n.board[t.b]?'Resets clock':value?'Next DTZ '+(precise==null?'≈':'')+Math.abs(value):'')+'</small></button>'
+ })
+ html+='<div class="hint19">'+(origin.startsWith('Local')?'Moves by outcome':'Syzygy order · best first')+' · tap to play</div>'+group.slice(0,3).join('')+(group.length>3?'<details><summary>All '+group.length+' legal moves</summary>'+group.slice(3).join('')+'</details>':'')
+ }
+ return html+'</div>'
+}
+function guide19(l,n){
+ let row=meta19.get(l.name)
+ if(!row)return ''
+ let result=stored19.get(position19(n)),peer=lessons.find(v=>v.name===row.peer)
+ let label=stepNo?'Continue in laboratory':'Open laboratory'
+ return '<div class="guide19"><div class="opts19">'+(tests19.includes(l)?'<button data-training19>Find a move</button>':'')+'<button data-open19>'+label+' ↗</button><button data-lesson="'+peer.i+'">Compare · '+esc(peer.name)+'</button></div>'+(result?'<details><summary>Reveal the tablebase result</summary>'+verdict19(n,result,'Syzygy')+'</details>':'')+'</div>'
+}
+$('items').addEventListener('click',e=>{if(e.target.closest('[data-training19]'))start19(lessons[lesson.i]);else if(e.target.closest('[data-open19]'))openLab(lesson.frames[stepNo])})
+
+function launch19(){
+ let here=edit3||pos3
+ $('resume19').hidden=!here
+ $('resume19').textContent=here?'Resume sandbox · '+Object.keys(here.board).length+' pieces':'Resume sandbox'
+ $('startLab19').showModal()
+}
+$('startLab19').onclick=e=>{
+ let b=e.target.closest('button[data-start19]');if(!b)return
+ $('startLab19').close()
+ let v=b.dataset.start19
+ if(v==='resume')openLab()
+ else if(v==='empty'){openLab(root);setup3(root);edit3.board={};edit3.rights='';draw3()}
+ else openLab(library19[+v].frames[0])
+}
+
+let ticket19=0,request19=null,delay19=0
+function lab19(n){
+ let el=$('probe19'),k=position19(n),count=Object.keys(n.board).length
+ ticket19++
+ if(request19){request19.abort();request19=null}
+ el.hidden=count>7
+ if(el.hidden)return
+ let end=ending3(n),done=/^(Checkmate|Draw|Stalemate)/.test(end)
+ let stored=stored19.get(k)||live19.get(k),data=stored||moves19(n)
+ let html='<div class="labRow"><h3>Endgame laboratory</h3></div><div class="hint19">'+esc(materialLabel19(n))+' · '+count+' pieces</div>'
+ if(done)html+='<p>'+esc(end)+'</p>'
+ else if(data)html+=verdict19(n,data,stored?'Syzygy'+(stored19.has(k)?' · bundled':' · Lichess'):'Local · KPK',true)
+ if(!done&&!stored){
+ if(n.rights)html+='<p>Castling rights remain. Syzygy cannot evaluate this position.</p>'
+ else html+='<button id="fetch19">'+(data?'Check DTZ on Lichess':'Check with Syzygy')+'</button><p class="hint19" role="status" id="fetchMsg19">Sends the position and move counters to Lichess only on request.</p>'
+ }
+ html+='<details><summary>How to read this</summary><p>Results assume best play. Green marks moves that keep the best available result, even if every move loses. Move results use the same colours as the board.</p><p>DTZ counts half-moves to a pawn move, capture or mate under the tablebase policy. “Next DTZ” starts after your move. It is not a countdown to mate. A draw needs no distance.</p><p>The 50-move rule allows a claim after 100 half-moves without a pawn move or capture. A repetition claim can matter sooner. A local king-and-pawn result ignores these counters.</p><a href="https://github.com/lichess-org/lila-tablebase" target="_blank" rel="noopener noreferrer">Lichess tablebase documentation ↗</a></details>'
+ el.innerHTML=html
+}
+$('probe19').onclick=async e=>{
+ let b=e.target.closest('button')
+ if(!b||edit3||!labActive)return
+ if(b.dataset.u19){perform3(b.dataset.u19);return}
+ if(b.id!=='fetch19')return
+ let n=pos3,stamp=ticket19,k=position19(n),msg=$('fetchMsg19')
+ if(Date.now()<delay19){msg.textContent='Please wait a moment before checking another position.';return}
+ request19=new AbortController()
+ let controller=request19,timer=setTimeout(()=>controller.abort(),13000)
+ b.disabled=true;delay19=Date.now()+1000;msg.textContent='Checking the position…'
+ try{
+ let response=await fetch('https://tablebase.lichess.ovh/standard?fen='+encodeURIComponent(fen3(n).replaceAll(' ','_')),{referrerPolicy:'no-referrer',credentials:'omit',signal:controller.signal})
+ if(response.status===429)delay19=Date.now()+60000
+ if(!response.ok)throw Error()
+ let x=await response.json()
+ if(stamp!==ticket19||n!==pos3||!labActive)return
+ if(!x.category||x.category==='unknown'||!Array.isArray(x.moves)||x.moves.length!==legal(n).length||new Set(x.moves.map(t=>t.uci)).size!==x.moves.length||x.moves.some(t=>!legal(n).includes(t.uci)))throw Error()
+ let dist=d=>Number.isSafeInteger(d)?d:null
+ live19.set(k,[x.category,dist(x.dtz),dist(x.precise_dtz),x.moves.map(t=>[t.uci,t.category,dist(t.dtz),dist(t.precise_dtz)])])
+ lab19(n)
+ }catch{
+ if(ticket19===stamp){b.disabled=false;msg.textContent=delay19-Date.now()>2000?'Lichess is busy. Retry in a minute.':'No verified reply. Check your connection or try a bundled lesson.'}
+ }finally{clearTimeout(timer);if(request19===controller)request19=null}
+}
+const tests19=library19.filter(l=>new Set(meta19.get(l.name).probe[3].map(r=>r[1])).size>1)
+let test19=null,choice19='',answer19='',promote19=[]
+function start19(l){
+ test19=l;answer19=choice19='';promote19=[]
+ if(!$('drill19').open)$('drill19').showModal()
+ paint19()
+}
+function paint19(){
+ let n=test19.frames[0],data=meta19.get(test19.name).probe
+ let which=answer19&&data[3].find(m=>m[0]===answer19),ok=which&&flip19(which[1])===data[0]
+ let after=which?trial(n,answer19):n
+ let moves=data[3].map(m=>m[0]),targets=choice19?[choice19,...new Set(moves.filter(u=>u.startsWith(choice19)).map(u=>u.slice(2,4)))]:[]
+ $('play19').innerHTML=diagram(after,targets)
+ $('goal19').textContent=side3(!n.white)+' to '+(data[0]==='win'?'win':'draw')
+ $('message19').textContent=which?(ok?'Correct. ':'Try again. ')+notation(after)+' · '+name19(flip19(which[1]),n)+(ending3(after).startsWith('Stalemate')?' by stalemate.':'.')+(ok?' '+test19.name:''):promote19.length?'Choose a promotion piece.':choice19?'Select a marked destination.':'Tap a piece and its destination. Any move preserving the result counts.'
+ $('pick19').innerHTML=promote19.map(m=>'<button data-answer19="'+m+'">'+esc(piece3(trial(n,m).board[m.slice(2,4)]))+'</button>').join('')
+ $('answers19').innerHTML=moves.slice().sort().map(m=>'<button data-answer19="'+m+'">'+esc(notation(trial(n,m)))+'</button>').join('')
+ $('answers19').parentElement.open=false
+ $('retry19').hidden=!answer19&&!choice19
+}
+function solve19(u){
+ answer19=u;choice19='';promote19=[];paint19()
+}
+$('drill19').onclick=e=>{
+ let u=e.target.closest('[data-answer19]')?.dataset.answer19
+ if(u){solve19(u);return}
+ let svg=e.target.closest('#play19 svg');if(!svg||answer19)return
+ let r=svg.getBoundingClientRect(),a=Math.floor(8*(e.clientX-r.left)/r.width),b=Math.floor(8*(e.clientY-r.top)/r.height)
+ let sq=files[flip?7-a:a]+(flip?1+b:8-b),all=legal(test19.frames[0])
+ let moves=choice19?all.filter(m=>m.startsWith(choice19+sq)):[]
+ if(moves.length===1){solve19(moves[0]);return}
+ promote19=moves;choice19=moves.length?choice19:all.some(m=>m.startsWith(sq))&&choice19!==sq?sq:''
+ paint19()
+}
+$('retry19').onclick=()=>start19(test19)
+$('next19').onclick=()=>start19(tests19[(tests19.indexOf(test19)+1)%tests19.length])
+$('explain19').onclick=()=>{$('drill19').close();showLesson(test19)}
+
 window.ready14=true;attach6();reset();sync14();if(typeof location!=='undefined'){if(window===parent.document.querySelector('iframe').contentWindow)route6();$('load').textContent=index.size.toLocaleString('en-GB')+' entries · Refresh'}
 
 
