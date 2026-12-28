@@ -2472,6 +2472,11 @@ function tile10(n,on,alt=false,shared=false){let html=""
  decorate(n);let X=n.X,Y=n.Y;
  let footer=shared?'Shared position':n===root?'White to move':('<i class="'+(n.white?'':'black')+'"></i>'+(n.white?'White':'Black')+' · '+n.a+' – '+n.b)
  let status=!n.count&&rawOptions(n).length?'Filtered':n.count?n.count+(n.count===1?' reply':' replies'):(legal(n).length?'Catalogue ends':attacked(n.board,Object.keys(n.board).find(s=>n.board[s]===(n.white?'k':'K')),n.white)?'Checkmate':'Stalemate')
+ if(n.level>=8&&n.level<=10&&!shared&&fried21.has(n.group)&&!isCustom10(n)){
+ let hint=enabled.has('S')?'→ Fried Liver':'Fried Liver · Shock off'
+ footer=esc(notation(n))+' · '+hint
+ n.hint+='Possible continuation: 4…d5 5.exd5 Nxd5 6.Nxf7 · '
+ }
  html+='<button class="node '+(prefs9.ghosts&&n.p===selected&&!on?'ghostNode9 ':'')+(isCustom10(n)?'personal5 ':'')+(shown10.has(n.group)&&enabled.size<3?'match10 ':'')+(pane==='prep12'&&covers12(n)?'prepared12 ':'')+(chains5.has(seq(n))?'chain5 ':'')+(on?'active':alt?'alt':!enabled.has(bucket(n))?'bridge':'')+'" data-id="'+n.id+'" style="left:'+(X-120)+'px;top:'+Y+'px" title="'+n.hint+esc(n.desc)+'"><b style="font-size:'+Math.min(17,365/n.caption.length)+'px">'+n.caption+'</b>'+board13(n,shared)+'<small>'+(isCustom10(n)?'<span>Custom · '+esc(label10(n))+'</span>':footer)+' <em class="'+(status==='Catalogue ends'?'end10':'')+'">'+status+'</em>'+'</small></button>'
  html+=badge5(n,X-120,Y,n.id)
  if(n.routes)html+='<button class="join" aria-label="Compare move orders" data-join="'+n.id+'" style="left:'+(X+99)+'px;top:'+(Y-11)+'px"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 4v3q0 3 3 4l4 2 4-2q3-1 3-4V4M12 13v7"/><circle cx="5" cy="4" r="2"/><circle cx="19" cy="4" r="2"/><circle cx="12" cy="20" r="2"/></svg></button>'
@@ -4440,7 +4445,7 @@ function bar12(a,labels=false){
 }
 function statsPanel12(n){
  let {total,count,rows}=rows12(n),local=source12==='My PGNs'
- let html=tabs12(['Broadcasts','My PGNs'],source12,'source12')+head12(n)
+ let html='<button class="cta12 ok12" data-tree21>My opening tree ↗</button>'+tabs12(['Broadcasts','My PGNs'],source12,'source12')+head12(n)
  if(n.level){
  let parent=rows12(n.p),val=parent.rows.find(a=>a.u===n.u)
  if(parent.count)html+='<p class="meta12">'+esc(notation(n))+' appeared in <b>'+percent12(val?.count||0,parent.count)+'</b> of '+fmt12(parent.count)+(parent.count===1?' game':' games')+' that continued from the previous position.</p>'
@@ -4539,6 +4544,7 @@ function paintPanel12(n){
  if(rep)$('gap12').ontoggle=e=>{if(e.target.isConnected)openGaps12=e.target.open}
 }
 function action12(b){
+ if(b.hasAttribute('data-tree21')){window.launch21();return}
  let d=b.dataset
  if(d.nav12!=null){openGaps12=false;nav12(nodes[d.nav12]);return}
  if(d.source12){source12=d.source12;paintPanel12(selected);return}
@@ -5322,6 +5328,142 @@ document.addEventListener('click',e=>{
 })
 function top20(){return '<div class="start19"><div><strong>Move one piece. Does the result change?</strong><p>Explore king placements or practise a position with a winning or drawing move.</p><div class="opts19"><button data-map20>Pawn ending map</button><button data-train20>Practise</button></div></div>'+board(still5(library19[0].frames[0]))+'</div>'}
 
+const fried21=new Set()
+{let t=root;for(let u of 'e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5 f6d5'.split(' ')){t=trial(t,u);if(t.level>=8)fried21.add(groups.get(key(t)))}}
+;(()=>{
+const box=document.createElement('dialog')
+box.id='tree21';box.className='modal5'
+box.innerHTML=`<style>
+#tree21{width:min(1120px,97vw);max-width:97vw;max-height:94dvh;padding:clamp(10px,2vw,24px);overflow:auto;font:14px/1.45 system-ui;overscroll-behavior:contain}
+#tree21 :is(button,input,select){min-width:0;height:39px;font:inherit;border-radius:9px;padding:0 10px;color:inherit;background:#8399aa14;border:1px solid #879dac55}
+#tree21 button:hover{border-color:#67b79b;background:#55b29120}
+#tree21 select{width:auto;flex:1 1 122px}#tree21 .cards21:before{content:"";position:absolute;top:9px;left:4%;right:4%;border-top:1px solid #7998a744}#tree21 select option{background:var(--v162431b10,#162431)}
+#tree21 .row21{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:10px 0}
+#tree21 h2{margin:0 auto 0 0;font: bold 24px Georgia}
+#tree21 .go21{background:#96e3c3;color:#142d29;font-weight:bold}
+#tree21 small{font-size:12px;opacity:.86}
+#tree21 .cards21{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(158px,45%),1fr));gap:10px;padding:20px 0 4px;position:relative}
+#tree21 .card21{display:flex;flex-direction:column;justify-content:flex-start;gap:5px;height:auto;padding:8px;position:relative;background:#88aac112;text-align:center;border-radius:14px}
+#tree21 .card21:before{content:'';position:absolute;top:-11px;height:10px;border-left:1px solid #7e9ca8}
+#tree21 .board{display:block;width:100%;height:auto;max-width:210px;margin:auto}
+#tree21 .card21 b{font-size:13px;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#tree21 .bar21{height:6px;border-radius:5px;overflow:hidden;width:100%;background:#da806e;display:flex}
+#tree21 .bar21 i{background:#55c6a0}#tree21 .bar21 i+i{background:#a2afbf}
+#tree21 .focus21{background:#68cdaa0f;border:1px solid #61be9d77;border-radius:15px;display:grid;grid-template-columns:min(32%,185px) 1fr;gap:14px;align-items:center;padding:12px}
+#tree21 .trail21{display:flex;flex-wrap:wrap;gap:4px;padding:8px 0}
+#tree21 .trail21 button{height:32px;font-size:13px}
+#tree21 .record21{font-weight:600;font-size:15px;margin-top:6px}
+#tree21 summary{cursor:pointer;padding:9px 0}
+#tree21 a{color:inherit;text-decoration:underline}
+#tree21 #msg21{overflow-wrap:anywhere}
+#tree21 .log21{max-height:200px;overflow:auto}
+@media(max-width:550px){#tree21 .focus21{gap:9px;padding:8px}#tree21 .card21{padding:6px}#tree21 h2{font-size:20px}#tree21 .record21{font-size:13px}#tree21 .row21{gap:5px}#tree21 .row21 button{padding:0 7px}}
+</style>
+<div class="row21"><h2>My opening tree</h2><button id="close21">Close</button></div>
+<details open id="setup21"><summary>Load games</summary>
+<div class="row21"><input id="user21" placeholder="Player name" aria-label="Player name" style="width:152px" maxlength="120"><input id="month21" type="month" aria-label="Archive month" style="width:152px"><button class="go21" id="fetch21">Load Chess.com month</button></div>
+<div class="row21"><button id="pick21">Open PGN files</button><input hidden type="file" id="file21" multiple accept=".txt,.pgn"><button id="local21">Use imported PGNs</button><button id="clear21">Clear tree</button></div>
+<small>Enter your name as it appears in the games. Load more months or PGNs to combine them. Games stay in this tab until reload. Only the month lookup requests public data from Chess.com. Completed standard games only.</small></details>
+<div id="msg21" role="status"></div>
+<div id="result21" hidden><div class="row21"><select id="side21" aria-label="Your colour"><option value="W">As White</option><option value="B">As Black</option></select><select id="time21" aria-label="Time control"><option value="">All formats</option><option>rapid</option><option>blitz</option><option>bullet</option><option>daily</option></select><select id="period21" aria-label="Period"></select><select id="order21" aria-label="Sort replies"><option value="">Most played</option><option value="rate">Win rate</option><option value="lost">Most losses</option></select></div>
+<div id="view21"></div></div>`
+document.body.append(box)
+const el=id=>document.getElementById(id+'21'),name=()=>el('user').value.trim().toLowerCase()
+let db=new Map(),player='',pos=root,children=[],busy=false
+el('month').value=new Date().toISOString().slice(0,7)
+el('close').onclick=()=>box.close()
+function launch(){box.showModal();if(db.size)render();else el('user').focus()}
+window.launch21=launch
+const result=(tags,line,t,link)=>{
+let w=tags.White?.toLowerCase(),b=tags.Black?.toLowerCase(),c=w===name()?'W':b===name()?'B':''
+if(!c||!line.length||!['1-0','0-1','1/2-1/2'].includes(tags.Result))return
+let r=tags.Result==='1/2-1/2'?'D':(tags.Result==='1-0')===(c==='W')?'W':'L'
+let date=(tags.UTCDate||tags.Date||'').replaceAll('.','-'),clock=tags.TimeControl||'',s=clock.split('+').map(Number),secs=s[0]+40*(s[1]||0)
+t=t||(!clock||!isFinite(secs)?clock.includes('/')?'daily':'other':secs<180?'bullet':secs<600?'blitz':secs<86400?'rapid':'daily')
+let url=link||tags.Link||'',id=/^https:\/\/www\.chess\.com\/game\/(live|daily)\/\d+$/.test(url)?url:''
+return {id:[w,b,date,tags.UTCTime,clock,tags.Result,line.join(' ')].join('|'),c,r,t,date,url:id,line,opp:c==='W'?tags.Black:tags.White}
+}
+async function load(kind,files){
+if(busy)return
+if(!name()){el('msg').textContent='Enter the player name first.';el('user').focus();return}
+let incoming=[],skip=0
+busy=true;box.querySelectorAll('#setup21 input,#setup21 button').forEach(e=>e.disabled=true)
+let msg=el('msg');msg.textContent='Reading games…'
+try{
+if(player&&name()!==player)throw Error('Clear the current tree before switching players.')
+if(kind==='api'){
+let month=el('month').value
+if(!/^\d{4}-\d{2}$/.test(month)||!/^[-\w]+$/.test(name()))throw Error('Check the username and month.')
+let res=await fetch('https://api.chess.com/pub/player/'+encodeURIComponent(name())+'/games/'+month.replace('-','/'),{credentials:'omit',signal:AbortSignal.timeout(25000)})
+if(!res.ok)throw Error('Could not load this month. Check the username or open an exported PGN.')
+let data=await res.json()
+for(let g of data.games){
+if(g.rules!=='chess'||!g.pgn||[g.black.result,g.white.result].includes('aborted')){skip++;continue}
+incoming.push([g.pgn,g.time_class,g.url])
+}
+}else if(kind==='file'){
+if(files.reduce((a,f)=>a+f.size,0)>16000000)throw Error('Choose up to 16 MB at a time.')
+for(let f of files){let raw=await f.text();for(let x of raw.replace(/^\uFEFF/,'').split(/\r?\n(?=\s*\[Event\s+")/))if(x.trim())incoming.push([x])}
+}else for(let g of lessons.filter(g=>g.import11))incoming.push([g])
+let staged=new Map()
+for(let [x,t,url] of incoming){
+try{
+let rows=typeof x==='string'?parse11(x):[x]
+for(let game of rows){
+let g=(!game.fen11||key(game.frames[0].p)===key(root))&&result({...game.tags20,Result:game.outcome20},game.line,t,url)
+if(g)staged.set(g.id,g);else skip++
+}
+}catch{skip++}
+if((skip+staged.size)%8===0){msg.textContent='Reading games… '+staged.size;await new Promise(r=>setTimeout(r,0))}
+}
+if(!staged.size)throw Error('No matching completed games. Check the player name, dates or PGN headers. Skipped '+skip+'.')
+if(player!==name())db.clear()
+player=name();let old=db.size
+for(let [k,g] of staged)if(!db.has(k)||g.url)db.set(k,g)
+let months=[...new Set([...db.values()].map(g=>g.date.slice(0,7)).filter(m=>/^\d{4}-\d\d$/.test(m)))].sort().reverse()
+el('period').innerHTML='<option value="">All months</option>'+months.map(m=>'<option>'+m+'</option>').join('')
+el('time').value='';el('side').value=[...db.values()].some(g=>g.c==='W')?'W':'B'
+msg.textContent=player+' · '+db.size+' games · '+(db.size-old)+' added · '+skip+' skipped'
+el('setup').open=false;pos=root;render()
+}catch(e){msg.textContent=e.name==='TypeError'?'Chess.com unavailable. Open your exported PGN instead.':e.message;if(kind==='api'&&(!player||player===name())&&/^[-\w]+$/.test(name())&&/^\d{4}-\d{2}$/.test(el('month').value)){let a=document.createElement('a');a.textContent=' Download monthly PGN ↗';a.href='https://api.chess.com/pub/player/'+encodeURIComponent(name())+'/games/'+el('month').value.replace('-','/')+'/pgn';a.target='_blank';a.rel='noopener noreferrer';msg.append(a)}}
+finally{busy=false;box.querySelectorAll('#setup21 input,#setup21 button').forEach(e=>e.disabled=false)}
+}
+el('fetch').onclick=()=>load('api')
+el('pick').onclick=()=>el('file').click()
+el('file').onchange=e=>{let files=[...e.target.files];e.target.value='';if(files.length)load('file',files)}
+el('local').onclick=()=>load('local')
+el('clear').onclick=()=>{db.clear();children=[];pos=root;player='';el('user').value='';el('msg').textContent='';el('view').innerHTML='';el('result').hidden=true}
+for(let id of ['time','side','period','order'])el(id).onchange=()=>{if(id==='side')pos=root;render()}
+function stat(a){
+let w=a.filter(g=>g.r==='W').length,l=a.filter(g=>g.r==='L').length,d=a.length-w-l,n=a.length
+return {l,rate:n?w/n:0,html:n?'<div class="record21">'+(100*w/n).toFixed(1)+'% wins · '+n+' game'+(n===1?'':'s')+'</div><div class="bar21"><i style="width:'+100*w/n+'%"></i><i style="width:'+100*d/n+'%"></i></div><small>'+w+' W · '+d+' D · '+l+' L</small>':'No games for these filters'}
+}
+function render(){
+el('result').hidden=false
+let side=el('side').value,pathway=path(pos),u=pathway.slice(1).map(n=>n.u),a=[...db.values()].filter(g=>g.c===side&&(!el('time').value||g.t===el('time').value)&&g.date.startsWith(el('period').value)&&u.every((m,i)=>g.line[i]===m)),map=new Map()
+for(let g of a){let m=g.line[u.length];if(m){if(!map.has(m))map.set(m,[]);map.get(m).push(g)}}
+children=[...map].map(([m,list])=>({p:trial(pos,m),list,...stat(list)}))
+let sort=el('order').value
+children.sort((a,b)=>(sort==='lost'?b.l-a.l:sort==='rate'?b.rate-a.rate:0)||b.list.length-a.list.length)
+let match=match4(pos),move=n=>(Math.ceil(n.level/2)+(n.white?'.':'…'))+notation(n)
+let html='<div class="trail21">'+pathway.map((n,i)=>'<button data-crumb21="'+i+'">'+(i?esc(move(n)):'Start')+'</button>').join('')+'</div>'
+html+='<div class="focus21">'+board(pos)+'<div><b>'+esc(match?.label||(pos===root?'Starting position':'Played position'))+'</b>'+stat(a).html+'<div class="row21"><button id="try21tree">Sandbox ↗</button>'+(match?'<button id="atlas21">Openings ↗</button>':'')+'</div></div></div>'
+html+='<div class="row21"><b>'+((!pos.white)===(side==='W')?'Your moves':'Opponent replies')+' · '+children.length+'</b><small>By move order · Results from your side</small></div>'
+html+='<div class="cards21">'+children.map(({p,html},i)=>{
+let m=match4(p),v=value13(m?.ref||p)
+return '<button class="card21" data-path21="'+i+'" title="'+esc(m?.label||move(p))+'"><b>'+esc(move(p))+'</b>'+board(p)+'<b>'+esc(m?titleOf(m.ref):'Played move')+'</b>'+html+(v?'<small>Stockfish · White '+esc(barData13(v).score)+'</small>':'')+'</button>'
+}).join('')+'</div><small>Small samples can be misleading. Evaluations use the catalogue where available. Open Sandbox for live analysis.</small>'
+html+='<details><summary>Games here · '+a.length+'</summary><div class="log21">'+a.sort((x,y)=>y.date.localeCompare(x.date)).map(g=>'<div>'+g.r+' · '+esc(g.date)+' · '+esc(g.opp)+' · '+esc(g.t)+(g.url?' <a target="_blank" rel="noopener noreferrer" href="'+g.url+'">Replay ↗</a>':'')+'</div>').join('')+'</div></details>'
+el('view').innerHTML=html
+$('try21tree').onclick=()=>{box.close();openLab(pos)}
+if(match)$('atlas21').onclick=()=>{box.close();reveal(match.ref)}
+}
+el('view').onclick=e=>{let b=e.target.closest('button');if(!b)return
+if(b.dataset.path21!=null)pos=children[+b.dataset.path21].p
+else if(b.dataset.crumb21!=null)pos=path(pos)[+b.dataset.crumb21]
+else return
+render();box.scrollTop=0}
+})();
 window.ready14=true;attach6();reset();sync14();if(typeof location!=='undefined'){if(window===parent.document.querySelector('iframe').contentWindow)route6();$('load').textContent=index.size.toLocaleString('en-GB')+' entries · Refresh'}
 
 
