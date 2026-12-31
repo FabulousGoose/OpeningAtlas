@@ -931,7 +931,28 @@ header button{padding-inline:9px}
 <div class="opts19"><button id="import20">Load game</button><button id="begin20">Replay from start</button></div>
 </dialog><dialog id="mapPawn20" class="modal5" aria-labelledby="pawnTitle20"><div class="top5"><h2 id="pawnTitle20">Pawn ending map</h2><button data-close5>Close</button></div><div class="opts19"><button data-turn20="w">White to move</button><button data-turn20="b">Black to move</button></div><p id="win20" role="status"></p><div id="board20"></div><div id="legend20"><span>● Win for the pawn</span><span>◆ Draw</span></div><div class="opts19"><button data-unit20="K">White king</button><button data-unit20="k">Black king</button><button data-unit20="p">Pawn</button></div><p class="how20">Choose a piece, then tap a marked square to reposition it. Each mark gives the result from that setup, even if it takes several moves to reach it. Blank squares are unavailable.</p><div class="opts19"><button id="try20">Try in Sandbox</button><button id="reset20">Reset</button></div></dialog><dialog id="dialog11" aria-labelledby="heading11"><form method="dialog"><button style="float:right">Close</button></form><h2 id="heading11">Import games</h2><p>Paste PGN or choose a file. Standard chess · up to 20 games. Only the main line is replayed. Imported games stay in this tab until reload.</p><input type="file" id="file11" accept=".pgn,.txt" aria-label="Choose PGN"><textarea id="text11" rows="8" spellcheck="false" aria-label="PGN moves" placeholder="1. e4 Nf6 2. e5 Nd5 3. d4 c5"></textarea><p id="error11" role="alert"></p><button id="submit11">Import and replay</button></dialog><section id="shelf" hidden><div class="shelfBar"><h2 id="shelfHeading"></h2><input id="filter26" type="search" placeholder="Filter these boards" aria-label="Filter these boards"><button data-size="-25" aria-label="Smaller boards">−</button><button data-size="25" aria-label="Larger boards">+</button></div><div id="shelfFilters"></div><div id="atlasGrid"></div></section>
 <div class="tools" id="flowControls" hidden><button id="restartLine">Start</button><button id="earlier">Previous</button><div id="counter"></div><button id="later">Next</button><button id="showAll">Fit tree</button><button id="bringList" hidden>List</button><button id="exitFlow">Exit discovery</button></div>
-<div id=map><canvas id="net10" hidden></canvas><div id=world></div><canvas id="tiny" hidden></canvas><canvas id="mini" title="Select a location on the overview" hidden></canvas><div id="empty" hidden>Select an opening category above.</div></div>
+<style>#world .quick5{font:800 14px system-ui;letter-spacing:1px;color:var(--cardText6);background:var(--card6)}
+#world .quick5:hover{border-color:#88dabc;color:#66b99a}
+.star22{position:absolute;display:grid;place-items:center;pointer-events:none;width:29px;height:29px;border-radius:50%;background:#ffda88;color:#342707;font-size:18px;box-shadow:0 2px 6px #0005;z-index:4}
+#world .jump22{border-style:dashed;border-width:2px}
+#world .jump22 small{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:215px}
+#world #mode22{position:absolute;z-index:4;height:27px;font-size:12px;font-weight:650;white-space:nowrap;padding:0 10px;background:var(--mine6);color:var(--mineText6);border:1px dashed currentColor;transform:translateX(-50%)}
+.nav22{flex-wrap:wrap}
+#items a{color:inherit}
+.thumb22{display:block;width:68px;margin:4px 0}
+.thumb22 .board{display:block;width:100%!important;height:auto!important}
+.pile22{display:block;position:relative;margin:7px auto 4px;box-shadow:3px -3px 0 #294b44,4px -4px 0 #85b2a1,7px -7px 0 #294b44,8px -8px 0 #85b2a1;border-radius:4px}
+#atlasGrid .pile22{width:90%}
+#atlasGrid .pile22 .board{display:block;margin:0;width:100%;height:auto}
+.saved .pile22{margin:8px 0 3px}
+#stick22{display:none}
+@media(any-pointer:coarse),(max-width:850px){
+#map #stick22{display:grid;position:absolute;z-index:5;place-items:center;left:12px;bottom:clamp(12px,8vh,76px);width:52px;height:52px;padding:0;border-radius:50%;background:#172632cf;border:1px solid #8bc5b7a0;box-shadow:0 2px 7px #0003;opacity:.65;touch-action:none}
+#stick22 span{display:grid;place-items:center;border-radius:50%;height:28px;width:28px;background:#386059;color:#d9fff3;pointer-events:none}
+#map #stick22.moving22{opacity:1}
+body:is(.inShelf,.labOn) #map #stick22{display:none}
+}
+</style><div id=map><button id="stick22" aria-label="Pan canvas" title="Drag to pan"><span><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M10 2v16M2 10h16M7 5l3-3 3 3M5 7l-3 3 3 3M15 7l3 3-3 3M7 15l3 3 3-3"/></svg></span></button><canvas id="net10" hidden></canvas><div id=world></div><canvas id="tiny" hidden></canvas><canvas id="mini" title="Select a location on the overview" hidden></canvas><div id="empty" hidden>Select an opening category above.</div></div>
 <section id="side" hidden><div><div id="paneTitle"></div><button id="sheetSize" aria-label="Expand panel">⌃</button><button id="closeSide" aria-label="Close panel">×</button></div><div id="items"></div></section>
 <svg id="cursor" hidden width="24" height="24" viewBox="0 0 24 24"><path stroke="#11222d" stroke-width="5" d="M2 12h20M12 2v20"/><path stroke="white" fill="none" stroke-width="2" d="M2 12h20M12 2v20M5 9l-3 3 3 3M19 9l3 3-3 3M9 5l3-3 3 3M9 19l3 3 3-3"/></svg>
 <div id="preview" hidden></div><button id="compareExit" hidden>Close comparison</button><div id="bookbar" class="tools"><label style="--tone:#90e2c2"><input type="checkbox" checked data-cat="C">Classical</label><button title="Discover Classical" aria-label="Discover Classical" class="lens" style="--tone:#90e2c2" data-discover="C"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="6"/><path d="M13 13L19 19"/></svg></button><label style="--tone:#ffb460"><input type="checkbox" checked data-cat="S">Shock</label><button title="Discover Shock" aria-label="Discover Shock" class="lens" style="--tone:#ffb460" data-discover="S"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="6"/><path d="M13 13L19 19"/></svg></button><label style="--tone:#c8a4ff"><input type="checkbox" checked data-cat="B">Blitz / Troll</label><button title="Discover Blitz / Troll" aria-label="Discover Blitz / Troll" class="lens" style="--tone:#c8a4ff" data-discover="B"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="6"/><path d="M13 13L19 19"/></svg></button><label style="--tone:#cd9cff" title="Include your own continuations"><input type="checkbox" checked id="customToggle10">Custom</label><button class="lens" style="--tone:#cd9cff" id="customLens10" aria-label="Browse custom lines" title="Browse custom lines"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="7" r="5"/><path d="M11 11l6 6"/></svg></button><select id="order14" title="Rank by evaluation for the player making the move" aria-label="Board order by evaluation"><option value="centre">Best centred</option><option value="right">Best on right</option></select><button id="opt9" title="Display settings" aria-label="Display settings" aria-controls="tools9" aria-expanded="false"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M19.39 8.94 19.75 10.01 22.46 10.26 22.46 13.74 19.75 13.99 19.39 15.06 18.89 16.07 20.62 18.16 18.16 20.62 16.07 18.89 15.06 19.39 13.99 19.75 13.74 22.46 10.26 22.46 10.01 19.75 8.94 19.39 7.93 18.89 5.84 20.62 3.38 18.16 5.11 16.07 4.61 15.06 4.25 13.99 1.54 13.74 1.54 10.26 4.25 10.01 4.61 8.94 5.11 7.93 3.38 5.84 5.84 3.38 7.93 5.11 8.94 4.61 10.01 4.25 10.26 1.54 13.74 1.54 13.99 4.25 15.06 4.61 16.07 5.11 18.16 3.38 20.62 5.84 18.89 7.93Z"/><circle cx="12" cy="12" r="3.5"/></svg>
@@ -989,7 +1010,7 @@ header button{padding-inline:9px}
 <div class="top5"><h2 id="editorTitle5">Save custom line</h2><button type="button" data-close5>Cancel</button></div>
 <div class="preview5" id="customPreview5"></div>
 <label>Name<input required maxlength="100" id="customName5" autocomplete="off" placeholder="Name this position or line"></label>
-<label>Collection<select id="customArea5"></select></label>
+<label id="wrap22">Branch display<select id="source22"></select><small>Dotted branches skip to the last board. The full line stays playable.</small></label><label>Collection<select id="customArea5"></select></label>
 <label>Lesson or notes <small>Optional</small><textarea rows="3" maxlength="1600" id="customText5" placeholder="What should I look for here?"></textarea></label>
 <p>Saved in this browser under Custom. Personal entries are marked in purple and keep the original opening name intact.</p>
 <div class="top5"><button hidden type="button" id="remove5">Delete</button><button type="submit" class="primary5">Save to Custom</button></div>
@@ -1863,7 +1884,7 @@ window.addEventListener('hashchange',openSample)
 function saveKey(n,type){return type==='board'?key(n):lineKey5(n)}
 function star(n,type){fav5(n,type)}
 function persist(){index5();try{protect14();localStorage.setItem('openingAtlasStars1',JSON.stringify(saved));storageOK=true}catch{storageOK=false}}
-function restore(s){restore5(s)}
+function restore(s){if(s.type==='line'&&line22(s))return;restore5(s)}
 function setPanel(v){let redraw12=pane==='prep12'||v==='prep12';if(previousView){let last=discovery?.list[discovery.at];leaveView(false);if(last)reveal(last);else draw()}
  pane=v;$('side').hidden=!v;document.body.classList.toggle('open',!!v)
  for(let t of ['analysis','stars','stats12','prep12'])$(t).setAttribute('aria-pressed',String(t===v))
@@ -1876,7 +1897,7 @@ function renderPanel(){
  $('paneTitle').textContent=pane==='stars'?'Favourites':'Position analysis'
  let warn=storageOK?'':'<p>Browser storage unavailable. Saves last for this session only.</p>'
  if(pane==='stars'){
- items.innerHTML=warn+(saved.length?saved.map((s,i)=>'<div class="saved"><button data-open="'+i+'"><small>'+esc(s.type==='board'?'Position':'Line')+'</small><b>'+esc(s.name)+'</b>'+esc(s.text)+'</button><button aria-label="Remove favourite" data-remove="'+i+'">×</button></div>').join(''):'<p>Select the star on any board to save a position or line.</p>')
+ items.innerHTML=warn+(saved.length?saved.map((s,i)=>'<div class="saved"><button data-open="'+i+'">'+smallFav22(s)+'<small>'+esc(s.type==='board'?'Position':'Line · '+s.line.split(' ').length+' boards')+'</small><b>'+esc(s.name)+'</b>'+esc(s.text)+'</button><button aria-label="Remove favourite" data-remove="'+i+'">×</button></div>').join(''):'<p>Select ••• on any board to save a position or line.</p>')
  return
  }
  if(!n||n===root){items.innerHTML='<p>Select a first move to see its plan, strengths and risks.</p>';return}
@@ -1973,6 +1994,7 @@ for(let [i,[name,setup,moves,marks,def,plan,risk,links,mat,tag,peer,probe]] of d
  lessonRows.push([5,name,setup,moves,plan,risk,links+','+data19[+peer][0],'',marks,def,alias,material19[mat],[]])
  meta19.set(name,{i,probe,status:status19[tag],mat,peer:data19[+peer][0]})
 }
+lessonRows.push([1,'Magnus Carlsen System','.','c3 c6 f3 f6 Kf2 Kf7 Ke3 Ke6 Kf2 Kd6 Ke3 Kc7 Kd3 Qe8 Kc2 d6 Qe1 e6 Kd1','The king walks round the central pawns via f2, e3, d3 and c2. The queen takes e1 and the king returns to d1. In the queen circuit the queen travels via a4 and h4 instead.','Development is delayed and castling rights are lost. Occupy the centre and open lines against the exposed king.','','','d1 e1','Blitz / Troll · Carlsen switches the king and queen. See seven wins in which he tried this informal challenge.','Magnus Carlsen Gambit · King–queen swap · Saragossa','Opening-specific systems',[]])
 const lessons=lessonRows.map(([area,name,setup,moves,plan,defence,links,openingName,marks,def,syn,family,extra],i)=>{
  let custom=setup!=='.',p=root,frames=[],line=[],at=root
  if(custom){
@@ -2005,6 +2027,7 @@ const lessons=lessonRows.map(([area,name,setup,moves,plan,defence,links,openingN
 
 
 for(let l of lessons){
+ if(l.name==='Magnus Carlsen System'){l.history=[];l.kind26='Informal system';continue}
  l.examples=l.extra.map(name=>{let ex=lessons.find(v=>v.name===name);return {...ex,original:l,exampleTitle:name,area:l.area}})
  if(!l.custom){
  let n=root
@@ -2185,17 +2208,19 @@ function paintShelf(){
  if(direct.length&&terms.some(Boolean)&&(!scope26||direct.some(l=>family26(l)===scope26)))matches=direct
  let groups=browse===1?systemGroups7:[...new Set(pool.map(family26))]
  $('shelfFilters').classList.toggle('systems7',browse===1)
+ let count22=g=>saved.filter(v=>terms.every(t=>clean(v.name+' '+v.text).includes(t))&&(!g||(v.type==='line'?'Lines':'Boards')===g)).length+saved3.filter(v=>terms.every(t=>clean(v.title).includes(t))&&(!g||(!v.setup&&v.moves?.includes(' ')?'Lines':'Boards')===g)).length
+ if(browse===6)groups=['Boards','Lines'].filter(g=>count22(g)).concat(groups)
  if(!groups.includes(scope26))scope26=''
  $('shelfHeading').textContent=sections[browse]
- $('shelfFilters').innerHTML=(browse===9?'<button data-import11>＋ Import PGN</button>':browse===8||browse>=10?'':browse!==6?'<button data-new5>＋ New</button>':'')+['',...groups].map((group,i)=>'<button data-family="'+esc(group)+'" aria-pressed="'+(scope26===group)+'">'+esc(group||'All')+' · '+matches.filter(l=>!i||family26(l)===group).length+'</button>').join('')
+ $('shelfFilters').innerHTML=(browse===9?'<button data-import11>＋ Import PGN</button>':browse===8||browse>=10?'':browse!==6?'<button data-new5>＋ New</button>':'')+['',...groups].map((group,i)=>'<button data-family="'+esc(group)+'" aria-pressed="'+(scope26===group)+'">'+esc(group||'All')+' · '+(matches.filter(l=>!i||family26(l)===group).length+(browse===6?count22(group):0))+'</button>').join('')
  let html=browse===6||!custom10?'':personalShelf5(terms);if(browse===11&&!terms.some(Boolean)&&!scope26)html=top19()+html;if(browse===25&&!terms.some(Boolean)&&!scope26)html=top20()+html
- if(browse===6&&saved.length&&!scope26){
- let fav=saved.map((v,i)=>({v,i})).filter(({v})=>terms.every(t=>clean(v.name+' '+v.text).includes(t)))
+ if(browse===6&&saved.length&&['','Boards','Lines'].includes(scope26)){
+ let fav=saved.map((v,i)=>({v,i})).filter(({v})=>(!scope26||(v.type==='line'?'Lines':'Boards')===scope26)&&terms.every(t=>clean(v.name+' '+v.text).includes(t)))
  if(fav.length)html='<h3>Saved boards and lines</h3><div class="tileGrid">'+fav.map(({v,i})=>favTile5(v,i)).join('')+'</div>'
  }
- if(browse===6&&!scope26){
- let cards=saved3.map((s,i)=>{if(!terms.every(t=>clean(s.title).includes(t)))return ''
- try{return '<button class="atlasTile favTile5" data-return3="'+i+'"><small>Sandbox</small>'+board({...read3(s.final||s.start),a:'a1',b:'a1'})+'<b>'+esc(s.title)+'</b></button>'}catch{return ''}}).join('')
+ if(browse===6&&['','Boards','Lines'].includes(scope26)){
+ let cards=saved3.map((s,i)=>{if(scope26&&(!s.setup&&s.moves?.includes(' ')?'Lines':'Boards')!==scope26)return '';if(!terms.every(t=>clean(s.title).includes(t)))return ''
+ try{if(!s.setup&&s.moves?.includes(' '))return favTile5({start:s.start,line:s.moves,type:'line',name:'Sandbox',text:s.title},i).replace('data-saved26','data-sandboxline22');return '<button class="atlasTile favTile5" data-return3="'+i+'"><small>Sandbox</small>'+board({...read3(s.final||s.start),a:'a1',b:'a1'})+'<b>'+esc(s.title)+'</b></button>'}catch{return ''}}).join('')
  if(cards)html+='<h3>Sandbox positions and lines</h3><div class="tileGrid">'+cards+'</div>'
  }
  for(let group of browse===8&&!scope26?['All traps']:groups){
@@ -2212,7 +2237,7 @@ shelf.onclick=e=>{
  let d=b.dataset
  if(d.family!==undefined){scope26=d.family;paintShelf();grid26.scrollTop=0}
  if(d.card!==undefined){returnTo=grid26.scrollTop;showLesson(view8(lessons[+d.card],browse))}
- if(d.return3!==undefined){openLab();load3(+d.return3);return} if(d.saved26!==undefined){closeShelf();restore(saved[+d.saved26])}
+ if(d.sandboxline22!==undefined){let s=saved3[+d.sandboxline22];line22({start:s.start,line:s.moves,name:'Sandbox line'});return} if(d.return3!==undefined){openLab();load3(+d.return3);return} if(d.saved26!==undefined){closeShelf();restore(saved[+d.saved26])}
  if(d.size)size26(+d.size)
 }
 filter26.oninput=()=>{paintShelf();grid26.scrollTop=0}
@@ -2248,6 +2273,7 @@ function lessonStar(l){
  guidePanel()
 }
 function guidePanel(){
+ if(lesson?.custom22){panel22();return}
  if(lesson?.own5){ownPanel5();return}
  pathways()
  let l=lesson,n=l.frames[stepNo],main=l.original||l,m=n.initial?'Setup':(n.white?'White':'Black')+' · '+n.notation
@@ -2261,6 +2287,7 @@ function guidePanel(){
  let current=l.history.find(t=>(t.at11??(t.node.level-1))===stepNo)
  let tools26='<div class="ctrl26"><button data-mark26="1" aria-pressed="'+marks26+'">'+(marks26?'Hide':'Show')+' highlights</button>'+(current||n.ref11?'<button data-opening="'+(current?.node||n.ref11).id+'">Open position ↗</button>':'')+'</div>'
  let html='<h2>'+esc(main.name)+'</h2>'+aliasesHtml4([main.alias].filter(Boolean))+badges+lenses8(main)+ret+'<button data-sandbox>Try this board in sandbox ↗</button><button data-pick5>☆ Save or customise</button><p class="definition26">'+esc(main.def)+'</p>'+(main.area===9?stats11(l,n):main.area===8?'<div class="actions"><button data-step="'+(l.keyFrame-1)+'">Before the mistake</button><button data-step="'+(l.keyFrame+1)+'">Show reply</button></div>':'')+(main.examples.length?example:'')+'<div class="caption26">'+esc(m)+' · '+esc(lessonTitle26(l,n))+'</div>'+diagram(n,marks26&&stepNo===l.keyFrame?l.marks:[])+tools26+'<div class="steps">'+line+'</div>'
+ if(main.name==='Magnus Carlsen System')html+=games22()
  html+=guide19(main,n)+profile16(main)
  if(!formations16.has(main.name)||l!==main&&l.original)html+=(stepNo!==l.keyFrame?'<button data-step="'+l.keyFrame+'" class="next">Show key position</button>':'')+'<h3>'+(l.area===8?'How the trap works':l.area===9?'Game notes':l.area===5&&shared8[l.name]?esc(l.kind26):'In this example')+'</h3><p>'+esc(l.plan)+'</p>'+(l.defence?'<h3>'+(l.area===8?'How to avoid it':'What to watch for')+'</h3><p>'+esc(l.defence)+'</p>':'')
  if(trail)html+='<h3>Openings along this line</h3>'+trail
@@ -2326,7 +2353,7 @@ function goOpening(n){
 
 function showLesson(l){
  if(browse)back16=browse;else if(!previousView)back16=0
- if(back16>=19||meta19.has(l.name))phase14=2;else if(back16>=16||back16===10)phase14=1;else if(back16>=11&&back16<=15)phase14=2;else if(l.area!==7&&l.area!==9)phase14=groups14.flat().includes(l.name)?2:[1,8].includes(l.area)&&phase14!==1?0:1
+ if(l.custom22){if(!l.saved22)phase14=0}else if(back16>=19||meta19.has(l.name))phase14=2;else if(back16>=16||back16===10)phase14=1;else if(back16>=11&&back16<=15)phase14=2;else if(l.area!==7&&l.area!==9)phase14=groups14.flat().includes(l.name)?2:[1,8].includes(l.area)&&phase14!==1?0:1
  queueMicrotask(sync14)
  closeShelf();pathways();
  if(l.i!==undefined&&shared8[lessons[l.i]?.name])l=view8(lessons[l.i],l.area)
@@ -2453,8 +2480,9 @@ function paint(){
  for(let a of layout){
  if(a.cx*z+x< -130*z||a.cx*z+x>w+130*z||a.cy*z+y< -150*z||a.cy*z+y>h+150*z)continue
  let n=a.n,hit=a.hit>=0,title=lesson?(n.initial?'Starting setup':(n.short11||(lesson.area<8?lesson.history.find(t=>t.node.level===a.hit+1)?.label.split(': ').pop().split(', ').pop():'')||(n.white?'White':'Black')+' · '+n.notation)):titleOf(n),sub=lesson?(a.hit===lesson.keyFrame?lesson.name:'Step '+(a.hit+1)+' of '+layout.length):hit?classification(n):'Connecting move · '+notation(n)
+ if(lesson?.custom22){title=num22(n);sub=a.hit===lesson.keyFrame?(lesson.saved22?'Saved line':lesson.own?'Eventual branch':'First move after swap'):a.hit===lesson.swap?'Swap complete':'Board '+(a.hit+1)+' of '+layout.length}
  let colour=lesson?'#90e2c2':hit?tint[bucket(n)]:'#7790a3'
- html+='<button data-cell="'+a.id+'" title="'+esc(title)+'" class="node flowNode '+(lesson?.own5?'personal5 ':'')+(hit?'match':'through')+(a===activeCell?' target':'')+'" style="left:'+(a.cx-120)+'px;top:'+(a.cy-143.5)+'px;--colour:'+colour+'"><b>'+esc(title)+'</b>'+(lesson&&marks26&&a.hit===lesson.keyFrame?diagram(n,lesson.marks):!lesson&&prefs9.eval?board13(n):board(n))+'<small>'+(lesson?.own5?'Custom · ':'')+esc(sub)+'</small></button>'+badge5(n,a.cx-120,a.cy-143.5,'f'+a.id)
+ html+='<button data-cell="'+a.id+'" title="'+esc(title)+'" class="node flowNode '+(lesson?.own5||lesson?.custom22&&!lesson.saved22?'personal5 ':'')+(hit?'match':'through')+(a===activeCell?' target':'')+'" style="left:'+(a.cx-120)+'px;top:'+(a.cy-143.5)+'px;--colour:'+colour+'"><b>'+esc(title)+'</b>'+(lesson&&marks26&&a.hit===lesson.keyFrame?diagram(n,lesson.marks):!lesson&&prefs9.eval?board13(n):board(n))+'<small>'+(lesson?.own5?'Custom · ':'')+esc(sub)+'</small></button>'+badge5(n,a.cx-120,a.cy-143.5,'f'+a.id)
  }
  world.innerHTML='<svg>'+edges+'</svg>'+html
 }
@@ -2496,7 +2524,7 @@ if(all||compare){$('rotate').title=directions[orientation]+' · Rotate anticlock
  let step=step9(sideways),gap=gap9(sideways);visible9=[]
 $('rotate').title=directions[orientation]+' · Rotate anticlockwise'
 
-remember4(selected);$('current4').textContent=summary4(selected);$('path4').title='Line history · '+summary4(selected);let replies=options(selected);let route=path(selected),html='',edges='',px=0
+remember4(selected);$('current4').textContent=summary4(selected);$('path4').title='Line history · '+summary4(selected);branchList22=linked22(selected);if(solo22!==selected||!branchList22.length)solo22=null;let replies=solo22?[]:options(selected);let route=path(selected),html='',edges='',px=0
 
 function card(n,on,alt=false){visible9.push({n,x:n.X,y:n.Y+143.5,on});html+=tile10(n,on,alt)}
 $('compareExit').hidden=true
@@ -2507,6 +2535,11 @@ let row=!p?[root]:chosen&&focus?[chosen]:chosen?options(p).slice():replies.slice
 if(chosen&&!row.includes(chosen))row.push(chosen);if(row.length>1){
  row=arrange14(row)
 }
+if(!chosen&&p===selected&&branchList22.length){
+ let extra=branchList22.map((g,k)=>({jump22:k}))
+ let cut=row.length?Math.floor(extra.length/2):0
+ row=[...extra.slice(0,cut),...row,...extra.slice(cut)]
+}
 let base=order14==='centre'?Math.floor((row.length-1)/2):(row.length-1)/2
 for(let [j,n] of row.entries()){
 let cross=px+(j-base)*gap*(sideways?-sign:sign),on=n===chosen
@@ -2516,18 +2549,20 @@ n.X=X;n.Y=Y
 if(p!==root){
 let bend=Math.sign(cross-px)*14
 let line='<path transform="rotate('+(-90*orientation)+')" d="M'+px+' '+(py-step/2-(step-(sideways?240:287))/2)+' v'+((step-(sideways?240:287))/2-14)+' q0 14 '+bend+' 14 H'+(cross-bend)+' q'+bend+' 0 '+bend+' 14 v'+((step-(sideways?240:287))/2-14)+'" stroke="'+(on?'#86e7c2':'#647988')+'" stroke-width="3" fill="none"/>'
-edges=on?edges+line:line+edges
+if(n.jump22!=null){line='<path transform="rotate('+(-90*orientation)+')" stroke-dasharray="3 8" stroke-linecap="round" d="M'+px+' '+(py-step+(sideways?120:143.5))+' C'+px+' '+(py-step/2)+','+cross+' '+(py-step/2)+','+cross+' '+(py-(sideways?120:143.5))+'" stroke="#bd93e7" stroke-width="3" fill="none"/>'}
+ edges=on?edges+line:line+edges
 }
-card(n,on)
+if(n.jump22!=null){html+=jumpTile22(n.jump22,X,Y);visible9.push({n:{p:selected,end5:true},x:X,y:Y+143.5})}else card(n,on)
 }
 if(chosen)px=chosen.cross
 }
+if(branchList22.length)html+='<button id="mode22" style="left:'+selected.X+'px;top:'+(selected.Y-24)+'px">'+(solo22?'Show all replies':branchList22.length+' later '+(branchList22.length===1?'position':'positions')+' ⋯')+'</button>'
 world.innerHTML='<svg>'+edges+link9()+'</svg>'+html;mini9();queue9();$('back').disabled=!selected.p;$('empty').hidden=!!html;transform();renderPanel()
 }
 function focusNode(){if(view10&&!previousView)return focus10();if(previousView){centreResult(false);return}
 let top=0,h=map.clientHeight-70-top,w=map.clientWidth,sideways=orientation%2,sign=orientation<2?1:-1
 if(selected===root){x=w/2;y=h/2;transform();return}
-let offset=options(selected).length?sign*Math.max(0,Math.min((step9(sideways)/2)*z,(sideways?w:h)/2-(sideways?120:143.5)*z-16)):0
+let offset=(options(selected).length||branchList22.length)?sign*Math.max(0,Math.min((step9(sideways)/2)*z,(sideways?w:h)/2-(sideways?120:143.5)*z-16)):0
 x=w/2-selected.X*z-(sideways?offset:0)
 y=top+h/2-(selected.Y+143.5)*z-(sideways?0:offset)
 transform()}
@@ -3467,7 +3502,7 @@ function index5(){
  for(let m of s.line.split(' ')){line+=(line?' ':'')+m;chains5.add(line)}
  }
  }
- for(let n of nodes){delete n.my5;delete n.end5}
+ for(let n of nodes){delete n.my5;delete n.end5;delete n.jumpParent22}
  for(let c of personal5){
  try{
  let n=unpack5(c.start,c.moves)
@@ -3478,6 +3513,7 @@ function index5(){
  t=insert(t,child.u,false)
  if(!t.known&&!t.p.group.replies.has(t.u))t.my5=true
  }
+ if(Number.isInteger(c.jump22)&&c.jump22>0&&c.jump22<n.level){path(t)[c.jump22].jumpParent22=true;continue}
  ; (t.end5??=[]).push(c)
  }catch{}
  }
@@ -3485,12 +3521,12 @@ function index5(){
 }
 function has5(n,type){return marks5.has(type+':'+saveKey(n,type))}
 function fav5(n,type){
- if(type==='line'&&!n.level)return
+ if(type==='line'&&n.level<2&&!has5(n,'line')){toast5('A line needs at least two moves. Save this board instead.');return}
  let k=saveKey(n,type),i=saved.findIndex(a=>a.type===type&&a.k===k)
  if(i>=0)saved.splice(i,1)
  else{
  let m=match4(n)||path(n).reverse().map(match4).find(Boolean),parent=path(n)[0],custom=personal5.find(c=>mine5.has(c.id)&&lineKey5(mine5.get(c.id))===lineKey5(n))
- let name=custom?.name||n.end5?.[0]?.name||m?.label||(n.level?notation(n):'Starting position')
+ let name=branchList22.find(g=>g.frames[g.keyFrame]===n)?.name||(lesson?.custom22&&!lesson.saved22&&lesson.frames.includes(n)?lesson.name:null)||custom?.name||n.end5?.[0]?.name||m?.label||(n.level?notation(n):'Starting position')
  let line=seq(n),text=n.level?moves5(n):'Setup'
  saved.unshift({k,type,line,name,text,start:fen3(parent),final:fen3(n),personal:!!(custom||n.end5||n.my5)})
  }
@@ -3518,22 +3554,23 @@ function favControls5(){
 function favTile5(v,i){
  let n
  try{n=unpack5(v.start||fen3(root),v.line)}catch{return ''}
- return '<button class="atlasTile favTile5 '+(v.type==='line'?'lineTile5':'')+(v.personal?' personal5':'')+'" data-saved26="'+i+'"><small>★ '+(v.type==='line'?'Line · '+n.level+' ply':'Board')+(v.personal?' · Custom':'')+'</small>'+board(n.level?n:still5(n))+'<b>'+esc(v.name)+'</b><p>'+esc(v.text)+'</p></button>'
+ return '<button class="atlasTile favTile5 '+(v.type==='line'?'lineTile5':'')+(v.personal?' personal5':'')+'" data-saved26="'+i+'"><small>★ '+(v.type==='line'?'Line · '+n.level+' boards':'Board')+(v.personal?' · Custom':'')+'</small>'+(v.type==='line'&&n.level>=2?'<span class="pile22">'+board(favFrame22(n))+'</span>':board(n.level?n:still5(n)))+'<b>'+esc(v.name)+'</b><p>'+esc(v.text)+'</p></button>'
 }
 function label5(n){
  let b=has5(n,'board'),l=has5(n,'line')
  return b&&l?'★↗':b?'★':l?'↗':'☆'
 }
 function badge5(n,x,y,attr){
- let on=has5(n,'board')||has5(n,'line'),caption=has5(n,'board')?(has5(n,'line')?'Saved board and line':'Saved board'):has5(n,'line')?'Saved line':'Save board or line'
- return '<button class="quick5'+(on?' marked5':'')+'" data-quick5="'+attr+'" style="left:'+(x-12)+'px;top:'+(y-12)+'px" title="'+caption+' · Custom actions" aria-label="'+caption+' and custom actions">'+label5(n)+'</button>'
+ let on=has5(n,'board')||has5(n,'line')
+ return '<button class="quick5" data-quick5="'+attr+'" style="left:'+(x-12)+'px;top:'+(y-12)+'px" title="Board options" aria-label="Board options">•••</button>'+(on?'<span class="star22" aria-label="Saved favourite" style="left:'+(x+219)+'px;top:'+(y+266)+'px">★</span>':'')
 }
 function actions5(n){
  pickNode5=n
  let rows=personal5.filter(c=>{let m=mine5.get(c.id);return m&&lineKey5(m)===lineKey5(n)})
  $('picked5').innerHTML='<div class="preview5">'+board(n.level?n:still5(n))+'<b>'+esc(match4(n)?.label||n.desc||'Position')+'</b></div>'+
- ['board','line'].map(t=>'<button data-fav5="'+t+'" '+(t==='line'&&!n.level?'disabled':'')+'>'+(has5(n,t)?'★ Remove '+t+' from favourites':'☆ Save '+t)+'</button>').join('')+
+ ['board','line'].map(t=>'<button data-fav5="'+t+'" '+(t==='line'&&n.level<2&&!has5(n,'line')?'disabled':'')+'>'+(has5(n,t)?'★ Remove '+t+' from favourites':'☆ Save '+t)+'</button>').join('')+
  '<button data-compare9>'+(base9?'Compare with '+esc(title9(base9)):'Keep for comparison')+'</button><button data-find9>Find similar positions</button>'+(n.group&&!previousView?'<button data-preview9>Preview replies</button>':'')+
+ (n.level&&standard5(n)?'<button data-addjump22>⋯ Add eventual branch</button>':'')+
  '<button data-build5>Continue in sandbox ↗</button><button data-name5>＋ Name a custom line</button>'+
  rows.map(c=>'<button data-own5="'+c.id+'">Custom · '+esc(c.name)+'</button>').join('')
  $('pick5').showModal()
@@ -3543,14 +3580,15 @@ map.addEventListener('click',e=>{
  let b=e.target.closest('[data-quick5]');if(!b)return
  e.stopImmediatePropagation()
  let v=b.dataset.quick5
- let n=v[0]==='f'?layout[+v.slice(1)]?.n:nodes[+v]
+ let n=v[0]==='j'?branchList22[+v.slice(1)]?.frames[branchList22[+v.slice(1)].keyFrame]:v[0]==='f'?layout[+v.slice(1)]?.n:nodes[+v]
  if(n)actions5(n)
 },true)
 $('picked5').onclick=e=>{
  let b=e.target.closest('button');if(!b)return
  let d=b.dataset,n=pickNode5
  $('pick5').close()
- if(d.compare9!==undefined)usePin9(n)
+ if(d.addjump22!==undefined){begin5(n,0);pending22=seq(n);note3('Play at least two half-moves, then Save custom to create a dotted branch.')}
+ else if(d.compare9!==undefined)usePin9(n)
  else if(d.find9!==undefined)openFind9(n)
  else if(d.preview9!==undefined)preview9(n)
  else if(d.fav5)fav5(n,d.fav5)
@@ -3558,13 +3596,13 @@ $('picked5').onclick=e=>{
  else if(d.name5!==undefined)editor5(n,lesson?.own5?.area??(lesson?.area<6?lesson.area:0))
  else if(d.own5)openOwn5(d.own5)
 }
-function begin5(n,area){
+function begin5(n,area){pending22=null;
  openLab(n);sourceArea5=area;customFocus5=null
  note3('Play your continuation, then select “Save custom” to name it.')
 }
 function editor5(n,area=0,id=''){
  let c=personal5.find(x=>x.id===id)
- draft5=n;editId5=id
+ draft5=n;editId5=id;jumpForm22(n,c)
  $('customArea5').innerHTML=sections.slice(0,6).map((s,i)=>'<option value="'+i+'">'+s+'</option>').join('')
  $('customArea5').value=String(c?.area??area)
  $('editorTitle5').textContent=c?'Edit custom entry':'Save custom line'
@@ -3577,6 +3615,7 @@ function editor5(n,area=0,id=''){
 function finish5(){
  write5('atlas.custom5',personal5);index5();$('custom5').close()
  if(labActive){if(!previousView&&!browse)draw();refresh5();if(!edit3)detect3()}
+ else if(lesson?.custom22&&lesson.own){let c=personal5.find(x=>x.id===lesson.own.id);if(c){lesson.own=c;lesson.name=c.name;guidePanel()}else leaveView()}
  else if(browse)paintShelf()
  else if(lesson?.own5){let c=personal5.find(c=>c.id===lesson.own5.id);if(c)openOwn5(c.id);else openShelf(7)}
  else if(previousView){if(lesson)guidePanel();paint()}
@@ -3586,10 +3625,10 @@ $('customForm5').onsubmit=e=>{
  e.preventDefault()
  let name=$('customName5').value.trim(),n=draft5
  if(!name){$('customName5').focus();return}
- let c={id:editId5||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),name,area:+$('customArea5').value,note:$('customText5').value.trim(),start:fen3(path(n)[0]),moves:seq(n)}
+ let c={id:editId5||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8),name,jump22:$('wrap22').hidden?0:+$('source22').value,area:+$('customArea5').value,note:$('customText5').value.trim(),start:fen3(path(n)[0]),moves:seq(n)}
  let i=personal5.findIndex(a=>a.id===editId5)
  if(i<0)personal5.unshift(c);else personal5[i]=c
- sourceArea5=c.area
+ pending22=null;sourceArea5=c.area
  toast5('Saved to Custom · '+name);finish5()
 }
 $('remove5').onclick=()=>{
@@ -3732,6 +3771,7 @@ function rebuild10(){
  book10.add(n.group)
  if(enabled.has(bucket(n)))shown10.add(n.group)
  }
+ if(custom10&&n.jumpParent22){for(let a=n;a.p;a=a.p)edge10(customEdges10,a)}
  if(custom10&&n.end5){
  customEnds10.set(n.group,n)
  for(let a=n;a.p;a=a.p)edge10(customEdges10,a)
@@ -4153,7 +4193,7 @@ function compare9(a,b){
  $('diff9').showModal()
 }
 function queryBoard9(){return {label9:'Search board',query9:true,board:Object.fromEntries(Object.entries(query9).filter(([s,m])=>m!=='-'))}}
-function pin9(n){base9=n;toast5('Board kept. Select the star on another board to compare.')}
+function pin9(n){base9=n;toast5('Board kept. Select ••• on another board to compare.')}
 function usePin9(n){if(base9)compare9(base9,n);else pin9(n)}
 $('findTab9').onclick=()=>openFind9()
 $('setupFind9').onclick=$('labFind9').onclick=()=>openFind9(edit3||pos3)
@@ -4262,7 +4302,7 @@ function link9(){
  if(!prefs9.links)return ''
  let seen=new Map(),edges=''
  for(let a of visible9){
- let b=seen.get(a.n.group)
+ if(!a.n.group)continue;let b=seen.get(a.n.group)
  if(b&&a.n!==b.n){
  let dx=a.x-b.x,dy=a.y-b.y,side=Math.abs(dx)>Math.abs(dy)
  let off=side?-183:155
@@ -4747,7 +4787,7 @@ function merge14(here,incoming){
  for(let x of A)if(!a.some(y=>y.k===x.k&&y.type===x.type))a.push(x)
  for(let x of B)if(!b.includes(x))b.push(x)
  for(let x of C){
- if(c.some(y=>['name','area','start','moves','note'].every(k=>x[k]===y[k])))continue
+ if(c.some(y=>['name','area','start','moves','note'].every(k=>x[k]===y[k])&&(x.jump22||0)===(y.jump22||0)))continue
  let id=x.id,j=0;while(c.some(y=>y.id===id))id=x.id+'-copy'+(++j)
  c.push({...x,id})
  }
@@ -5035,6 +5075,7 @@ sub14.insertBefore(tabs19[6],tabs19[0])
 sub14.insertBefore(tabs19[3],sub14.querySelector('[data-sub14="15"]'))
 sub14.append(tabs19[4],tabs19[5])
 function badge19(l){
+ if(l.name==='Magnus Carlsen System')return 'Blitz / Troll · Informal system'
  let m=meta19.get(l.name)
  return m?m.status+' · '+side3(!l.frames[0].white)+' to play':l.own5?'Custom':l.area===8?l.family:l.area===9?l.kind26:l.custom?'Illustration':'Opening line'
 }
@@ -5464,6 +5505,110 @@ else if(b.dataset.crumb21!=null)pos=path(pos)[+b.dataset.crumb21]
 else return
 render();box.scrollTop=0}
 })();
+;const carlsen22=[{"op":"Parhamov","w":true,"url":"https://www.chess.com/game/live/5676317722","moves":"c3 c6 f3 f6 Kf2 Kf7 Ke3 Ke6 Kf2 Kd6 Ke3 Kc7 Kd3 Qe8 Kc2 d6 Qe1 e6 Kd1 Ne7 Na3 Nd7 Nc2 Nb6 d3 Bd7 Bd2 Nbc8 Kc1 c5 Kb1 Nc6 e4 Kb8 Ne2 Nb6 d4 a6 Ne3 Ka7 a4 Na5 b4 Nb3 a5 Na4 Ra3 Nxd2+ Qxd2 cxb4 cxb4 Rc8 d5 exd5 Nxd5 f5 Qd4+ Kb8 Nec3 fxe4 Nxe4 Bc6 Bc4 Qg6 g3 h5 h4 Qf5 Rd1 Rh6 Bb3 Nc5 bxc5 dxc5 Qe3 c4 Bxc4 Bxa3 Qxa3 Rd8 Qd3 Re6 Kb2 Re5 Nec3 Qf8 f4 Ree8 Qd4 Qd6 Bb3 Qg6 Qb6 Qxg3 Nb4 Qg2+ Ka3 Rxd1 Nxa6+ Ka8 Nc7+ Kb8 Bxd1 Re1 a6"},{"op":"Gabix94","w":true,"url":"https://lichess.org/dj5hQUmf","moves":"c3 c6 Qa4 d6 Qh4 Nd7 f3 f6 Kd1 g6 e4 Bg7 d4 h5 Nh3 g5 Qe1 e5 Nf2 Ne7 h4 d5 hxg5 dxe4 Nxe4 exd4 Nd6+ Kf8 gxf6 Nxf6 Nc4 dxc3+ Ke2 c2 Nc3 Nf5 Kf2 b5 Ne3 Qb6 Kg1 h4 Qf2 Ng3 Rh2 Be6 Nxc2 Qc7 Be3 Rd8 Re1 Kg8 Bxa7 Bf7 Bb6 Qd7 Bxd8 Qxd8 Ne3 b4 Ne2 Nfh5 Rh3 Be6 Rxg3 hxg3 Nxg3 Nxg3 Qxg3 Qd4 b3 Kf7 Bc4 Be5 Bxe6+ Kxe6 Qg4+ Kf7 Qxd4 Bxd4 Kf2 c5 Re2 Ra8 f4 Kf6 Kf3 Rg8 Nc4 Rh8 g4 Rh3+ Ke4 Rc3 g5+ Kg6 Ne5+ Kh5 Kf5 Kh4 Nc4 Kg3 g6 Rxc4 Re7 Rc2 g7 Rf2 g8=Q+ Kf3 Qg4#"},{"op":"wizard98","w":false,"url":"https://lichess.org/v3S715AO","moves":"e4 c6 Nc3 Qa5 Nf3 f6 d4 Qh5 Be2 Kd8 Ne5 Qe8 Nd3 e5 O-O exd4 Nb1 Qxe4 c3 d5 Bf3 Qh4 cxd4 Qxd4 Be3 Qh4 Nc3 Bd6 g3 Qh3 Qb3 Ne7 Rad1 h5 Nf4 Bxf4 Bxf4 h4 Nxd5 cxd5 Bxd5 Nxd5 Qxd5+ Nd7 Qd6 hxg3 Bxg3 Ke8 Rfe1+ Kf7 Re7+ Kg6 Qd3+ Kh6 Qe3+ g5 Rd6 Qf5 h4 Kg6 Qb3 Rf8 hxg5 Nc5 Qe3 Qxg5 Qd4 Bg4 Bf4 Qf5 Rd5 Qb1+ Kg2 Ne6 Qe3 Rh8 Bh2 Rxh2+ Kxh2 Rh8+ Kg3 Qg1#"},{"op":"penguingim1","w":true,"url":"https://lichess.org/8tu9cryM","moves":"c3 d5 Qa4+ Nc6 Qh4 Nf6 f3 g5 Qxg5 Rg8 Qh4 e5 Kd1 Bf5 Qe1 Qd6 d3 O-O-O Nd2 e4 d4 e3 Nb3 Re8 g4 Rxg4 fxg4 Nxg4 Nh3 Qg6 Qg3 Bd6 Qh4 Be7 Qg3 Bd6 Qh4 h5 Ke1 Bc2 Bg2 Nxh2 Nf4 Bxf4 Qxf4 Qxg2 Qxh2 Qe4 Qxh5 Rg8 Qh3+ Kb8 Bxe3 Re8 Nc5 Qg6 Kd2 Bf5 Qh5 b6 Qxg6 fxg6 Nb3 a5 Bf4 a4 Nc1 Na5 b3 Kb7 Rh7 Rc8 Be5 Ka6 Rg7 c5 Nd3 cxd4 Nb4+ Kb5 Nxd5 axb3 a4+ Kc4 Nxb6+ Kc5 Bxd4+ Kd6 Nxc8+ Bxc8 c4 Bf5 Kc3 b2 c5+ Kd5 Kxb2 Nc4+ Kc3 Nd6 Kb4 Ne4 Rd7+ Ke6 c6"},{"op":"KungFuPandaFighter","w":false,"url":"https://lichess.org/Hy7fvt7c","moves":"d4 c6 c4 f6 Nf3 Qa5+ Nc3 Qh5 e4 Kd8 Be2 Qe8 e5 g5 h3 h5 Be3 Nh6 Qc2 d6 O-O-O Nf5 Rhe1 Nxe3 fxe3 fxe5 dxe5 Nd7 exd6 exd6 e4 Kc7 Kb1 g4 Nd4 Ne5 Nf5 Rg8 Qd2 gxh3 Nxd6 Qe6 Ncb5+ cxb5 Nxb5+ Kb8 gxh3 a6 Nd4 Qb6 b3 Bd6 Nc2 Bc7 Nb4 Be6 Bxh5 a5 Nd5 Bxd5 exd5 Bd6 Qd4 Qxd4 Rxd4 Nd7 Rde4 Kc7 Bg4 Nf6 Rd4 Rae8 Rf1 Nxg4 hxg4 Re2 Rd3 Rh8 Rf7+ Kb6 Rf6 Rh1+ Rd1 Rxd1#"},{"op":"Kelevra317","w":false,"url":"https://lichess.org/Zk4ftHmn","moves":"e4 c6 Nc3 f6 Nf3 Qa5 d4 Qh5 h3 Kd8 g4 Qe8 Bg2 h5 d5 hxg4 hxg4 Rxh1+ Bxh1 d6 Bf4 Bxg4 Qd2 Qh5 Nh2 g5 Bg3 Bd7 Bf3 g4 Bg2 Bh6 Bf4 Bxf4 Qxf4 Qe5 Qxe5 fxe5 O-O-O Nf6 Nf1 Na6 Ne3 Kc7 dxc6 bxc6 Rh1 Rf8 Ncd1 Nc5 Nc3 Ne6 Bf1 Ng5 Rg1 Ngxe4 Nxe4 Nxe4 Nxg4 Bxg4 Rxg4 Rxf2 Bd3 Nc5 Rg7 Nxd3+ cxd3 Kd7 Rg8 Rf4 b3 Rb4 Ra8 Rb7 Kc2 Ke6 Kc3 Kd5 Rc8 c5 a4 e4 dxe4+ Kxe4 a5 Kd5 Ra8 e5 a6 Rf7 Rb8 e4 Rb7 Ke6 Kc4 d5+ Kxc5 e3 Rb8 e2"},{"op":"Inventing_Invention","w":false,"url":"https://lichess.org/w22Dvhpz","moves":"Nf3 c6 g3 f6 Bg2 Qa5 O-O Qh5 d4 Kd8 e4 Qe8 d5 h5 c4 h4 Nxh4 g5 Nf5 d6 Nd4 c5 Nf5 Nh6 Nxh6 Bxh6 Nc3 g4 Bxh6 Rxh6 Re1 Qh5 h4 gxh3 Qxh5 Rxh5 Bf3 Rh8 Kh2 Nd7 Be2 Ne5 f4 Ng4+ Bxg4 Bxg4 Nd1 Kd7 Nf2 Bf3 e5 fxe5 fxe5 Raf8 e6+ Kc7 Re3 Bxd5 Nd3 Bxc4 Nf4 Bb5 b4 cxb4 Rc1+ Bc6 Re2 Rf5 Ng6 Rh7 Nh4 Rc5 Rxc5 dxc5 Kxh3 c4 Kg4 c3 Kf5 Rg7 g4 Bb5 Rh2 Bd3+ Kf4 c2 Rh1 a5 Rc1 a4 Ke3 Bh7 Nf5 Bxf5 gxf5 b3 axb3 axb3 Kd3 Rg3+ Kc4 b2"}].map((g,i)=>{
+ let moves=g.moves.split(' '),p=root,frames=[],swap=-1
+ for(let m of moves){
+ let u=san(p,m);if(!u||!legal(p).includes(u))throw Error(g.op+' '+m)
+ p=trial(p,u);p.notation=notation(p);p.turn11=Math.ceil(p.level/2)+(p.white?'. ':'… ')
+ frames.push(p)
+ let b=p.board
+ if(swap<0&&p.white===g.w&&(g.w?b.d1==='K'&&b.e1==='Q':b.d8==='k'&&b.e8==='q'))swap=frames.length-1
+ }
+ if(swap<0||!frames[swap+2])throw Error(g.op)
+ return {...g,frames,swap,keyFrame:swap+2,name:'Carlsen vs '+g.op,circuit:i?'Queen circuit':'King circuit',anchor:'c2c3',custom22:true}
+})
+let branchList22=[],pending22=null,solo22=null
+function num22(p){return (p.turn11||((p.p?.num||Math.ceil(p.level/2))+(p.white?'. ':'… ')))+(p.notation||notation(p))}
+function linked22(p){
+ if(!custom10||!p?.level)return []
+ let key=seq(p),a=key==='c2c3'?[2,4,0,3,1,5,6].map(i=>carlsen22[i]):[]
+ for(let c of personal5){
+ if(!c.jump22||c.jump22!==p.level||!c.moves.startsWith(key+' '))continue
+ let t=mine5.get(c.id);if(!t||!standard5(t))continue
+ let frames=path(t).slice(1)
+ a.push({frames,keyFrame:frames.length-1,name:c.name,own:c,anchor:key,custom22:true})
+ }
+ return a
+}
+function jumpTile22(k,X,Y){
+ let g=branchList22[k],p=g.frames[g.keyFrame],cap=g.own?g.name:(g.w?'White':'Black')+' · '+g.op
+ let sub=g.own?'Custom · Later position':(g.w?'':'Mirror · ')+g.circuit
+ return '<button class="node personal5 jump22" data-jump22="'+k+'" style="left:'+(X-120)+'px;top:'+Y+'px" title="'+esc(g.name+' · '+sub+' · '+num22(p))+'"><b>'+esc(cap)+'</b>'+board(p)+'<small>'+esc(num22(p))+' · '+esc(sub)+'</small></button>'+badge5(p,X-120,Y,'j'+k)
+}
+function select22(g){
+ let v={...g,area:g.saved22?6:1,marks:[],history:[],custom22:true}
+ showLesson(v)
+}
+function return22(g,only=false){
+ let t=root
+ for(let u of g.anchor.split(' '))t=insert(t,u,false)
+ leaveView(false);closeShelf();if(all)exitAll10(false)
+ if(!custom10){custom10=true;$('customToggle10').checked=true;rebuild()}
+ reveal(t);solo22=only?t:null;draw();focusNode()
+}
+function panel22(){
+ let g=lesson,p=g.frames[stepNo],v=g.saved22
+ $('paneTitle').textContent=v?'Favourites · Line':g.own?'Custom · Eventual branch':'Magnus Carlsen System'
+ let explanation=g.own?esc(g.own.note||'All intermediate moves are included here.'):v?'Saved line · '+g.frames.length+' boards':esc(g.circuit+' · Carlsen as '+(g.w?'White':'Black')+' · '+(g.w?'1.c3':'Mirrored setup with 1…c6'))+'<br>'+esc(g.frames.slice(0,2).map(num22).join(' '))+' · '+(g.w?'1–0':'0–1')+' · <a target="_blank" rel="noopener noreferrer" href="'+g.url+'">Replay original ↗</a>'
+ let intro=v?'<button data-collection22>‹ Favourites</button>':'<button data-parent22>‹ '+(g.own?'Branch point':'Saragossa')+'</button>'
+ if(g.url)intro+='<button data-step="'+g.swap+'">Swap complete</button><button data-step="'+g.keyFrame+'">First move after swap</button>'
+ if(g.own)intro+='<button data-edit5="'+esc(g.own.id)+'">Edit</button>'
+ $('items').innerHTML='<h2>'+esc(g.name)+'</h2><p>'+explanation+'</p><div class="actions nav22">'+intro+'</div><h3>'+esc(num22(p))+'</h3>'+board(p)+'<div class="steps">'+g.frames.map((n,i)=>'<button data-step="'+i+'" class="'+(stepNo===i?'current':'')+'">'+esc(num22(n))+'</button>').join('')+'</div><button class="next" data-sandbox>Try in Sandbox ↗</button><button class="next" data-pick5>••• Board options</button>'
+ updateCount()
+}
+function favFrame22(n){let a=path(n);return a[1]||a[0]}
+function line22(s){
+ let frames=path(unpack5(s.start||fen3(root),s.line)).slice(1)
+ if(frames.length>1){select22({frames,keyFrame:0,name:s.name,saved22:s});return true}
+ return false
+}
+function smallFav22(s){
+ try{let n=unpack5(s.start||fen3(root),s.line);return '<span class="thumb22 '+(s.type==='line'&&n.level>=2?'pile22':'')+'">'+board(n.level?s.type==='line'?favFrame22(n):n:still5(n))+'</span>'}catch{return ''}
+}
+function jumpForm22(n,c){
+ let sel=$('source22'),pathway=path(n).slice(1,-1)
+ sel.innerHTML='<option value="0">Every move</option>'+pathway.map((p,i)=>'<option value="'+(i+1)+'">Dotted from '+esc(num22(p))+'</option>').join('')
+ $('wrap22').hidden=!standard5(n)||pathway.length===0
+ sel.value=String(c?.jump22||(!c&&pending22&&seq(n).startsWith(pending22+' ')?pending22.split(' ').length:0))
+ if(!sel.value)sel.value='0'
+}
+$('items').addEventListener('click',e=>{
+ let b=e.target.closest('button');if(!b)return
+ if(b.hasAttribute('data-parent22'))return22(lesson,true)
+ if(b.hasAttribute('data-collection22'))openShelf(6)
+ if(b.hasAttribute('data-games22'))return22(carlsen22[0],true)
+ if(b.dataset.replay22!=null)select22(carlsen22[+b.dataset.replay22])
+},true)
+map.addEventListener('pointerdown',e=>{
+ if(e.target.closest('[data-jump22],#mode22')){cancelM();pending=null;e.stopImmediatePropagation()}
+},true)
+map.addEventListener('click',e=>{
+ let b=e.target.closest('[data-jump22],#mode22');if(!b)return
+ e.stopImmediatePropagation()
+ if(b.id==='mode22'){solo22=solo22?null:selected;draw();focusNode()}
+ else select22(branchList22[+b.dataset.jump22])
+},true)
+function games22(){
+ return '<button data-games22 class="next">Seven dotted branches from 1.c3 ↗</button><p>Three games start with 1.c3. Four show the mirrored idea as Black after 1…c6. Each link lands on Carlsen’s next turn after the swap.</p>'+carlsen22.map((g,i)=>'<button data-replay22="'+i+'" class="next">'+esc((g.w?'White':'Black')+' · '+g.op+' · '+num22(g.frames[g.keyFrame]))+'</button>').join('')
+}
+;(()=>{
+ let b=$('stick22'),frame=0,last=0,dx=0,dy=0,id=null
+ function stop(){cancelAnimationFrame(frame);id=null;dx=dy=0;b.classList.remove('moving22');b.firstElementChild.style.transform=''}
+ function update(e){if(id!==e.pointerId)return
+ let r=b.getBoundingClientRect(),a=e.clientX-r.left-r.width/2,c=e.clientY-r.top-r.height/2,d=Math.hypot(a,c),k=Math.max(22,d)
+ dx=a/k;dy=c/k;b.firstElementChild.style.transform='translate('+dx*14+'px,'+dy*14+'px)'
+ }
+ function tick(t){if(id===null||labActive||browse||document.hidden){stop();return}
+ let dt=Math.min(35,t-last);last=t
+ if(Math.hypot(dx,dy)>.1){x-=dx*dt*.61;y-=dy*dt*.61;overviewFit=false;transform()}
+ frame=requestAnimationFrame(tick)}
+ b.onpointerdown=e=>{e.stopPropagation();if(id!==null)return;e.preventDefault();clearMotion();id=e.pointerId;b.setPointerCapture(id);update(e);b.classList.add('moving22');last=performance.now();frame=requestAnimationFrame(tick)}
+ b.onpointermove=e=>{e.stopPropagation();update(e)}
+ b.onpointerup=b.onpointercancel=b.onlostpointercapture=e=>{e.stopPropagation();if(id===e.pointerId)stop()}
+ b.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();e.stopPropagation();x+=e.key==='ArrowLeft'?60:e.key==='ArrowRight'?-60:0;y+=e.key==='ArrowUp'?60:e.key==='ArrowDown'?-60:0;transform()}}
+ window.addEventListener('blur',stop)
+})()
+
 window.ready14=true;attach6();reset();sync14();if(typeof location!=='undefined'){if(window===parent.document.querySelector('iframe').contentWindow)route6();$('load').textContent=index.size.toLocaleString('en-GB')+' entries · Refresh'}
 
 
